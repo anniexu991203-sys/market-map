@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "weekday": "星期日",
   "weekday_en": "Sunday",
-  "crawl_time": "约01:46（北京时间）",
+  "crawl_time": "约02:45（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
@@ -18,27 +18,11 @@
       "dir": "split"
     },
     {
-      "label": "现货黄金",
-      "label_en": "现货gold",
-      "value": "2.43%",
-      "change": "周五（11月27日）纽约尾盘，现货黄金涨2.43%，报3653.53美元/盎司，本周累计上涨3.25%，整体呈现出V形反",
-      "change_en": "周五（11month27day）纽约尾盘，现货gold涨2.43%，reported3653.53USD/盎司，本周累计rise3.25%，整体呈现出V形反",
-      "dir": "split"
-    },
-    {
       "label": "南非兰特兑美元",
       "label_en": "南非兰特兑USD",
       "value": "0.88%",
       "change": "周五（11月27日）纽约尾盘，南非兰特兑美元涨0.88%，报17.3686兰特，本周累计上涨1.19%，11月份迄今累计",
       "change_en": "周五（11month27day）纽约尾盘，南非兰特兑USD涨0.88%，reported17.3686兰特，本周累计rise1.19%，11month份迄今累计",
-      "dir": "split"
-    },
-    {
-      "label": "巴西雷亚尔兑美元",
-      "label_en": "巴西雷亚尔兑USD",
-      "value": "1.96%",
-      "change": "周五（11月27日）纽约尾盘，巴西雷亚尔兑美元涨1.96%，报5.5499雷亚尔，本周持续上扬、累计涨幅6.57%；日线",
-      "change_en": "周五（11month27day）纽约尾盘，巴西雷亚尔兑USD涨1.96%，reported5.5499雷亚尔，本周持续上扬、累计gain6.57%；day线",
       "dir": "split"
     }
   ],
@@ -55,22 +39,6 @@
       "event_en": "自今year9month以来，internationalgold价格已经连续3个monthfall。",
       "assets": "美元指数 / 黄金",
       "assets_en": "USD Index / Gold",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "周五（11月27日）纽约尾盘，现货黄金涨2.43%，报3653.53美元/盎司，本周累计上涨3.25%，整体呈现出V形反转行情，11月25日美股早盘曾跌至3426.77美元。",
-      "event_en": "周五（11month27day）纽约尾盘，现货gold涨2.43%，reported3653.53USD/盎司，本周累计rise3.25%，整体呈现出V形反转行情，11month25day美股早盘曾跌至3426.77USD。",
-      "assets": "美元指数 / 黄金 / 白银 / 铜",
-      "assets_en": "USD Index / Gold / Silver / Copper",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
@@ -122,22 +90,6 @@
       "dir": "up",
       "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
       "logic_en": "Positive event → market expectations improve → asset prices rise"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "周五（11月27日）纽约尾盘，巴西雷亚尔兑美元涨1.96%，报5.5499雷亚尔，本周持续上扬、累计涨幅6.57%；",
-      "event_en": "周五（11month27day）纽约尾盘，巴西雷亚尔兑USD涨1.96%，reported5.5499雷亚尔，本周持续上扬、累计gain6.57%；",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
     },
     {
       "tags": [
@@ -202,6 +154,38 @@
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "据日本杂志《周刊文春》电子版11月28日报道，日本首相高市早苗从同一集团下属的4家公司收受了总额达3000万日元（约合125万元人民币）的企业捐款。",
+      "event_en": "据day本杂志《周刊文春》电子版11month28dayreported道，day本首相高市早苗从同一集团下属的4家公司收受了总额达3000万JPY（约合125万yuanCNY）的企业捐款。",
+      "assets": "道指 / 日元 / 人民币",
+      "assets_en": "Dow Jones / JPY / CNY",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行首次公开募股（IPO）的公司股票的“灰市交易”的管控。",
+      "event_en": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行first time公开募股（IPO）的公司股票的“灰市交易”的管控。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "IPO事件 → 市场资金流向/行业估值锚定 → 相关板块联动",
+      "logic_en": "IPO event → capital flows / sector valuation anchoring → related sectors correlate"
     }
   ],
   "four_column_table": [
@@ -210,22 +194,6 @@
       "event_en": "自今year9month以来，internationalgold价格已经连续3个monthfall。",
       "assets": "美元指数 / 黄金",
       "assets_en": "USD Index / Gold",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "周五（11月27日）纽约尾盘，现货黄金涨2.43%，报3653.53美元/盎司，本周累计上涨3.25%，整体呈现出V形反转行情，11月25日美股早盘曾跌至3426.77美元。",
-      "event_en": "周五（11month27day）纽约尾盘，现货gold涨2.43%，reported3653.53USD/盎司，本周累计rise3.25%，整体呈现出V形反转行情，11month25day美股早盘曾跌至3426.77USD。",
-      "assets": "美元指数 / 黄金 / 白银 / 铜",
-      "assets_en": "USD Index / Gold / Silver / Copper",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
@@ -277,22 +245,6 @@
       "dir": "up",
       "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
       "logic_en": "Positive event → market expectations improve → asset prices rise",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "周五（11月27日）纽约尾盘，巴西雷亚尔兑美元涨1.96%，报5.5499雷亚尔，本周持续上扬、累计涨幅6.57%；",
-      "event_en": "周五（11month27day）纽约尾盘，巴西雷亚尔兑USD涨1.96%，reported5.5499雷亚尔，本周持续上扬、累计gain6.57%；",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
           "type": "macro",
@@ -364,6 +316,38 @@
           "text_en": "China"
         }
       ]
+    },
+    {
+      "event": "据日本杂志《周刊文春》电子版11月28日报道，日本首相高市早苗从同一集团下属的4家公司收受了总额达3000万日元（约合125万元人民币）的企业捐款。",
+      "event_en": "据day本杂志《周刊文春》电子版11month28dayreported道，day本首相高市早苗从同一集团下属的4家公司收受了总额达3000万JPY（约合125万yuanCNY）的企业捐款。",
+      "assets": "道指 / 日元 / 人民币",
+      "assets_en": "Dow Jones / JPY / CNY",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行首次公开募股（IPO）的公司股票的“灰市交易”的管控。",
+      "event_en": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行first time公开募股（IPO）的公司股票的“灰市交易”的管控。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "IPO事件 → 市场资金流向/行业估值锚定 → 相关板块联动",
+      "logic_en": "IPO event → capital flows / sector valuation anchoring → related sectors correlate",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
     }
   ],
   "chains": [
@@ -405,24 +389,14 @@
       ]
     },
     {
-      "title": "宏观链：周五（11月27日）纽约尾盘，现货黄金涨2.... → 依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
-      "title_en": "Macro Chain: 周五（11month27day）纽约尾盘，现货gold涨2.... → 依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
+      "title": "宏观链：周五（11月27日）纽约尾盘，南非兰特兑美元... → 印度市场监管机构正在考虑建立一个专门的交易平台",
+      "title_en": "Macro Chain: 周五（11month27day）纽约尾盘，南非兰特兑USD... → 印度市场监管机构正在考虑建立一个专门的交易平台",
       "status": "unverified",
       "nodes": [
         {
-          "text": "周五（11月27日）纽约尾盘，现货黄金涨2.43%，报3653.53美元/盎司",
-          "text_en": "周五（11month27day）纽约尾盘，现货gold涨2.43%，reported3653.53USD/盎司",
-          "type": "cause"
-        },
-        {
-          "text": "周五（11月27日）纽约尾盘，巴西雷亚尔兑美元涨1.96%，报5.5499雷亚尔，本周持续上扬、累计涨幅6.57%",
-          "text_en": "周五（11month27day）纽约尾盘，巴西雷亚尔兑USD涨1.96%，reported5.5499雷亚尔，本周持续上扬、累计gain6.57%",
-          "type": "intermediate"
-        },
-        {
           "text": "周五（11月27日）纽约尾盘，南非兰特兑美元涨0.88%，报17.3686兰特",
           "text_en": "周五（11month27day）纽约尾盘，南非兰特兑USD涨0.88%，reported17.3686兰特",
-          "type": "intermediate"
+          "type": "cause"
         },
         {
           "text": "周五（11月27日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6553元",
@@ -432,6 +406,16 @@
         {
           "text": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
           "text_en": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
+          "type": "intermediate"
+        },
+        {
+          "text": "自今年9月以来，国际黄金价格已经连续3个月下跌",
+          "text_en": "自今year9month以来，internationalgold价格已经连续3个monthfall",
+          "type": "intermediate"
+        },
+        {
+          "text": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行首次公开募股（IPO）的公司股票的“灰市交易”的管控",
+          "text_en": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行first time公开募股（IPO）的公司股票的“灰市交易”的管控",
           "type": "effect"
         }
       ],
@@ -477,8 +461,8 @@
       ]
     },
     {
-      "title": "宏观链：周五（11月27日）纽约尾盘，现货黄金涨2.... → 依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老能否持续？",
-      "title_en": "Can 'Macro Chain: 周五（11month27day）纽约尾盘，现货gold涨2.... → 依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老' sustain?",
+      "title": "宏观链：周五（11月27日）纽约尾盘，南非兰特兑美元... → 印度市场监管机构正在考虑建立一个专门的交易平台能否持续？",
+      "title_en": "Can 'Macro Chain: 周五（11month27day）纽约尾盘，南非兰特兑USD... → 印度市场监管机构正在考虑建立一个专门的交易平台' sustain?",
       "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
       "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
       "vars": [
@@ -496,6 +480,14 @@
     }
   ],
   "historical_analogies": [
+    {
+      "event": "2000年互联网泡沫：Capex暴增先于盈利崩塌（1999-2001年）",
+      "event_en": "Dot-com bubble: Capex surge preceded profit collapse (1999-2001)",
+      "lesson": "当市场为单一公司IPO狂欢时，不要忘记2000年电信公司疯狂铺设光缆、随后盈利无法覆盖投入的教训。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate a single company's IPO, remember the 2000 telecom companies frantically laying fiber, then profits failing to cover investment. Massive funding does not equal profitability validation.",
+      "diff": "2000年铺设的光缆后来确实被用了，只是用了5-10年才回本。AI基础设施的变现周期可能更短，且这次有真实的B端付费需求在支撑，不像当年很多流量是免费的。",
+      "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
+    },
     {
       "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
       "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
