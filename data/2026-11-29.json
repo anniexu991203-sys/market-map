@@ -2,12 +2,12 @@
   "date": "2026-11-29",
   "weekday": "星期日",
   "weekday_en": "Sunday",
-  "crawl_time": "约03:48（北京时间）",
+  "crawl_time": "约04:55（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
-  "filter_result": "10条核心要闻 / 2条因果链 / 100条原始抓取",
+  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
   "stats": [
     {
       "label": "自今年9月以来",
@@ -15,14 +15,6 @@
       "value": "new low",
       "change": "自今年9月以来，国际黄金价格已经连续3个月下跌。25日，现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025",
       "change_en": "自今year9month以来，internationalgold价格已经连续3个monthfall。25day，现货gold价格一度跌破每盎司3500USD的整数关口，hit下自2025",
-      "dir": "split"
-    },
-    {
-      "label": "南非兰特兑美元",
-      "label_en": "南非兰特兑USD",
-      "value": "0.88%",
-      "change": "周五（11月27日）纽约尾盘，南非兰特兑美元涨0.88%，报17.3686兰特，本周累计上涨1.19%，11月份迄今累计",
-      "change_en": "周五（11month27day）纽约尾盘，南非兰特兑USD涨0.88%，reported17.3686兰特，本周累计rise1.19%，11month份迄今累计",
       "dir": "split"
     }
   ],
@@ -58,22 +50,6 @@
       "dir": "up",
       "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
       "logic_en": "Positive event → market expectations improve → asset prices rise"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "周五（11月27日）纽约尾盘，南非兰特兑美元涨0.88%，报17.3686兰特，本周累计上涨1.19%，11月份迄今累计下跌3.95%...",
-      "event_en": "周五（11month27day）纽约尾盘，南非兰特兑USD涨0.88%，reported17.3686兰特，本周累计rise1.19%，11month份迄今累计fall3.95%...",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
     },
     {
       "tags": [
@@ -186,6 +162,22 @@
       "dir": "neutral",
       "logic": "IPO事件 → 市场资金流向/行业估值锚定 → 相关板块联动",
       "logic_en": "IPO event → capital flows / sector valuation anchoring → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "11月27日，游戏科学创始人、CEO，《黑神话：悟空》制作人冯骥发布约8000字长文，追问当AI在生产端大规模取代人类劳动后，社会应该如何看待人的价值。",
+      "event_en": "11month27day，游戏科学hit始人、CEO，《黑神话：悟空》制作人冯骥发布约8000字长文，追问当AI在生产端大scale取代人类劳动后，社会应该如何看待人的价值。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
+      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges"
     }
   ],
   "four_column_table": [
@@ -218,22 +210,6 @@
           "type": "ai",
           "text": "AI",
           "text_en": "AI"
-        }
-      ]
-    },
-    {
-      "event": "周五（11月27日）纽约尾盘，南非兰特兑美元涨0.88%，报17.3686兰特，本周累计上涨1.19%，11月份迄今累计下跌3.95%...",
-      "event_en": "周五（11month27day）纽约尾盘，南非兰特兑USD涨0.88%，reported17.3686兰特，本周累计rise1.19%，11month份迄今累计fall3.95%...",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
         }
       ]
     },
@@ -348,9 +324,62 @@
           "text_en": "Macro"
         }
       ]
+    },
+    {
+      "event": "11月27日，游戏科学创始人、CEO，《黑神话：悟空》制作人冯骥发布约8000字长文，追问当AI在生产端大规模取代人类劳动后，社会应该如何看待人的价值。",
+      "event_en": "11month27day，游戏科学hit始人、CEO，《黑神话：悟空》制作人冯骥发布约8000字长文，追问当AI在生产端大scale取代人类劳动后，社会应该如何看待人的价值。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
+      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
     }
   ],
   "chains": [
+    {
+      "title": "AI Capex链：11月27日，游戏科学创始人、CEO，《黑神... → 相关资产变动",
+      "title_en": "AI Capex Chain: 11month27day，游戏科学hit始人、CEO，《黑神... → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "11月27日，游戏科学创始人、CEO，《黑神话：悟空》制作人冯骥发布约8000字长文",
+          "text_en": "11month27day，游戏科学hit始人、CEO，《黑神话：悟空》制作人冯骥发布约8000字长文",
+          "type": "cause"
+        },
+        {
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
     {
       "title": "中国市场链：本周国内生猪价格呈先涨后降走势，周均价环比上涨 → 相关资产变动",
       "title_en": "China Market Chain: 本周国内生猪价格呈先涨后降走势，周均价环比rise → Asset price change",
@@ -389,19 +418,14 @@
       ]
     },
     {
-      "title": "宏观链：周五（11月27日）纽约尾盘，南非兰特兑美元... → 印度市场监管机构正在考虑建立一个专门的交易平台",
-      "title_en": "Macro Chain: 周五（11month27day）纽约尾盘，南非兰特兑USD... → 印度市场监管机构正在考虑建立一个专门的交易平台",
+      "title": "宏观链：周五（11月27日）纽约尾盘（周六北京时间0... → 日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%",
+      "title_en": "Macro Chain: 周五（11month27day）纽约尾盘（周六北京时间0... → day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%",
       "status": "unverified",
       "nodes": [
         {
-          "text": "周五（11月27日）纽约尾盘，南非兰特兑美元涨0.88%，报17.3686兰特",
-          "text_en": "周五（11month27day）纽约尾盘，南非兰特兑USD涨0.88%，reported17.3686兰特",
-          "type": "cause"
-        },
-        {
           "text": "周五（11月27日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6553元",
           "text_en": "周五（11month27day）纽约尾盘（周六北京时间05:59），离岸CNY（CNH）兑USDreported6.6553yuan",
-          "type": "intermediate"
+          "type": "cause"
         },
         {
           "text": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
@@ -416,6 +440,11 @@
         {
           "text": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行首次公开募股（IPO）的公司股票的“灰市交易”的管控",
           "text_en": "印度市场监管机构正在考虑建立一个专门的交易平台，旨在加强对即将进行first time公开募股（IPO）的公司股票的“灰市交易”的管控",
+          "type": "intermediate"
+        },
+        {
+          "text": "日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%",
+          "text_en": "day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%",
           "type": "effect"
         }
       ],
@@ -443,6 +472,24 @@
   ],
   "verifications": [
     {
+      "title": "AI Capex链：11月27日，游戏科学创始人、CEO，《黑神... → 相关资产变动能否持续？",
+      "title_en": "Can 'AI Capex Chain: 11month27day，游戏科学hit始人、CEO，《黑神... → Asset price change' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
       "title": "中国市场链：本周国内生猪价格呈先涨后降走势，周均价环比上涨 → 相关资产变动能否持续？",
       "title_en": "Can 'China Market Chain: 本周国内生猪价格呈先涨后降走势，周均价环比rise → Asset price change' sustain?",
       "layer1": "中国市场多空因素交织：财报分化、政策预期、资金流向如何演变？",
@@ -461,8 +508,8 @@
       ]
     },
     {
-      "title": "宏观链：周五（11月27日）纽约尾盘，南非兰特兑美元... → 印度市场监管机构正在考虑建立一个专门的交易平台能否持续？",
-      "title_en": "Can 'Macro Chain: 周五（11month27day）纽约尾盘，南非兰特兑USD... → 印度市场监管机构正在考虑建立一个专门的交易平台' sustain?",
+      "title": "宏观链：周五（11月27日）纽约尾盘（周六北京时间0... → 日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%能否持续？",
+      "title_en": "Can 'Macro Chain: 周五（11month27day）纽约尾盘（周六北京时间0... → day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%' sustain?",
       "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
       "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
       "vars": [
@@ -487,6 +534,14 @@
       "lesson_en": "When markets celebrate a single company's IPO, remember the 2000 telecom companies frantically laying fiber, then profits failing to cover investment. Massive funding does not equal profitability validation.",
       "diff": "2000年铺设的光缆后来确实被用了，只是用了5-10年才回本。AI基础设施的变现周期可能更短，且这次有真实的B端付费需求在支撑，不像当年很多流量是免费的。",
       "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
     },
     {
       "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
