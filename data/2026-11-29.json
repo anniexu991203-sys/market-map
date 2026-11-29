@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "weekday": "星期日",
   "weekday_en": "Sunday",
-  "crawl_time": "约04:55（北京时间）",
+  "crawl_time": "约05:48（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
@@ -16,6 +16,14 @@
       "change": "自今年9月以来，国际黄金价格已经连续3个月下跌。25日，现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025",
       "change_en": "自今year9month以来，internationalgold价格已经连续3个monthfall。25day，现货gold价格一度跌破每盎司3500USD的整数关口，hit下自2025",
       "dir": "split"
+    },
+    {
+      "label": "中证转债指数收",
+      "label_en": "中证转债index收",
+      "value": "3.77%",
+      "change": "11月27日，受权益市场反弹带动，中证转债指数收涨3.77%，录得年内最大单日涨幅；同日市场成交额达1424.03亿元，",
+      "change_en": "11month27day，受权益市场反弹带动，中证转债indexclose up3.77%，录得year内最大单daygain；同day市场turnover额达1424.03亿yuan，",
+      "dir": "up"
     }
   ],
   "events": [
@@ -102,22 +110,6 @@
     {
       "tags": [
         {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "周五（11月27日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6553元，较周四纽约尾盘涨46点，日内整体交投于6.6669-6.6537元区间，亚太午盘短线显著走高。",
-      "event_en": "周五（11month27day）纽约尾盘（周六北京时间05:59），离岸CNY（CNH）兑USDreported6.6553yuan，较周四纽约尾盘涨46点，day内整体交投于6.6669-6.6537yuan区间，亚太午盘短线显著走高。",
-      "assets": "美元指数 / 人民币",
-      "assets_en": "USD Index / CNY",
-      "dir": "up",
-      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
-      "logic_en": "Positive event → market expectations improve → asset prices rise"
-    },
-    {
-      "tags": [
-        {
           "type": "china",
           "text": "中国",
           "text_en": "China"
@@ -178,6 +170,22 @@
       "dir": "neutral",
       "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
       "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "11月27日，受权益市场反弹带动，中证转债指数收涨3.77%，录得年内最大单日涨幅；同日市场成交额达1424.03亿元，刷新年内单日成交纪录。",
+      "event_en": "11month27day，受权益市场反弹带动，中证转债indexclose up3.77%，录得year内最大单daygain；同day市场turnover额达1424.03亿yuan，刷新year内单dayturnover纪录。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise"
     }
   ],
   "four_column_table": [
@@ -262,22 +270,6 @@
       ]
     },
     {
-      "event": "周五（11月27日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6553元，较周四纽约尾盘涨46点，日内整体交投于6.6669-6.6537元区间，亚太午盘短线显著走高。",
-      "event_en": "周五（11month27day）纽约尾盘（周六北京时间05:59），离岸CNY（CNH）兑USDreported6.6553yuan，较周四纽约尾盘涨46点，day内整体交投于6.6669-6.6537yuan区间，亚太午盘短线显著走高。",
-      "assets": "美元指数 / 人民币",
-      "assets_en": "USD Index / CNY",
-      "dir": "up",
-      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
-      "logic_en": "Positive event → market expectations improve → asset prices rise",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
       "event": "本周国内生猪价格呈先涨后降走势，周均价环比上涨。",
       "event_en": "本周国内生猪价格呈先涨后降走势，周均价环比rise。",
       "assets": "详见原文",
@@ -338,6 +330,22 @@
           "type": "ai",
           "text": "AI",
           "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "11月27日，受权益市场反弹带动，中证转债指数收涨3.77%，录得年内最大单日涨幅；同日市场成交额达1424.03亿元，刷新年内单日成交纪录。",
+      "event_en": "11month27day，受权益市场反弹带动，中证转债indexclose up3.77%，录得year内最大单daygain；同day市场turnover额达1424.03亿yuan，刷新year内单dayturnover纪录。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     }
@@ -418,18 +426,18 @@
       ]
     },
     {
-      "title": "宏观链：周五（11月27日）纽约尾盘（周六北京时间0... → 日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%",
-      "title_en": "Macro Chain: 周五（11month27day）纽约尾盘（周六北京时间0... → day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%",
+      "title": "宏观链：依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老 → 日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%",
+      "title_en": "Macro Chain: 依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老 → day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%",
       "status": "unverified",
       "nodes": [
         {
-          "text": "周五（11月27日）纽约尾盘（周六北京时间05:59），离岸人民币（CNH）兑美元报6.6553元",
-          "text_en": "周五（11month27day）纽约尾盘（周六北京时间05:59），离岸CNY（CNH）兑USDreported6.6553yuan",
+          "text": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
+          "text_en": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
           "type": "cause"
         },
         {
-          "text": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
-          "text_en": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
+          "text": "11月27日，受权益市场反弹带动，中证转债指数收涨3.77%，录得年内最大单日涨幅",
+          "text_en": "11month27day，受权益市场反弹带动，中证转债indexclose up3.77%，录得year内最大单daygain",
           "type": "intermediate"
         },
         {
@@ -508,8 +516,8 @@
       ]
     },
     {
-      "title": "宏观链：周五（11月27日）纽约尾盘（周六北京时间0... → 日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%能否持续？",
-      "title_en": "Can 'Macro Chain: 周五（11month27day）纽约尾盘（周六北京时间0... → day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%' sustain?",
+      "title": "宏观链：依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老 → 日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%能否持续？",
+      "title_en": "Can 'Macro Chain: 依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老 → day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%' sustain?",
       "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
       "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
       "vars": [
