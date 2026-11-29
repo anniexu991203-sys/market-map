@@ -2,12 +2,12 @@
   "date": "2026-11-29",
   "weekday": "星期日",
   "weekday_en": "Sunday",
-  "crawl_time": "约08:05（北京时间）",
+  "crawl_time": "约09:17（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
-  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "filter_result": "10条核心要闻 / 4条因果链 / 100条原始抓取",
   "stats": [
     {
       "label": "自今年9月以来",
@@ -16,14 +16,6 @@
       "change": "自今年9月以来，国际黄金价格已经连续3个月下跌。25日，现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025",
       "change_en": "自今year9month以来，internationalgold价格已经连续3个monthfall。25day，现货gold价格一度跌破每盎司3500USD的整数关口，hit下自2025",
       "dir": "split"
-    },
-    {
-      "label": "中证转债指数收",
-      "label_en": "中证转债index收",
-      "value": "3.77%",
-      "change": "11月27日，受权益市场反弹带动，中证转债指数收涨3.77%，录得年内最大单日涨幅；同日市场成交额达1424.03亿元，",
-      "change_en": "11month27day，受权益市场反弹带动，中证转债indexclose up3.77%，录得year内最大单daygain；同day市场turnover额达1424.03亿yuan，",
-      "dir": "up"
     }
   ],
   "events": [
@@ -74,22 +66,6 @@
       "dir": "up",
       "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
       "logic_en": "Positive event → market expectations improve → asset prices rise"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老。",
-      "event_en": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老。",
-      "assets": "人民币",
-      "assets_en": "CNY",
-      "dir": "neutral",
-      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
-      "logic_en": "Event occurs → market digests info → asset prices adjust"
     },
     {
       "tags": [
@@ -174,18 +150,39 @@
     {
       "tags": [
         {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ],
+      "event": "国务院台办发言人张晗29日就28日进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况。",
+      "event_en": "国务院台办发言人张晗29day就28day进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
           "type": "macro",
           "text": "宏观",
           "text_en": "Macro"
         }
       ],
-      "event": "11月27日，受权益市场反弹带动，中证转债指数收涨3.77%，录得年内最大单日涨幅；同日市场成交额达1424.03亿元，刷新年内单日成交纪录。",
-      "event_en": "11month27day，受权益市场反弹带动，中证转债indexclose up3.77%，录得year内最大单daygain；同day市场turnover额达1424.03亿yuan，刷新year内单dayturnover纪录。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
-      "logic_en": "Positive event → market expectations improve → asset prices rise"
+      "event": "美国联邦监管机构周五关闭了总部位于印第安纳州的联合富达银行（United Fidelity Bank），此前监管机构认定该行可能已无法履行其债务义务。",
+      "event_en": "美国联邦监管机构周五关闭了总部位于印第安纳州的联合富达silver行（United Fidelity Bank），此前监管机构认定该行可能已无法履行其debt义务。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "neutral",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
     }
   ],
   "four_column_table": [
@@ -229,22 +226,6 @@
       "dir": "up",
       "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
       "logic_en": "Positive event → market expectations improve → asset prices rise",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老。",
-      "event_en": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老。",
-      "assets": "人民币",
-      "assets_en": "CNY",
-      "dir": "neutral",
-      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
-      "logic_en": "Event occurs → market digests info → asset prices adjust",
       "tags": [
         {
           "type": "macro",
@@ -334,13 +315,34 @@
       ]
     },
     {
-      "event": "11月27日，受权益市场反弹带动，中证转债指数收涨3.77%，录得年内最大单日涨幅；同日市场成交额达1424.03亿元，刷新年内单日成交纪录。",
-      "event_en": "11month27day，受权益市场反弹带动，中证转债indexclose up3.77%，录得year内最大单daygain；同day市场turnover额达1424.03亿yuan，刷新year内单dayturnover纪录。",
+      "event": "国务院台办发言人张晗29日就28日进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况。",
+      "event_en": "国务院台办发言人张晗29day就28day进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况。",
       "assets": "详见原文",
       "assets_en": "See source",
-      "dir": "up",
-      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
-      "logic_en": "Positive event → market expectations improve → asset prices rise",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "event": "美国联邦监管机构周五关闭了总部位于印第安纳州的联合富达银行（United Fidelity Bank），此前监管机构认定该行可能已无法履行其债务义务。",
+      "event_en": "美国联邦监管机构周五关闭了总部位于印第安纳州的联合富达silver行（United Fidelity Bank），此前监管机构认定该行可能已无法履行其debt义务。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "neutral",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
       "tags": [
         {
           "type": "macro",
@@ -351,6 +353,43 @@
     }
   ],
   "chains": [
+    {
+      "title": "地缘链：国务院台办发言人张晗29日就28日进行的台湾... → 相关资产变动",
+      "title_en": "Geopolitical Chain: 国务院台办发言人张晗29day就28day进行的台湾... → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "国务院台办发言人张晗29日就28日进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况",
+          "text_en": "国务院台办发言人张晗29day就28day进行的台湾地区“九合一”选举结果答记者问表示，我们注意到了有关情况",
+          "type": "cause"
+        },
+        {
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
     {
       "title": "AI Capex链：11月27日，游戏科学创始人、CEO，《黑神... → 相关资产变动",
       "title_en": "AI Capex Chain: 11month27day，游戏科学hit始人、CEO，《黑神... → Asset price change",
@@ -426,23 +465,18 @@
       ]
     },
     {
-      "title": "宏观链：依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老 → 日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%",
-      "title_en": "Macro Chain: 依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老 → day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%",
+      "title": "宏观链：自今年9月以来，国际黄金价格已经连续3个月下跌 → Adobe Analytics：美国消费者在...",
+      "title_en": "Macro Chain: 自今year9month以来，internationalgold价格已经连续3个monthfall → Adobe Analytics：美国消费者在...",
       "status": "unverified",
       "nodes": [
         {
-          "text": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
-          "text_en": "依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老",
+          "text": "自今年9月以来，国际黄金价格已经连续3个月下跌",
+          "text_en": "自今year9month以来，internationalgold价格已经连续3个monthfall",
           "type": "cause"
         },
         {
-          "text": "11月27日，受权益市场反弹带动，中证转债指数收涨3.77%，录得年内最大单日涨幅",
-          "text_en": "11month27day，受权益市场反弹带动，中证转债indexclose up3.77%，录得year内最大单daygain",
-          "type": "intermediate"
-        },
-        {
-          "text": "自今年9月以来，国际黄金价格已经连续3个月下跌",
-          "text_en": "自今year9month以来，internationalgold价格已经连续3个monthfall",
+          "text": "美国联邦监管机构周五关闭了总部位于印第安纳州的联合富达银行（United Fidelity B...",
+          "text_en": "美国联邦监管机构周五关闭了总部位于印第安纳州的联合富达silver行（United Fidelity B...",
           "type": "intermediate"
         },
         {
@@ -453,6 +487,11 @@
         {
           "text": "日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%",
           "text_en": "day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%",
+          "type": "intermediate"
+        },
+        {
+          "text": "Adobe Analytics：美国消费者在“黑色星期五”当天的线上消费达到创纪录的131亿美元",
+          "text_en": "Adobe Analytics：美国消费者在“黑色星期五”当天的线上消费达到hit纪录的131亿USD",
           "type": "effect"
         }
       ],
@@ -479,6 +518,24 @@
     }
   ],
   "verifications": [
+    {
+      "title": "地缘链：国务院台办发言人张晗29日就28日进行的台湾... → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: 国务院台办发言人张晗29day就28day进行的台湾... → Asset price change' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
     {
       "title": "AI Capex链：11月27日，游戏科学创始人、CEO，《黑神... → 相关资产变动能否持续？",
       "title_en": "Can 'AI Capex Chain: 11month27day，游戏科学hit始人、CEO，《黑神... → Asset price change' sustain?",
@@ -516,8 +573,8 @@
       ]
     },
     {
-      "title": "宏观链：依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老 → 日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%能否持续？",
-      "title_en": "Can 'Macro Chain: 依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老 → day本多家食品企业计划明year第一quarter上调产品价格，最rally幅达到20%' sustain?",
+      "title": "宏观链：自今年9月以来，国际黄金价格已经连续3个月下跌 → Adobe Analytics：美国消费者在...能否持续？",
+      "title_en": "Can 'Macro Chain: 自今year9month以来，internationalgold价格已经连续3个monthfall → Adobe Analytics：美国消费者在...' sustain?",
       "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
       "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
       "vars": [
@@ -544,20 +601,28 @@
       "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
     },
     {
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
+    },
+    {
+      "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
+      "event_en": "European Debt Crisis: Greece-Italy-Spain spread spiral (2011-2012)",
+      "lesson": "央行在通胀压力下过早加息、随后引爆债务螺旋的剧本高度相似。加息加上高债务等于火药桶。2011年欧央行加息后，意大利债务利差飙升，最终靠Draghi的whatever it takes才稳住。",
+      "lesson_en": "The script of a central bank raising rates prematurely under inflation pressure then triggering a debt spiral is highly similar. Rate hikes plus high debt equals powder keg. In 2011, the ECB hiked, Italian spreads surged, only stabilized by Draghi's whatever it takes.",
+      "diff": "2012年Draghi的承诺和OMT/PEPP/TPI等工具箱今天已存在。央行自己也在监控这条线。但工具存在不等于能无成本使用，政治博弈才是关键。",
+      "diff_en": "Draghi's 2012 pledge and tools like OMT/PEPP/TPI now exist. The central bank is monitoring this line. But tool existence does not equal cost-free usage; political gaming is the key."
+    },
+    {
       "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
       "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
       "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
       "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
       "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
       "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
-    },
-    {
-      "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
-      "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
-      "lesson": "2014-2015年美元指数从80涨至100，黄金从1300跌至1050，原油从100跌至30。美元走强周期中大宗商品无一幸免。",
-      "lesson_en": "2014-2015: DXY 80 to 100, gold $1300 to $1050, oil $100 to $30. Strong dollar cycle spares no commodity.",
-      "diff": "需关注美联储实际加息路径是否如预期，以及通胀是否支撑继续加息。当前美元周期位置与2014年不同。",
-      "diff_en": "Watch whether the Fed actually hikes as expected and whether inflation supports further hikes. Current dollar cycle position differs from 2014."
     }
   ]
 }
