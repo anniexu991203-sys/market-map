@@ -1,0 +1,624 @@
+{
+  "date": "2026-12-05",
+  "weekday": "星期六",
+  "weekday_en": "Saturday",
+  "crawl_time": "约17:36（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "stats": [
+    {
+      "label": "华尔街日报",
+      "label_en": "华尔街dayreported",
+      "value": "new low",
+      "change": "在《华尔街日报》报道OpenAI本季度的营收落后于预测后，衡量甲骨文信用风险的一项指标创下历史新高，且与AI广泛相关的企",
+      "change_en": "在《华尔街dayreported》reported道OpenAI本quarter的revenue落后于预测后，衡量甲骨文信用risk的一项指标hit下历史new high，且与AI广泛相关的企",
+      "dir": "split"
+    },
+    {
+      "label": "日经225指数收",
+      "label_en": "day经225index收",
+      "value": "2.7%",
+      "change": "美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4%。\n\n报道：SK海力士放弃纽约州450亿美元N",
+      "change_en": "美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4%。\n\nreported道：SK海力士放弃纽约州450亿USDN",
+      "dir": "split"
+    },
+    {
+      "label": "600指数初步收",
+      "label_en": "600index初步收",
+      "value": "0.12%",
+      "change": "欧洲STOXX 600指数初步收涨0.12%，报657.46点，本周累涨约2%。\n\n欧元区STOXX 50指数初步收跌0",
+      "change_en": "欧洲STOXX 600index初步close up0.12%，reported657.46点，本周累涨约2%。\n\nEUR区STOXX 50index初步close down0",
+      "dir": "split"
+    },
+    {
+      "label": "英伟达",
+      "label_en": "Nvidia",
+      "value": "7.8%",
+      "change": "非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告。\n\nCoreWeave、Cerebra",
+      "change_en": "非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告。\n\nCoreWeave、Cerebra",
+      "dir": "split"
+    }
+  ],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "在《华尔街日报》报道OpenAI本季度的营收落后于预测后，衡量甲骨文信用风险的一项指标创下历史新高，且与AI广泛相关的企业债券周五遭遇普遍抛售。",
+      "event_en": "在《华尔街dayreported》reported道OpenAI本quarter的revenue落后于预测后，衡量甲骨文信用risk的一项指标hit下历史new high，且与AI广泛相关的企业债券周五遭遇普遍抛售。",
+      "assets": "美元指数 / OpenAI / Bond Yields",
+      "assets_en": "USD Index / OpenAI / Bond Yields",
+      "dir": "split",
+      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
+      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期利率可能有助于抑制通胀，还能为削减预算赤字创造条件。",
+      "event_en": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期interest rate可能有助于抑制inflation，还能为削减预算deficithit造条件。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨。两年期美债收益率下跌8个基点至4.8%，10年期收益率下降6个基点至5.03%。",
+      "event_en": "美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise。两year期US Treasuriesyieldfall8个基点至4.8%，10year期yielddecline6个基点至5.03%。",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周五（12月4日）欧市尾盘，英国10年期国债收益率跌7.8个基点，报5.181%，本周累计下跌0.7个基点。",
+      "event_en": "周五（12month4day）欧市尾盘，英国10year期government bondsyield跌7.8个基点，reported5.181%，本周累计fall0.7个基点。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4%。",
+      "event_en": "美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4%。",
+      "assets": "A股/沪指 / 美元指数 / 比特币 / 特斯拉 / Anthropic",
+      "assets_en": "A-shares/Shanghai Composite / USD Index / Bitcoin / Tesla / Anthropic",
+      "dir": "split",
+      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
+      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "美国非农数据公布后，交易员维持对美联储下周加息的押注，削减对2027年进一步加息的押注。",
+      "event_en": "美国非农数据公布后，交易员维持对the Fed下周rate hike的押注，削减对2027year进一步rate hike的押注。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周五（12月4日）欧市尾盘，德国10年期国债收益率跌7个基点，报3.229%，整体低开低走，本周累计下跌4个基点，整体冲高回落，交投于3.358%-3.219%区间。",
+      "event_en": "周五（12month4day）欧市尾盘，德国10year期government bondsyield跌7个基点，reported3.229%，整体低开低走，本周累计fall4个基点，整体冲高回落，交投于3.358%-3.219%区间。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "最新调查结果显示，由于通胀居高不下，经济学家预计美联储在未来四个月内将至少再加息两次。",
+      "event_en": "最新调查结果显示，由于inflation居高不下，经济学家预计the Fed在未来四个month内将至少再rate hike两次。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "欧洲STOXX 600指数初步收涨0.12%，报657.46点，本周累涨约2%。",
+      "event_en": "欧洲STOXX 600index初步close up0.12%，reported657.46点，本周累涨约2%。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告。",
+      "event_en": "非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告。",
+      "assets": "英伟达",
+      "assets_en": "Nvidia",
+      "dir": "split",
+      "logic": "贸易数据变化 → 全球需求/供应链预期调整 → 相关货币/股市影响",
+      "logic_en": "Trade data shift → global demand / supply chain expectations adjust → related currencies / stocks impacted"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "在《华尔街日报》报道OpenAI本季度的营收落后于预测后，衡量甲骨文信用风险的一项指标创下历史新高，且与AI广泛相关的企业债券周五遭遇普遍抛售。",
+      "event_en": "在《华尔街dayreported》reported道OpenAI本quarter的revenue落后于预测后，衡量甲骨文信用risk的一项指标hit下历史new high，且与AI广泛相关的企业债券周五遭遇普遍抛售。",
+      "assets": "美元指数 / OpenAI / Bond Yields",
+      "assets_en": "USD Index / OpenAI / Bond Yields",
+      "dir": "split",
+      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
+      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期利率可能有助于抑制通胀，还能为削减预算赤字创造条件。",
+      "event_en": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期interest rate可能有助于抑制inflation，还能为削减预算deficithit造条件。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨。两年期美债收益率下跌8个基点至4.8%，10年期收益率下降6个基点至5.03%。",
+      "event_en": "美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise。两year期US Treasuriesyieldfall8个基点至4.8%，10year期yielddecline6个基点至5.03%。",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "周五（12月4日）欧市尾盘，英国10年期国债收益率跌7.8个基点，报5.181%，本周累计下跌0.7个基点。",
+      "event_en": "周五（12month4day）欧市尾盘，英国10year期government bondsyield跌7.8个基点，reported5.181%，本周累计fall0.7个基点。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4%。",
+      "event_en": "美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4%。",
+      "assets": "A股/沪指 / 美元指数 / 比特币 / 特斯拉 / Anthropic",
+      "assets_en": "A-shares/Shanghai Composite / USD Index / Bitcoin / Tesla / Anthropic",
+      "dir": "split",
+      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
+      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "美国非农数据公布后，交易员维持对美联储下周加息的押注，削减对2027年进一步加息的押注。",
+      "event_en": "美国非农数据公布后，交易员维持对the Fed下周rate hike的押注，削减对2027year进一步rate hike的押注。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "周五（12月4日）欧市尾盘，德国10年期国债收益率跌7个基点，报3.229%，整体低开低走，本周累计下跌4个基点，整体冲高回落，交投于3.358%-3.219%区间。",
+      "event_en": "周五（12month4day）欧市尾盘，德国10year期government bondsyield跌7个基点，reported3.229%，整体低开低走，本周累计fall4个基点，整体冲高回落，交投于3.358%-3.219%区间。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "最新调查结果显示，由于通胀居高不下，经济学家预计美联储在未来四个月内将至少再加息两次。",
+      "event_en": "最新调查结果显示，由于inflation居高不下，经济学家预计the Fed在未来四个month内将至少再rate hike两次。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "欧洲STOXX 600指数初步收涨0.12%，报657.46点，本周累涨约2%。",
+      "event_en": "欧洲STOXX 600index初步close up0.12%，reported657.46点，本周累涨约2%。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告。",
+      "event_en": "非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告。",
+      "assets": "英伟达",
+      "assets_en": "Nvidia",
+      "dir": "split",
+      "logic": "贸易数据变化 → 全球需求/供应链预期调整 → 相关货币/股市影响",
+      "logic_en": "Trade data shift → global demand / supply chain expectations adjust → related currencies / stocks impacted",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "AI Capex链：美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4% → 在《华尔街日报》报道OpenAI本季度的营收...",
+      "title_en": "AI Capex Chain: 美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4% → 在《华尔街dayreported》reported道OpenAI本quarter的revenue...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4%",
+          "text_en": "美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4%",
+          "type": "cause"
+        },
+        {
+          "text": "在《华尔街日报》报道OpenAI本季度的营收落后于预测后，衡量甲骨文信用风险的一项指标创下历史新高",
+          "text_en": "在《华尔街dayreported》reported道OpenAI本quarter的revenue落后于预测后，衡量甲骨文信用risk的一项指标hit下历史new high",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨 → 白宫国家经济委员会主任凯文·哈塞特特别提到了...",
+      "title_en": "Central Bank Policy Chain: 美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise → 白宫国家经济委员会主任凯文·哈塞特特别提到了...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨",
+          "text_en": "美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise",
+          "type": "cause"
+        },
+        {
+          "text": "美国非农数据公布后，交易员维持对美联储下周加息的押注，削减对2027年进一步加息的押注",
+          "text_en": "美国非农数据公布后，交易员维持对the Fed下周rate hike的押注，削减对2027year进一步rate hike的押注",
+          "type": "intermediate"
+        },
+        {
+          "text": "最新调查结果显示，由于通胀居高不下，经济学家预计美联储在未来四个月内将至少再加息两次",
+          "text_en": "最新调查结果显示，由于inflation居高不下，经济学家预计the Fed在未来四个month内将至少再rate hike两次",
+          "type": "intermediate"
+        },
+        {
+          "text": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期利率可能有助于抑制通胀，还能为削减预算赤字创造条件",
+          "text_en": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期interest rate可能有助于抑制inflation，还能为削减预算deficithit造条件",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "鹰派",
+          "term_en": "Hawkish",
+          "explain": "央行官员倾向于加息、收紧货币政策来压制通胀的态度。",
+          "explain_en": "Central bank officials' tendency to raise rates and tighten policy to suppress inflation."
+        },
+        {
+          "term": "终点利率",
+          "term_en": "Terminal Rate",
+          "explain": "市场预期央行加息到哪个水平就会停。终点利率上移=还要加，下移=快停了。",
+          "explain_en": "The rate level at which the market expects the central bank to stop hiking."
+        },
+        {
+          "term": "国债利差",
+          "term_en": "Bond Spread",
+          "explain": "两个国家国债收益率的差额。利差走阔=市场认为某国债务风险上升。",
+          "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告 → 周五（12月4日）欧市尾盘，德国10年期国债...",
+      "title_en": "Macro Chain: 非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告 → 周五（12month4day）欧市尾盘，德国10year期government bonds...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告",
+          "text_en": "非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告",
+          "type": "cause"
+        },
+        {
+          "text": "欧洲STOXX 600指数初步收涨0.12%，报657.46点，本周累涨约2%",
+          "text_en": "欧洲STOXX 600index初步close up0.12%，reported657.46点，本周累涨约2%",
+          "type": "intermediate"
+        },
+        {
+          "text": "周五（12月4日）欧市尾盘，英国10年期国债收益率跌7.8个基点，报5.181%，本周累计下跌0.7个基点",
+          "text_en": "周五（12month4day）欧市尾盘，英国10year期government bondsyield跌7.8个基点，reported5.181%，本周累计fall0.7个基点",
+          "type": "intermediate"
+        },
+        {
+          "text": "周五（12月4日）欧市尾盘，德国10年期国债收益率跌7个基点，报3.229%，整体低开低走",
+          "text_en": "周五（12month4day）欧市尾盘，德国10year期government bondsyield跌7个基点，reported3.229%，整体低开低走",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "AI Capex链：美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4% → 在《华尔街日报》报道OpenAI本季度的营收...能否持续？",
+      "title_en": "Can 'AI Capex Chain: 美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4% → 在《华尔街dayreported》reported道OpenAI本quarter的revenue...' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "央行政策链：美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨 → 白宫国家经济委员会主任凯文·哈塞特特别提到了...能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise → 白宫国家经济委员会主任凯文·哈塞特特别提到了...' sustain?",
+      "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
+      "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
+      "vars": [
+        "10年期国债利差：若走阔至85bp+，市场开始定价财政失控风险",
+        "劳动力成本：工资上涨是核心通胀的最后一英里，若继续走高央行确实会加息",
+        "财政预算案进展：若无法通过可信的财政方案，利差危机风险上升",
+        "传导保护工具使用条件：若被触发，等同于危机信号"
+      ],
+      "vars_en": [
+        "10Y bond spread: widening to 85bp+ = market prices fiscal loss of control",
+        "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
+        "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
+        "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    },
+    {
+      "title": "宏观链：非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告 → 周五（12月4日）欧市尾盘，德国10年期国债...能否持续？",
+      "title_en": "Can 'Macro Chain: 非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告 → 周五（12month4day）欧市尾盘，德国10year期government bonds...' sustain?",
+      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
+      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
+      "vars": [
+        "相关资产价格次日开盘方向",
+        "成交量是否异常放大（恐慌or追涨）",
+        "官方/央行是否有后续声明或澄清",
+        "关联资产是否同步反应（验证逻辑链）"
+      ],
+      "vars_en": [
+        "Related asset price direction at next open",
+        "Volume anomaly (panic or chasing)",
+        "Official/central bank follow-up statement",
+        "Correlated assets confirmation"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "2000年互联网泡沫：Capex暴增先于盈利崩塌（1999-2001年）",
+      "event_en": "Dot-com bubble: Capex surge preceded profit collapse (1999-2001)",
+      "lesson": "当市场为单一公司IPO狂欢时，不要忘记2000年电信公司疯狂铺设光缆、随后盈利无法覆盖投入的教训。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate a single company's IPO, remember the 2000 telecom companies frantically laying fiber, then profits failing to cover investment. Massive funding does not equal profitability validation.",
+      "diff": "2000年铺设的光缆后来确实被用了，只是用了5-10年才回本。AI基础设施的变现周期可能更短，且这次有真实的B端付费需求在支撑，不像当年很多流量是免费的。",
+      "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
+    },
+    {
+      "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
+      "event_en": "European Debt Crisis: Greece-Italy-Spain spread spiral (2011-2012)",
+      "lesson": "央行在通胀压力下过早加息、随后引爆债务螺旋的剧本高度相似。加息加上高债务等于火药桶。2011年欧央行加息后，意大利债务利差飙升，最终靠Draghi的whatever it takes才稳住。",
+      "lesson_en": "The script of a central bank raising rates prematurely under inflation pressure then triggering a debt spiral is highly similar. Rate hikes plus high debt equals powder keg. In 2011, the ECB hiked, Italian spreads surged, only stabilized by Draghi's whatever it takes.",
+      "diff": "2012年Draghi的承诺和OMT/PEPP/TPI等工具箱今天已存在。央行自己也在监控这条线。但工具存在不等于能无成本使用，政治博弈才是关键。",
+      "diff_en": "Draghi's 2012 pledge and tools like OMT/PEPP/TPI now exist. The central bank is monitoring this line. But tool existence does not equal cost-free usage; political gaming is the key."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+    }
+  ]
+}
