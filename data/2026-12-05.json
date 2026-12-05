@@ -2,43 +2,51 @@
   "date": "2026-12-05",
   "weekday": "星期六",
   "weekday_en": "Saturday",
-  "crawl_time": "约17:36（北京时间）",
+  "crawl_time": "约00:25（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
-  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "filter_result": "10条核心要闻 / 4条因果链 / 100条原始抓取",
   "stats": [
     {
-      "label": "华尔街日报",
-      "label_en": "华尔街dayreported",
-      "value": "new low",
-      "change": "在《华尔街日报》报道OpenAI本季度的营收落后于预测后，衡量甲骨文信用风险的一项指标创下历史新高，且与AI广泛相关的企",
-      "change_en": "在《华尔街dayreported》reported道OpenAI本quarter的revenue落后于预测后，衡量甲骨文信用risk的一项指标hit下历史new high，且与AI广泛相关的企",
+      "label": "本周累计上",
+      "label_en": "本周累计上",
+      "value": "8.01%",
+      "change": "周五（12月4日）纽约尾盘，美国10年期基准国债收益率跌7.89个基点，报5.0097%，亚太早盘曾涨至5.1089%，",
+      "change_en": "周五（12month4day）纽约尾盘，美国10year期基准government bondsyield跌7.89个基点，reported5.0097%，亚太早盘曾涨至5.1089%，",
       "dir": "split"
     },
     {
-      "label": "日经225指数收",
-      "label_en": "day经225index收",
-      "value": "2.7%",
-      "change": "美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4%。\n\n报道：SK海力士放弃纽约州450亿美元N",
-      "change_en": "美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4%。\n\nreported道：SK海力士放弃纽约州450亿USDN",
+      "label": "环比下",
+      "label_en": "环比下",
+      "value": "3.7%",
+      "change": "中国物流与采购联合会今天（5日）公布11月份中国大宗商品价格指数。从指数运行情况看，受中东局势缓和、美联储加息预期升温，",
+      "change_en": "中国物流与采购联合会今天（5day）公布11month份中国大宗商品价格index。从index运行情况看，受中东局势缓和、the Fedrate hikeexpectation升温，",
       "dir": "split"
     },
     {
-      "label": "600指数初步收",
-      "label_en": "600index初步收",
-      "value": "0.12%",
-      "change": "欧洲STOXX 600指数初步收涨0.12%，报657.46点，本周累涨约2%。\n\n欧元区STOXX 50指数初步收跌0",
-      "change_en": "欧洲STOXX 600index初步close up0.12%，reported657.46点，本周累涨约2%。\n\nEUR区STOXX 50index初步close down0",
+      "label": "ETF收",
+      "label_en": "ETF收",
+      "value": "2.64%",
+      "change": "周五（12月4日），纳斯达克100 ETF收跌2.64%，新兴市场ETF跌2.35%，标普500 ETF跌1.5%，巴克",
+      "change_en": "周五（12month4day），纳斯达克100 ETFclose down2.64%，新兴市场ETF跌2.35%，S&P 500 ETF跌1.5%，巴克",
       "dir": "split"
     },
     {
-      "label": "英伟达",
-      "label_en": "Nvidia",
-      "value": "7.8%",
-      "change": "非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告。\n\nCoreWeave、Cerebra",
-      "change_en": "非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告。\n\nCoreWeave、Cerebra",
+      "label": "现货黄金",
+      "label_en": "现货gold",
+      "value": "1.54%",
+      "change": "周五（12月4日）纽约尾盘，现货黄金涨1.54%，刷新日高至3794.36美元/盎司，北京时间21:30发布美国非农就业",
+      "change_en": "周五（12month4day）纽约尾盘，现货gold涨1.54%，刷新day高至3794.36USD/盎司，北京时间21:30发布美国非农就业",
+      "dir": "split"
+    },
+    {
+      "label": "ICE美元指数",
+      "label_en": "ICEDollar Index",
+      "value": "0.13%",
+      "change": "周五（12月4日）纽约尾盘，ICE美元指数跌0.13%，报104.901点，美国非农就业报告发布前维持微幅上涨状态，数据",
+      "change_en": "周五（12month4day）纽约尾盘，ICEDollar Index跌0.13%，reported104.901点，美国非农就业reported告发布前维持微幅rise状态，数据",
       "dir": "split"
     }
   ],
@@ -46,27 +54,6 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "在《华尔街日报》报道OpenAI本季度的营收落后于预测后，衡量甲骨文信用风险的一项指标创下历史新高，且与AI广泛相关的企业债券周五遭遇普遍抛售。",
-      "event_en": "在《华尔街dayreported》reported道OpenAI本quarter的revenue落后于预测后，衡量甲骨文信用risk的一项指标hit下历史new high，且与AI广泛相关的企业债券周五遭遇普遍抛售。",
-      "assets": "美元指数 / OpenAI / Bond Yields",
-      "assets_en": "USD Index / OpenAI / Bond Yields",
-      "dir": "split",
-      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
-      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges"
-    },
-    {
-      "tags": [
-        {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
@@ -93,10 +80,10 @@
           "text_en": "Central Bank"
         }
       ],
-      "event": "美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨。两年期美债收益率下跌8个基点至4.8%，10年期收益率下降6个基点至5.03%。",
-      "event_en": "美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise。两year期US Treasuriesyieldfall8个基点至4.8%，10year期yielddecline6个基点至5.03%。",
-      "assets": "美债",
-      "assets_en": "US Treasuries",
+      "event": "华尔街策略师Ed Yardeni在美国11月就业报告公布后，放弃了此前对美联储将加息50个基点的预测。",
+      "event_en": "华尔街策略师Ed Yardeni在美国11month就业reported告公布后，放弃了此前对the Fed将rate hike50个基点的预测。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "split",
       "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
       "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
@@ -120,23 +107,23 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
         },
         {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ],
-      "event": "美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4%。",
-      "event_en": "美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4%。",
-      "assets": "A股/沪指 / 美元指数 / 比特币 / 特斯拉 / Anthropic",
-      "assets_en": "A-shares/Shanghai Composite / USD Index / Bitcoin / Tesla / Anthropic",
+      "event": "周五（12月4日）纽约尾盘，美国10年期基准国债收益率跌7.89个基点，报5.0097%，亚太早盘曾涨至5.1089%，北京时间21:30发布美国非农就业报告之际显著跳水——21:29最高5.0...",
+      "event_en": "周五（12month4day）纽约尾盘，美国10year期基准government bondsyield跌7.89个基点，reported5.0097%，亚太早盘曾涨至5.1089%，北京时间21:30发布美国非农就业reported告之际显著跳水——21:29最高5.0...",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
       "dir": "split",
-      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
-      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge"
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
     },
     {
       "tags": [
@@ -144,13 +131,18 @@
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
       ],
-      "event": "美国非农数据公布后，交易员维持对美联储下周加息的押注，削减对2027年进一步加息的押注。",
-      "event_en": "美国非农数据公布后，交易员维持对the Fed下周rate hike的押注，削减对2027year进一步rate hike的押注。",
+      "event": "中国物流与采购联合会今天（5日）公布11月份中国大宗商品价格指数。",
+      "event_en": "中国物流与采购联合会今天（5day）公布11month份中国大宗商品价格index。",
       "assets": "详见原文",
       "assets_en": "See source",
-      "dir": "down",
+      "dir": "split",
       "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
       "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
     },
@@ -173,18 +165,28 @@
     {
       "tags": [
         {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ],
-      "event": "最新调查结果显示，由于通胀居高不下，经济学家预计美联储在未来四个月内将至少再加息两次。",
-      "event_en": "最新调查结果显示，由于inflation居高不下，经济学家预计the Fed在未来四个month内将至少再rate hike两次。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit"
+      "event": "周五（12月4日），纳斯达克100 ETF收跌2.64%，新兴市场ETF跌2.35%，标普500 ETF跌1.5%，巴克莱美国可转债ETF跌1.4%，美国布伦特油价基金跌1.14%...",
+      "event_en": "周五（12month4day），纳斯达克100 ETFclose down2.64%，新兴市场ETF跌2.35%，S&P 500 ETF跌1.5%，巴克莱美国可转债ETF跌1.4%，美国布伦特油价基金跌1.14%...",
+      "assets": "标普500 / 道指 / 美元指数 / 日元 / 黄金",
+      "assets_en": "S&P 500 / Dow Jones / USD Index / JPY / Gold",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
     },
     {
       "tags": [
@@ -194,10 +196,10 @@
           "text_en": "Macro"
         }
       ],
-      "event": "欧洲STOXX 600指数初步收涨0.12%，报657.46点，本周累涨约2%。",
-      "event_en": "欧洲STOXX 600index初步close up0.12%，reported657.46点，本周累涨约2%。",
-      "assets": "欧元",
-      "assets_en": "EUR",
+      "event": "周五（12月4日）纽约尾盘，现货黄金涨1.54%，刷新日高至3794.36美元/盎司，北京时间21:30发布美国非农就业报告时从3640美元一线反弹至3700美元关口，之后持续走高...",
+      "event_en": "周五（12month4day）纽约尾盘，现货gold涨1.54%，刷新day高至3794.36USD/盎司，北京时间21:30发布美国非农就业reported告时从3640USD一线反弹至3700USD关口，之后持续走高...",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
@@ -205,9 +207,30 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周五（12月4日）纽约尾盘，ICE美元指数跌0.13%，报104.901点，美国非农就业报告发布前维持微幅上涨状态，数据发布后从105.15点附近跳水、北京时间21:38跌至104.65点刷新日低...",
+      "event_en": "周五（12month4day）纽约尾盘，ICEDollar Index跌0.13%，reported104.901点，美国非农就业reported告发布前维持微幅rise状态，数据发布后从105.15点附近跳水、北京时间21:38跌至104.65点刷新day低...",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
         },
         {
           "type": "macro",
@@ -215,37 +238,16 @@
           "text_en": "Macro"
         }
       ],
-      "event": "非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告。",
-      "event_en": "非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告。",
-      "assets": "英伟达",
-      "assets_en": "Nvidia",
+      "event": "官方数据显示，受美以对伊朗战争期间国际油价持续走高再度提振巴西出口的影响，巴西11月贸易顺差同比增长33%。",
+      "event_en": "official数据显示，受美以对伊朗战争期间international油价持续走高再度提振巴西exports的影响，巴西11monthtrade顺差同比growth33%。",
+      "assets": "美元指数 / 原油",
+      "assets_en": "USD Index / Crude Oil",
       "dir": "split",
-      "logic": "贸易数据变化 → 全球需求/供应链预期调整 → 相关货币/股市影响",
-      "logic_en": "Trade data shift → global demand / supply chain expectations adjust → related currencies / stocks impacted"
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
     }
   ],
   "four_column_table": [
-    {
-      "event": "在《华尔街日报》报道OpenAI本季度的营收落后于预测后，衡量甲骨文信用风险的一项指标创下历史新高，且与AI广泛相关的企业债券周五遭遇普遍抛售。",
-      "event_en": "在《华尔街dayreported》reported道OpenAI本quarter的revenue落后于预测后，衡量甲骨文信用risk的一项指标hit下历史new high，且与AI广泛相关的企业债券周五遭遇普遍抛售。",
-      "assets": "美元指数 / OpenAI / Bond Yields",
-      "assets_en": "USD Index / OpenAI / Bond Yields",
-      "dir": "split",
-      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
-      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
     {
       "event": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期利率可能有助于抑制通胀，还能为削减预算赤字创造条件。",
       "event_en": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期interest rate可能有助于抑制inflation，还能为削减预算deficithit造条件。",
@@ -268,10 +270,10 @@
       ]
     },
     {
-      "event": "美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨。两年期美债收益率下跌8个基点至4.8%，10年期收益率下降6个基点至5.03%。",
-      "event_en": "美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise。两year期US Treasuriesyieldfall8个基点至4.8%，10year期yielddecline6个基点至5.03%。",
-      "assets": "美债",
-      "assets_en": "US Treasuries",
+      "event": "华尔街策略师Ed Yardeni在美国11月就业报告公布后，放弃了此前对美联储将加息50个基点的预测。",
+      "event_en": "华尔街策略师Ed Yardeni在美国11month就业reported告公布后，放弃了此前对the Fed将rate hike50个基点的预测。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "split",
       "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
       "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
@@ -300,32 +302,32 @@
       ]
     },
     {
-      "event": "美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4%。",
-      "event_en": "美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4%。",
-      "assets": "A股/沪指 / 美元指数 / 比特币 / 特斯拉 / Anthropic",
-      "assets_en": "A-shares/Shanghai Composite / USD Index / Bitcoin / Tesla / Anthropic",
+      "event": "周五（12月4日）纽约尾盘，美国10年期基准国债收益率跌7.89个基点，报5.0097%，亚太早盘曾涨至5.1089%，北京时间21:30发布美国非农就业报告之际显著跳水——21:29最高5.0...",
+      "event_en": "周五（12month4day）纽约尾盘，美国10year期基准government bondsyield跌7.89个基点，reported5.0097%，亚太早盘曾涨至5.1089%，北京时间21:30发布美国非农就业reported告之际显著跳水——21:29最高5.0...",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
       "dir": "split",
-      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
-      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
         },
         {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     },
     {
-      "event": "美国非农数据公布后，交易员维持对美联储下周加息的押注，削减对2027年进一步加息的押注。",
-      "event_en": "美国非农数据公布后，交易员维持对the Fed下周rate hike的押注，削减对2027year进一步rate hike的押注。",
+      "event": "中国物流与采购联合会今天（5日）公布11月份中国大宗商品价格指数。",
+      "event_en": "中国物流与采购联合会今天（5day）公布11month份中国大宗商品价格index。",
       "assets": "详见原文",
       "assets_en": "See source",
-      "dir": "down",
+      "dir": "split",
       "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
       "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
       "tags": [
@@ -333,6 +335,11 @@
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
       ]
     },
@@ -353,26 +360,36 @@
       ]
     },
     {
-      "event": "最新调查结果显示，由于通胀居高不下，经济学家预计美联储在未来四个月内将至少再加息两次。",
-      "event_en": "最新调查结果显示，由于inflation居高不下，经济学家预计the Fed在未来四个month内将至少再rate hike两次。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit",
+      "event": "周五（12月4日），纳斯达克100 ETF收跌2.64%，新兴市场ETF跌2.35%，标普500 ETF跌1.5%，巴克莱美国可转债ETF跌1.4%，美国布伦特油价基金跌1.14%...",
+      "event_en": "周五（12month4day），纳斯达克100 ETFclose down2.64%，新兴市场ETF跌2.35%，S&P 500 ETF跌1.5%，巴克莱美国可转债ETF跌1.4%，美国布伦特油价基金跌1.14%...",
+      "assets": "标普500 / 道指 / 美元指数 / 日元 / 黄金",
+      "assets_en": "S&P 500 / Dow Jones / USD Index / JPY / Gold",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
       "tags": [
         {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     },
     {
-      "event": "欧洲STOXX 600指数初步收涨0.12%，报657.46点，本周累涨约2%。",
-      "event_en": "欧洲STOXX 600index初步close up0.12%，reported657.46点，本周累涨约2%。",
-      "assets": "欧元",
-      "assets_en": "EUR",
+      "event": "周五（12月4日）纽约尾盘，现货黄金涨1.54%，刷新日高至3794.36美元/盎司，北京时间21:30发布美国非农就业报告时从3640美元一线反弹至3700美元关口，之后持续走高...",
+      "event_en": "周五（12month4day）纽约尾盘，现货gold涨1.54%，刷新day高至3794.36USD/盎司，北京时间21:30发布美国非农就业reported告时从3640USD一线反弹至3700USD关口，之后持续走高...",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
@@ -385,18 +402,39 @@
       ]
     },
     {
-      "event": "非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告。",
-      "event_en": "非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告。",
-      "assets": "英伟达",
-      "assets_en": "Nvidia",
+      "event": "周五（12月4日）纽约尾盘，ICE美元指数跌0.13%，报104.901点，美国非农就业报告发布前维持微幅上涨状态，数据发布后从105.15点附近跳水、北京时间21:38跌至104.65点刷新日低...",
+      "event_en": "周五（12month4day）纽约尾盘，ICEDollar Index跌0.13%，reported104.901点，美国非农就业reported告发布前维持微幅rise状态，数据发布后从105.15点附近跳水、北京时间21:38跌至104.65点刷新day低...",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
       "dir": "split",
-      "logic": "贸易数据变化 → 全球需求/供应链预期调整 → 相关货币/股市影响",
-      "logic_en": "Trade data shift → global demand / supply chain expectations adjust → related currencies / stocks impacted",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "官方数据显示，受美以对伊朗战争期间国际油价持续走高再度提振巴西出口的影响，巴西11月贸易顺差同比增长33%。",
+      "event_en": "official数据显示，受美以对伊朗战争期间international油价持续走高再度提振巴西exports的影响，巴西11monthtrade顺差同比growth33%。",
+      "assets": "美元指数 / 原油",
+      "assets_en": "USD Index / Crude Oil",
+      "dir": "split",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
         },
         {
           "type": "macro",
@@ -408,65 +446,65 @@
   ],
   "chains": [
     {
-      "title": "AI Capex链：美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4% → 在《华尔街日报》报道OpenAI本季度的营收...",
-      "title_en": "AI Capex Chain: 美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4% → 在《华尔街dayreported》reported道OpenAI本quarter的revenue...",
+      "title": "地缘链：官方数据显示，受美以对伊朗战争期间国际油价持... → 相关资产变动",
+      "title_en": "Geopolitical Chain: official数据显示，受美以对伊朗战争期间international油价持... → Asset price change",
       "status": "unverified",
       "nodes": [
         {
-          "text": "美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4%",
-          "text_en": "美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4%",
+          "text": "官方数据显示，受美以对伊朗战争期间国际油价持续走高再度提振巴西出口的影响，巴西11月贸易顺差同比增长33%",
+          "text_en": "official数据显示，受美以对伊朗战争期间international油价持续走高再度提振巴西exports的影响，巴西11monthtrade顺差同比growth33%",
           "type": "cause"
         },
         {
-          "text": "在《华尔街日报》报道OpenAI本季度的营收落后于预测后，衡量甲骨文信用风险的一项指标创下历史新高",
-          "text_en": "在《华尔街dayreported》reported道OpenAI本quarter的revenue落后于预测后，衡量甲骨文信用risk的一项指标hit下历史new high",
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
           "type": "effect"
         }
       ],
       "jargon": [
         {
-          "term": "AI Capex",
-          "term_en": "AI Capex (Capital Expenditure)",
-          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
-          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
         },
         {
-          "term": "光通信",
-          "term_en": "Optical Communications",
-          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
-          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
         },
         {
-          "term": "暗盘交易",
-          "term_en": "Grey Market Trading",
-          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
-          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
         }
       ]
     },
     {
-      "title": "央行政策链：美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨 → 白宫国家经济委员会主任凯文·哈塞特特别提到了...",
-      "title_en": "Central Bank Policy Chain: 美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise → 白宫国家经济委员会主任凯文·哈塞特特别提到了...",
+      "title": "央行政策链：白宫国家经济委员会主任凯文·哈塞特特别提到了... → 周五（12月4日）纽约尾盘，美国10年期基准...",
+      "title_en": "Central Bank Policy Chain: 白宫国家经济委员会主任凯文·哈塞特特别提到了... → 周五（12month4day）纽约尾盘，美国10year期基准...",
       "status": "unverified",
       "nodes": [
         {
-          "text": "美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨",
-          "text_en": "美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise",
+          "text": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期利率可能有助于抑制通胀，还能为削减预算赤字创造条件",
+          "text_en": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期interest rate可能有助于抑制inflation，还能为削减预算deficithit造条件",
           "type": "cause"
         },
         {
-          "text": "美国非农数据公布后，交易员维持对美联储下周加息的押注，削减对2027年进一步加息的押注",
-          "text_en": "美国非农数据公布后，交易员维持对the Fed下周rate hike的押注，削减对2027year进一步rate hike的押注",
+          "text": "华尔街策略师Ed Yardeni在美国11月就业报告公布后，放弃了此前对美联储将加息50个基点的预测",
+          "text_en": "华尔街策略师Ed Yardeni在美国11month就业reported告公布后，放弃了此前对the Fed将rate hike50个基点的预测",
           "type": "intermediate"
         },
         {
-          "text": "最新调查结果显示，由于通胀居高不下，经济学家预计美联储在未来四个月内将至少再加息两次",
-          "text_en": "最新调查结果显示，由于inflation居高不下，经济学家预计the Fed在未来四个month内将至少再rate hike两次",
+          "text": "中国物流与采购联合会今天（5日）公布11月份中国大宗商品价格指数",
+          "text_en": "中国物流与采购联合会今天（5day）公布11month份中国大宗商品价格index",
           "type": "intermediate"
         },
         {
-          "text": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期利率可能有助于抑制通胀，还能为削减预算赤字创造条件",
-          "text_en": "白宫国家经济委员会主任凯文·哈塞特特别提到了一种非主流观点，即降低短期interest rate可能有助于抑制inflation，还能为削减预算deficithit造条件",
+          "text": "周五（12月4日）纽约尾盘，美国10年期基准国债收益率跌7.89个基点，报5.0097%",
+          "text_en": "周五（12month4day）纽约尾盘，美国10year期基准government bondsyield跌7.89个基点，reported5.0097%",
           "type": "effect"
         }
       ],
@@ -492,28 +530,65 @@
       ]
     },
     {
-      "title": "宏观链：非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告 → 周五（12月4日）欧市尾盘，德国10年期国债...",
-      "title_en": "Macro Chain: 非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告 → 周五（12month4day）欧市尾盘，德国10year期government bonds...",
-      "status": "unverified",
+      "title": "能源链：周五（12月4日），纳斯达克100 ETF收... → 相关资产变动",
+      "title_en": "Energy Chain: 周五（12month4day），纳斯达克100 ETF收... → Asset price change",
+      "status": "consensus",
       "nodes": [
         {
-          "text": "非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告",
-          "text_en": "非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告",
+          "text": "周五（12月4日），纳斯达克100 ETF收跌2.64%，新兴市场ETF跌2.35%",
+          "text_en": "周五（12month4day），纳斯达克100 ETFclose down2.64%，新兴市场ETF跌2.35%",
           "type": "cause"
         },
         {
-          "text": "欧洲STOXX 600指数初步收涨0.12%，报657.46点，本周累涨约2%",
-          "text_en": "欧洲STOXX 600index初步close up0.12%，reported657.46点，本周累涨约2%",
-          "type": "intermediate"
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "霍尔木兹海峡",
+          "term_en": "Strait of Hormuz",
+          "explain": "全球约20%的石油运输必经之路。谁控制了这里，就掐住了全球能源的咽喉。",
+          "explain_en": "About 20% of global oil transport passes through here. Whoever controls it holds the world's energy throat."
         },
+        {
+          "term": "超级油轮（VLCC）",
+          "term_en": "VLCC (Very Large Crude Carrier)",
+          "explain": "能装200万桶原油的巨型油轮。VLCC运费飙升=供应受阻的先行指标。",
+          "explain_en": "Giant tanker carrying 2M barrels. VLCC freight surge = leading indicator of supply disruption."
+        },
+        {
+          "term": "OPEC+",
+          "term_en": "OPEC+",
+          "explain": "石油输出国组织及其盟友，控制全球约40%原油产量。减产=涨价，增产=跌价。",
+          "explain_en": "Oil producers' alliance controlling ~40% of global supply. Cut = price up, increase = price down."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：周五（12月4日）欧市尾盘，英国10年期国债... → 周五（12月4日）纽约尾盘，现货黄金涨1.54%",
+      "title_en": "Macro Chain: 周五（12month4day）欧市尾盘，英国10year期government bonds... → 周五（12month4day）纽约尾盘，现货gold涨1.54%",
+      "status": "unverified",
+      "nodes": [
         {
           "text": "周五（12月4日）欧市尾盘，英国10年期国债收益率跌7.8个基点，报5.181%，本周累计下跌0.7个基点",
           "text_en": "周五（12month4day）欧市尾盘，英国10year期government bondsyield跌7.8个基点，reported5.181%，本周累计fall0.7个基点",
-          "type": "intermediate"
+          "type": "cause"
         },
         {
           "text": "周五（12月4日）欧市尾盘，德国10年期国债收益率跌7个基点，报3.229%，整体低开低走",
           "text_en": "周五（12month4day）欧市尾盘，德国10year期government bondsyield跌7个基点，reported3.229%，整体低开低走",
+          "type": "intermediate"
+        },
+        {
+          "text": "周五（12月4日）纽约尾盘，ICE美元指数跌0.13%，报104.901点",
+          "text_en": "周五（12month4day）纽约尾盘，ICEDollar Index跌0.13%，reported104.901点",
+          "type": "intermediate"
+        },
+        {
+          "text": "周五（12月4日）纽约尾盘，现货黄金涨1.54%，刷新日高至3794.36美元/盎司",
+          "text_en": "周五（12month4day）纽约尾盘，现货gold涨1.54%，刷新day高至3794.36USD/盎司",
           "type": "effect"
         }
       ],
@@ -541,26 +616,26 @@
   ],
   "verifications": [
     {
-      "title": "AI Capex链：美国11月非农就业人口下降0.6万人，预期新增9万人，失业率意外下降至4% → 在《华尔街日报》报道OpenAI本季度的营收...能否持续？",
-      "title_en": "Can 'AI Capex Chain: 美国11month非农就业人口decline0.6万人，expectation新增9万人，失业率意外decline至4% → 在《华尔街dayreported》reported道OpenAI本quarter的revenue...' sustain?",
-      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
-      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "title": "地缘链：官方数据显示，受美以对伊朗战争期间国际油价持... → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: official数据显示，受美以对伊朗战争期间international油价持... → Asset price change' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
       "vars": [
-        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
-        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
-        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
-        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
       ],
       "vars_en": [
-        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
-        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
-        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
-        "A-share compute chip divergence: domestic AI chip trust crisis?"
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
       ]
     },
     {
-      "title": "央行政策链：美国就业数据意外疲弱，促使交易员降低对美联储为抑制通胀而大幅加息的押注，美债随之上涨 → 白宫国家经济委员会主任凯文·哈塞特特别提到了...能否持续？",
-      "title_en": "Can 'Central Bank Policy Chain: 美国就业数据意外疲弱，促使交易员降低对the Fed为抑制inflation而大幅rate hike的押注，US Treasuries随之rise → 白宫国家经济委员会主任凯文·哈塞特特别提到了...' sustain?",
+      "title": "央行政策链：白宫国家经济委员会主任凯文·哈塞特特别提到了... → 周五（12月4日）纽约尾盘，美国10年期基准...能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 白宫国家经济委员会主任凯文·哈塞特特别提到了... → 周五（12month4day）纽约尾盘，美国10year期基准...' sustain?",
       "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
       "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
       "vars": [
@@ -577,8 +652,26 @@
       ]
     },
     {
-      "title": "宏观链：非农就业报告发布后，美股盘初，英伟达跌7.8%，报道称该公司推迟递交10-Q报告 → 周五（12月4日）欧市尾盘，德国10年期国债...能否持续？",
-      "title_en": "Can 'Macro Chain: 非农就业reported告发布后，美股盘初，Nvidia跌7.8%，reported道称该公司推迟递交10-Qreported告 → 周五（12month4day）欧市尾盘，德国10year期government bonds...' sustain?",
+      "title": "能源链：周五（12月4日），纳斯达克100 ETF收... → 相关资产变动能否持续？",
+      "title_en": "Can 'Energy Chain: 周五（12month4day），纳斯达克100 ETF收... → Asset price change' sustain?",
+      "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
+      "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
+      "vars": [
+        "布伦特原油日内波动：单日涨幅超3%=市场开始定价封锁风险",
+        "VLCC运费指数（BDTI）：超级油轮运费飙升=船东要求额外风险补偿",
+        "后续军事行动：若出现第二次袭击，局势将质变",
+        "战略石油储备动向：若启动储备释放，说明官方认为风险可控度下降"
+      ],
+      "vars_en": [
+        "Brent intraday volatility: single-day move >3% = market pricing blockade risk",
+        "BDTI (VLCC freight index): surging rates = owners demanding risk premium",
+        "Follow-up military actions: second incident = qualitative escalation",
+        "SPR movements: if reserve release activated, officials see risk declining"
+      ]
+    },
+    {
+      "title": "宏观链：周五（12月4日）欧市尾盘，英国10年期国债... → 周五（12月4日）纽约尾盘，现货黄金涨1.54%能否持续？",
+      "title_en": "Can 'Macro Chain: 周五（12month4day）欧市尾盘，英国10year期government bonds... → 周五（12month4day）纽约尾盘，现货gold涨1.54%' sustain?",
       "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
       "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
       "vars": [
@@ -597,12 +690,12 @@
   ],
   "historical_analogies": [
     {
-      "event": "2000年互联网泡沫：Capex暴增先于盈利崩塌（1999-2001年）",
-      "event_en": "Dot-com bubble: Capex surge preceded profit collapse (1999-2001)",
-      "lesson": "当市场为单一公司IPO狂欢时，不要忘记2000年电信公司疯狂铺设光缆、随后盈利无法覆盖投入的教训。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
-      "lesson_en": "When markets celebrate a single company's IPO, remember the 2000 telecom companies frantically laying fiber, then profits failing to cover investment. Massive funding does not equal profitability validation.",
-      "diff": "2000年铺设的光缆后来确实被用了，只是用了5-10年才回本。AI基础设施的变现周期可能更短，且这次有真实的B端付费需求在支撑，不像当年很多流量是免费的。",
-      "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
     },
     {
       "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
@@ -613,12 +706,12 @@
       "diff_en": "Draghi's 2012 pledge and tools like OMT/PEPP/TPI now exist. The central bank is monitoring this line. But tool existence does not equal cost-free usage; political gaming is the key."
     },
     {
-      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
-      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
-      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
-      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
-      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
-      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+      "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
+      "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
+      "lesson": "2014-2015年美元指数从80涨至100，黄金从1300跌至1050，原油从100跌至30。美元走强周期中大宗商品无一幸免。",
+      "lesson_en": "2014-2015: DXY 80 to 100, gold $1300 to $1050, oil $100 to $30. Strong dollar cycle spares no commodity.",
+      "diff": "需关注美联储实际加息路径是否如预期，以及通胀是否支撑继续加息。当前美元周期位置与2014年不同。",
+      "diff_en": "Watch whether the Fed actually hikes as expected and whether inflation supports further hikes. Current dollar cycle position differs from 2014."
     }
   ]
 }
