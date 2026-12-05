@@ -1,0 +1,611 @@
+{
+  "date": "2026-12-06",
+  "weekday": "星期日",
+  "weekday_en": "Sunday",
+  "crawl_time": "约17:22（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 4条因果链 / 100条原始抓取",
+  "stats": [],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "据PANews援引Whale Alert监测，东八区时间12月5日0时至18:17，共有71个沉寂约16至17年的比特币地址被激活，每个地址内含50枚BTC，合计3550枚BTC。",
+      "event_en": "据PANews援引Whale Alert监测，东八区时间12month5day0时至18:17，共有71个沉寂约16至17year的Bitcoin地址被激活，每个地址内含50枚BTC，合计3550枚BTC。",
+      "assets": "比特币",
+      "assets_en": "Bitcoin",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "知情人士透露，Arini Capital Management旗下旗舰对冲基金11月延续跌势，使其今年以来的累计跌幅扩大至35%。这家专注于高收益债券的投资机构上月下跌了4.2%。（彭博）",
+      "event_en": "知情人士透露，Arini Capital Management旗下旗舰对冲基金11month延续跌势，使其今year以来的累计lossexpanded至35%。这家专注于高收益债券的投资机构上monthfall了4.2%。（彭博）",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "比特币跌破42000美元，日内跌超7%。",
+      "event_en": "Bitcoin跌破42000USD，day内drop below7%。",
+      "assets": "美元指数 / 比特币",
+      "assets_en": "USD Index / Bitcoin",
+      "dir": "down",
+      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
+      "logic_en": "Negative event → market expectations worsen → asset prices fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "中信证券发布研报称，境内产业动能转换与境外基准利率演变共振，推动中资企业境外融资格局重塑：在美债利率上行、境内新兴产业加速成长一同驱动下，中资美元债与点心债市场呈现“此消彼长”之势。",
+      "event_en": "中信证券发布研reported称，境内产业动能转换与境外基准interest rate演变共振，推动中资企业境外funding格局重塑：在US Treasuriesinterest rate上行、境内新兴产业加速成长一同驱动下，中资USD债与点心债市场呈现“此消彼长”之势。",
+      "assets": "美元指数 / 人民币 / 美债",
+      "assets_en": "USD Index / CNY / US Treasuries",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "在近期的震荡行情中，公募基金持续加大逆势布局力度。",
+      "event_en": "在近期的volatile行情中，公募基金持续加大bucking trend布局力度。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "下半年以来，消费板块逆势走强，7月至今中证消费指数涨近13%，与红利板块共同成为指数的稳定器。",
+      "event_en": "下半year以来，消费sectorbucking trend走强，7month至今中证消费index涨近13%，与红利sector共同成为index的稳定器。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "在2026年大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法。",
+      "event_en": "在2026year大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "沙特阿拉伯将连续第三个月下调其最大市场亚洲买家的所有原油价格。",
+      "event_en": "沙特阿拉伯将连续第三个month下调其最大市场亚洲买家的所有crude oil价格。",
+      "assets": "美元指数 / 原油",
+      "assets_en": "USD Index / Crude Oil",
+      "dir": "neutral",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "美国当地时间12月3日，谷歌与火狐浏览器开发商Mozilla分别宣布将弃用椭圆曲线加密算法 P-256（secp256r1）。",
+      "event_en": "美国当地时间12month3day，Google与火狐浏览器开发商Mozilla分别宣布将弃用椭圆曲线加密算法 P-256（secp256r1）。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "剑桥科技拟以15.2亿元入股苏州鼎芯，豪威集团拟以84.29亿元收购镭芯光电99.1671%股份……光通信行业的并购整合持续提速。",
+      "event_en": "剑桥科技拟以15.2亿yuan入股苏州鼎芯，豪威集团拟以84.29亿yuan收购镭芯光电99.1671%股份……光通信行业的并购整合持续提速。",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "据PANews援引Whale Alert监测，东八区时间12月5日0时至18:17，共有71个沉寂约16至17年的比特币地址被激活，每个地址内含50枚BTC，合计3550枚BTC。",
+      "event_en": "据PANews援引Whale Alert监测，东八区时间12month5day0时至18:17，共有71个沉寂约16至17year的Bitcoin地址被激活，每个地址内含50枚BTC，合计3550枚BTC。",
+      "assets": "比特币",
+      "assets_en": "Bitcoin",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "知情人士透露，Arini Capital Management旗下旗舰对冲基金11月延续跌势，使其今年以来的累计跌幅扩大至35%。这家专注于高收益债券的投资机构上月下跌了4.2%。（彭博）",
+      "event_en": "知情人士透露，Arini Capital Management旗下旗舰对冲基金11month延续跌势，使其今year以来的累计lossexpanded至35%。这家专注于高收益债券的投资机构上monthfall了4.2%。（彭博）",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "比特币跌破42000美元，日内跌超7%。",
+      "event_en": "Bitcoin跌破42000USD，day内drop below7%。",
+      "assets": "美元指数 / 比特币",
+      "assets_en": "USD Index / Bitcoin",
+      "dir": "down",
+      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
+      "logic_en": "Negative event → market expectations worsen → asset prices fall",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "中信证券发布研报称，境内产业动能转换与境外基准利率演变共振，推动中资企业境外融资格局重塑：在美债利率上行、境内新兴产业加速成长一同驱动下，中资美元债与点心债市场呈现“此消彼长”之势。",
+      "event_en": "中信证券发布研reported称，境内产业动能转换与境外基准interest rate演变共振，推动中资企业境外funding格局重塑：在US Treasuriesinterest rate上行、境内新兴产业加速成长一同驱动下，中资USD债与点心债市场呈现“此消彼长”之势。",
+      "assets": "美元指数 / 人民币 / 美债",
+      "assets_en": "USD Index / CNY / US Treasuries",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "在近期的震荡行情中，公募基金持续加大逆势布局力度。",
+      "event_en": "在近期的volatile行情中，公募基金持续加大bucking trend布局力度。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "下半年以来，消费板块逆势走强，7月至今中证消费指数涨近13%，与红利板块共同成为指数的稳定器。",
+      "event_en": "下半year以来，消费sectorbucking trend走强，7month至今中证消费index涨近13%，与红利sector共同成为index的稳定器。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "在2026年大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法。",
+      "event_en": "在2026year大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "沙特阿拉伯将连续第三个月下调其最大市场亚洲买家的所有原油价格。",
+      "event_en": "沙特阿拉伯将连续第三个month下调其最大市场亚洲买家的所有crude oil价格。",
+      "assets": "美元指数 / 原油",
+      "assets_en": "USD Index / Crude Oil",
+      "dir": "neutral",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    },
+    {
+      "event": "美国当地时间12月3日，谷歌与火狐浏览器开发商Mozilla分别宣布将弃用椭圆曲线加密算法 P-256（secp256r1）。",
+      "event_en": "美国当地时间12month3day，Google与火狐浏览器开发商Mozilla分别宣布将弃用椭圆曲线加密算法 P-256（secp256r1）。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "剑桥科技拟以15.2亿元入股苏州鼎芯，豪威集团拟以84.29亿元收购镭芯光电99.1671%股份……光通信行业的并购整合持续提速。",
+      "event_en": "剑桥科技拟以15.2亿yuan入股苏州鼎芯，豪威集团拟以84.29亿yuan收购镭芯光电99.1671%股份……光通信行业的并购整合持续提速。",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "AI Capex链：剑桥科技拟以15.2亿元入股苏州鼎芯，豪威集... → 在2026年大湾区（官洲）医学人工智能大会暨...",
+      "title_en": "AI Capex Chain: 剑桥科技拟以15.2亿yuan入股苏州鼎芯，豪威集... → 在2026year大湾区（官洲）医学人工智能大会暨...",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "剑桥科技拟以15.2亿元入股苏州鼎芯，豪威集团拟以84.29亿元收购镭芯光电99.1671%股份……光通信行业的并购整合持续提速",
+          "text_en": "剑桥科技拟以15.2亿yuan入股苏州鼎芯，豪威集团拟以84.29亿yuan收购镭芯光电99.1671%股份……光通信行业的并购整合持续提速",
+          "type": "cause"
+        },
+        {
+          "text": "在2026年大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法",
+          "text_en": "在2026year大湾区（官洲）医学人工智能大会暨金域医学大数据与人工智能生态大会上，中国工程院院士钟南山表示，不认同“未来医生会失业”的说法",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：中信证券发布研报称，境内产业动能转换与境外基... → 相关资产变动",
+      "title_en": "Central Bank Policy Chain: 中信证券发布研reported称，境内产业动能转换与境外基... → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "中信证券发布研报称，境内产业动能转换与境外基准利率演变共振",
+          "text_en": "中信证券发布研reported称，境内产业动能转换与境外基准interest rate演变共振",
+          "type": "cause"
+        },
+        {
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "鹰派",
+          "term_en": "Hawkish",
+          "explain": "央行官员倾向于加息、收紧货币政策来压制通胀的态度。",
+          "explain_en": "Central bank officials' tendency to raise rates and tighten policy to suppress inflation."
+        },
+        {
+          "term": "终点利率",
+          "term_en": "Terminal Rate",
+          "explain": "市场预期央行加息到哪个水平就会停。终点利率上移=还要加，下移=快停了。",
+          "explain_en": "The rate level at which the market expects the central bank to stop hiking."
+        },
+        {
+          "term": "国债利差",
+          "term_en": "Bond Spread",
+          "explain": "两个国家国债收益率的差额。利差走阔=市场认为某国债务风险上升。",
+          "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
+        }
+      ]
+    },
+    {
+      "title": "能源链：沙特阿拉伯将连续第三个月下调其最大市场亚洲买家的所有原油价格 → 相关资产变动",
+      "title_en": "Energy Chain: 沙特阿拉伯将连续第三个month下调其最大市场亚洲买家的所有crude oil价格 → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "沙特阿拉伯将连续第三个月下调其最大市场亚洲买家的所有原油价格",
+          "text_en": "沙特阿拉伯将连续第三个month下调其最大市场亚洲买家的所有crude oil价格",
+          "type": "cause"
+        },
+        {
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "霍尔木兹海峡",
+          "term_en": "Strait of Hormuz",
+          "explain": "全球约20%的石油运输必经之路。谁控制了这里，就掐住了全球能源的咽喉。",
+          "explain_en": "About 20% of global oil transport passes through here. Whoever controls it holds the world's energy throat."
+        },
+        {
+          "term": "超级油轮（VLCC）",
+          "term_en": "VLCC (Very Large Crude Carrier)",
+          "explain": "能装200万桶原油的巨型油轮。VLCC运费飙升=供应受阻的先行指标。",
+          "explain_en": "Giant tanker carrying 2M barrels. VLCC freight surge = leading indicator of supply disruption."
+        },
+        {
+          "term": "OPEC+",
+          "term_en": "OPEC+",
+          "explain": "石油输出国组织及其盟友，控制全球约40%原油产量。减产=涨价，增产=跌价。",
+          "explain_en": "Oil producers' alliance controlling ~40% of global supply. Cut = price up, increase = price down."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：在近期的震荡行情中，公募基金持续加大逆势布局力度 → 比特币跌破42000美元，日内跌超7%",
+      "title_en": "Macro Chain: 在近期的volatile行情中，公募基金持续加大bucking trend布局力度 → Bitcoin跌破42000USD，day内drop below7%",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "在近期的震荡行情中，公募基金持续加大逆势布局力度",
+          "text_en": "在近期的volatile行情中，公募基金持续加大bucking trend布局力度",
+          "type": "cause"
+        },
+        {
+          "text": "美国当地时间12月3日，谷歌与火狐浏览器开发商Mozilla分别宣布将弃用椭圆曲线加密算法 P-256（secp256r1）",
+          "text_en": "美国当地时间12month3day，Google与火狐浏览器开发商Mozilla分别宣布将弃用椭圆曲线加密算法 P-256（secp256r1）",
+          "type": "intermediate"
+        },
+        {
+          "text": "据PANews援引Whale Alert监测，东八区时间12月5日0时至18:17",
+          "text_en": "据PANews援引Whale Alert监测，东八区时间12month5day0时至18:17",
+          "type": "intermediate"
+        },
+        {
+          "text": "下半年以来，消费板块逆势走强，7月至今中证消费指数涨近13%，与红利板块共同成为指数的稳定器",
+          "text_en": "下半year以来，消费sectorbucking trend走强，7month至今中证消费index涨近13%，与红利sector共同成为index的稳定器",
+          "type": "intermediate"
+        },
+        {
+          "text": "比特币跌破42000美元，日内跌超7%",
+          "text_en": "Bitcoin跌破42000USD，day内drop below7%",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "AI Capex链：剑桥科技拟以15.2亿元入股苏州鼎芯，豪威集... → 在2026年大湾区（官洲）医学人工智能大会暨...能否持续？",
+      "title_en": "Can 'AI Capex Chain: 剑桥科技拟以15.2亿yuan入股苏州鼎芯，豪威集... → 在2026year大湾区（官洲）医学人工智能大会暨...' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "央行政策链：中信证券发布研报称，境内产业动能转换与境外基... → 相关资产变动能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 中信证券发布研reported称，境内产业动能转换与境外基... → Asset price change' sustain?",
+      "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
+      "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
+      "vars": [
+        "10年期国债利差：若走阔至85bp+，市场开始定价财政失控风险",
+        "劳动力成本：工资上涨是核心通胀的最后一英里，若继续走高央行确实会加息",
+        "财政预算案进展：若无法通过可信的财政方案，利差危机风险上升",
+        "传导保护工具使用条件：若被触发，等同于危机信号"
+      ],
+      "vars_en": [
+        "10Y bond spread: widening to 85bp+ = market prices fiscal loss of control",
+        "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
+        "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
+        "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    },
+    {
+      "title": "能源链：沙特阿拉伯将连续第三个月下调其最大市场亚洲买家的所有原油价格 → 相关资产变动能否持续？",
+      "title_en": "Can 'Energy Chain: 沙特阿拉伯将连续第三个month下调其最大市场亚洲买家的所有crude oil价格 → Asset price change' sustain?",
+      "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
+      "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
+      "vars": [
+        "布伦特原油日内波动：单日涨幅超3%=市场开始定价封锁风险",
+        "VLCC运费指数（BDTI）：超级油轮运费飙升=船东要求额外风险补偿",
+        "后续军事行动：若出现第二次袭击，局势将质变",
+        "战略石油储备动向：若启动储备释放，说明官方认为风险可控度下降"
+      ],
+      "vars_en": [
+        "Brent intraday volatility: single-day move >3% = market pricing blockade risk",
+        "BDTI (VLCC freight index): surging rates = owners demanding risk premium",
+        "Follow-up military actions: second incident = qualitative escalation",
+        "SPR movements: if reserve release activated, officials see risk declining"
+      ]
+    },
+    {
+      "title": "宏观链：在近期的震荡行情中，公募基金持续加大逆势布局力度 → 比特币跌破42000美元，日内跌超7%能否持续？",
+      "title_en": "Can 'Macro Chain: 在近期的volatile行情中，公募基金持续加大bucking trend布局力度 → Bitcoin跌破42000USD，day内drop below7%' sustain?",
+      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
+      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
+      "vars": [
+        "相关资产价格次日开盘方向",
+        "成交量是否异常放大（恐慌or追涨）",
+        "官方/央行是否有后续声明或澄清",
+        "关联资产是否同步反应（验证逻辑链）"
+      ],
+      "vars_en": [
+        "Related asset price direction at next open",
+        "Volume anomaly (panic or chasing)",
+        "Official/central bank follow-up statement",
+        "Correlated assets confirmation"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+    },
+    {
+      "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
+      "event_en": "2018 US-China trade war chip panic (Q4 2018)",
+      "lesson": "2018年中美贸易战期间，芯片股集体暴跌后迎来2019-2021年超级周期。恐慌往往是长期机会的起点，但需区分恐慌性杀跌和基本面恶化。",
+      "lesson_en": "During the 2018 US-China trade war, chip stocks collectively plunged then entered the 2019-2021 super cycle. Panic often marks long-term opportunity, but distinguish panic selling from fundamental deterioration.",
+      "diff": "2018年的恐慌由关税驱动，今天如果是AI芯片分化，则需关注国产替代的真实进展和盈利能力，不仅仅是情绪。",
+      "diff_en": "2018's panic was tariff-driven; if today's AI chip divergence, watch domestic substitution progress and profitability, not just sentiment."
+    },
+    {
+      "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
+      "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
+      "lesson": "2014-2015年美元指数从80涨至100，黄金从1300跌至1050，原油从100跌至30。美元走强周期中大宗商品无一幸免。",
+      "lesson_en": "2014-2015: DXY 80 to 100, gold $1300 to $1050, oil $100 to $30. Strong dollar cycle spares no commodity.",
+      "diff": "需关注美联储实际加息路径是否如预期，以及通胀是否支撑继续加息。当前美元周期位置与2014年不同。",
+      "diff_en": "Watch whether the Fed actually hikes as expected and whether inflation supports further hikes. Current dollar cycle position differs from 2014."
+    }
+  ]
+}
