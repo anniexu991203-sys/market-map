@@ -2,14 +2,107 @@
   "date": "2026-12-07",
   "weekday": "星期一",
   "weekday_en": "Monday",
-  "crawl_time": "约21:35（北京时间）",
+  "crawl_time": "约02:58（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
   "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
-  "stats": [],
+  "stats": [
+    {
+      "label": "上周五纳指收",
+      "label_en": "上周五Nasdaq收",
+      "value": "2.4%",
+      "change": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹。\n\n",
+      "change_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹。\n\n",
+      "dir": "split"
+    },
+    {
+      "label": "OpenAI和Ant",
+      "label_en": "OpenAI和Ant",
+      "value": "new low",
+      "change": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹。\n\n",
+      "change_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹。\n\n",
+      "dir": "split"
+    },
+    {
+      "label": "中证转债指数开盘下",
+      "label_en": "中证转债indexopen下",
+      "value": "0.03%",
+      "change": "中证转债指数开盘下跌0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02跌幅居前，分别下跌1.58%、1.20",
+      "change_en": "中证转债indexopenfall0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02loss居前，分别fall1.58%、1.20",
+      "dir": "split"
+    },
+    {
+      "label": "标普500指数期货",
+      "label_en": "S&P 500indexfutures",
+      "value": "0.1%",
+      "change": "美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3%。\n\n现货黄金涨至3800美元/盎司上方，日内",
+      "change_en": "美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3%。\n\n现货gold涨至3800USD/盎司上方，day内",
+      "dir": "up"
+    },
+    {
+      "label": "恒生科技指数",
+      "label_en": "Hang Seng Techindex",
+      "value": "0.01%",
+      "change": "香港恒生指数高开0.29%，报22337.25点；恒生科技指数涨0.01%。MINIMAX涨超5%，长飞光纤跌超2%，中",
+      "change_en": "香港恒生index高开0.29%，reported22337.25点；Hang Seng Techindex涨0.01%。MINIMAXsurge past5%，长飞光纤drop below2%，中",
+      "dir": "split"
+    }
+  ],
   "events": [
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹。",
+      "event_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹。",
+      "assets": "纳指 / 美元指数 / 美债 / 黄金 / 比特币",
+      "assets_en": "Nasdaq / USD Index / US Treasuries / Gold / Bitcoin",
+      "dir": "split",
+      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
+      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "中信证券研报指出，2026年11月美国新增非农就业人数大幅低于预期，休闲酒店和运输仓储拖累私人部门增长，快递业本月回落可能受到旺季招聘前置影响。",
+      "event_en": "中信证券研reported指出，2026year11month美国新增非农就业人数大幅below expectations，休闲酒店和运输仓储拖累私人部门growth，快递业本month回落可能受到旺季招聘前置影响。",
+      "assets": "OpenAI",
+      "assets_en": "OpenAI",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
     {
       "tags": [
         {
@@ -34,18 +127,60 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ],
-      "event": "据Anthropic PBC，Anthropic与OpenAI就近期密码学领域进展发布联合声明：近几个月来，在测试未公开发布的模型时...",
-      "event_en": "据Anthropic PBC，Anthropic与OpenAI就近期密码学领域进展发布联合statement：近几个month来，在测试未公开发布的模型时...",
-      "assets": "Anthropic / OpenAI",
-      "assets_en": "Anthropic / OpenAI",
+      "event": "① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制；",
+      "event_en": "① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制；",
+      "assets": "黄金 / 欧元",
+      "assets_en": "Gold / EUR",
       "dir": "neutral",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "中证转债指数开盘下跌0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02跌幅居前，分别下跌1.58%、1.20%、1.13%、1.05%、1.03%。三江转债、艾录转债、宏图转债、科博...",
+      "event_en": "中证转债indexopenfall0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02loss居前，分别fall1.58%、1.20%、1.13%、1.05%、1.03%。三江转债、艾录转债、宏图转债、科博...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是小幅降息，而是以巨大幅度降息！这样赚到的钱才能用来还债，而不是让利息越滚越多。美联储必须迅速行动。”",
+      "event_en": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是slightlyrate cut，而是以巨大幅度rate cut！这样赚到的钱才能用来还债，而不是让利息越滚越多。the Fed必须迅速行动。”",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
+      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit"
     },
     {
       "tags": [
@@ -66,89 +201,15 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
           "type": "macro",
           "text": "宏观",
           "text_en": "Macro"
         }
       ],
-      "event": "据央视报道，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。",
-      "event_en": "据央视reported道，美国司法部目前没有证据表明Nvidia或其首席执行官黄仁勋涉嫌犯罪。",
-      "assets": "英伟达",
-      "assets_en": "Nvidia",
-      "dir": "up",
-      "logic": "贸易数据变化 → 全球需求/供应链预期调整 → 相关货币/股市影响",
-      "logic_en": "Trade data shift → global demand / supply chain expectations adjust → related currencies / stocks impacted"
-    },
-    {
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        }
-      ],
-      "event": "马斯克在社交平台转发一则消息并评论称，Colossus 2数据中心的IT电力容量将在约30天内达到当前约两倍的水平。",
-      "event_en": "马斯克在社交平台转发一则消息并评论称，Colossus 2数据中心的IT电力容量将在约30天内达到当前约两倍的水平。",
-      "assets": "OpenAI",
-      "assets_en": "OpenAI",
-      "dir": "neutral",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "据PANews援引Whale Alert监测，东八区时间12月5日0时至18:17，共有71个沉寂约16至17年的比特币地址被激活，每个地址内含50枚BTC，合计3550枚BTC。",
-      "event_en": "据PANews援引Whale Alert监测，东八区时间12month5day0时至18:17，共有71个沉寂约16至17year的Bitcoin地址被激活，每个地址内含50枚BTC，合计3550枚BTC。",
-      "assets": "比特币",
-      "assets_en": "Bitcoin",
-      "dir": "neutral",
-      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
-      "logic_en": "Event occurs → market digests info → asset prices adjust"
-    },
-    {
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        }
-      ],
-      "event": "主要绿色能源指数2026年料将以大幅跑输大盘收官，美国纽约投行杰富瑞（Jefferies）全球可持续发展与转型策略主管Aniket Shah表示，其中很大一部分原因在于人工智能（AI）...",
-      "event_en": "主要绿色energyindex2026year料将以大幅跑输大盘收官，美国纽约投行杰富瑞（Jefferies）全球可持续发展与转型策略主管Aniket Shah表示，其中很大一部分原因在于人工智能（AI）...",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "当地时间12月5日，特斯拉美国官网显示，Model Y L首发版起售价上涨2000美元至63990美元，Cybertruck的不可退还下单费从250美元提高至1000美元。",
-      "event_en": "当地时间12month5day，Tesla美国官网显示，Model Y L首发版起售价rise2000USD至63990USD，Cybertruck的不可退还下单费从250USD提高至1000USD。",
-      "assets": "美元指数 / 特斯拉",
-      "assets_en": "USD Index / Tesla",
+      "event": "美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3%。 现货黄金涨至3800美元/盎司上方，日内涨超0.3%。",
+      "event_en": "美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3%。 现货gold涨至3800USD/盎司上方，day内surge past0.3%。",
+      "assets": "纳指 / 标普500 / 美元指数 / 黄金",
+      "assets_en": "Nasdaq / S&P 500 / USD Index / Gold",
       "dir": "up",
       "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
       "logic_en": "Positive event → market expectations improve → asset prices rise"
@@ -156,37 +217,89 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ],
-      "event": "AI算力产业链带动“算力金属”需求。金属铟价格从2020年不到每吨100万元涨到目前450万元左右。有头部公司拿下一笔预计不低于6.01亿美元的磷化铟衬底海外订单...",
-      "event_en": "AI算力产业链带动“算力金属”需求。金属铟价格从2020year不到每吨100万yuan涨到目前450万yuan左右。有头部公司拿下一笔预计不低于6.01亿USD的磷化铟衬底海外订单...",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
+      "event": "商品期货开盘，铂、钯、沪银主力合约涨超2%，国际铜、沪金、沪铜、沪锡、橡胶、20号胶涨超1%。对二甲苯、PTA、焦煤、聚丙烯跌超2%。",
+      "event_en": "commodity futuresopen，铂、钯、SHFE Silvermain contractsurge past2%，internationalcopper、沪金、SHFE Copper、SHFE Tin、橡胶、20号胶surge past1%。对二甲苯、PTA、焦煤、聚propylenedrop below2%。",
+      "assets": "铜",
+      "assets_en": "Copper",
       "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
     },
     {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "香港恒生指数高开0.29%，报22337.25点；恒生科技指数涨0.01%。MINIMAX涨超5%，长飞光纤跌超2%，中际旭创跌近2%。",
+      "event_en": "香港恒生index高开0.29%，reported22337.25点；Hang Seng Techindex涨0.01%。MINIMAXsurge past5%，长飞光纤drop below2%，中际旭hit跌近2%。",
+      "assets": "港股/恒生科技",
+      "assets_en": "HK stocks/Hang Seng Tech",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹。",
+      "event_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹。",
+      "assets": "纳指 / 美元指数 / 美债 / 黄金 / 比特币",
+      "assets_en": "Nasdaq / USD Index / US Treasuries / Gold / Bitcoin",
+      "dir": "split",
+      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
+      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit",
       "tags": [
         {
           "type": "ai",
           "text": "AI",
           "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
-      ],
-      "event": "成立不到三年，资产管理公司 Lunate 正寻求募集逾230亿美元资金；",
-      "event_en": "成立不到三year，资产管理公司 Lunate 正寻求募集逾230亿USDcapital；",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
-      "dir": "neutral",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
-    }
-  ],
-  "four_column_table": [
+      ]
+    },
+    {
+      "event": "中信证券研报指出，2026年11月美国新增非农就业人数大幅低于预期，休闲酒店和运输仓储拖累私人部门增长，快递业本月回落可能受到旺季招聘前置影响。",
+      "event_en": "中信证券研reported指出，2026year11month美国新增非农就业人数大幅below expectations，休闲酒店和运输仓储拖累私人部门growth，快递业本month回落可能受到旺季招聘前置影响。",
+      "assets": "OpenAI",
+      "assets_en": "OpenAI",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
     {
       "event": "美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场。",
       "event_en": "USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场。",
@@ -209,18 +322,60 @@
       ]
     },
     {
-      "event": "据Anthropic PBC，Anthropic与OpenAI就近期密码学领域进展发布联合声明：近几个月来，在测试未公开发布的模型时...",
-      "event_en": "据Anthropic PBC，Anthropic与OpenAI就近期密码学领域进展发布联合statement：近几个month来，在测试未公开发布的模型时...",
-      "assets": "Anthropic / OpenAI",
-      "assets_en": "Anthropic / OpenAI",
+      "event": "① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制；",
+      "event_en": "① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制；",
+      "assets": "黄金 / 欧元",
+      "assets_en": "Gold / EUR",
       "dir": "neutral",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "中证转债指数开盘下跌0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02跌幅居前，分别下跌1.58%、1.20%、1.13%、1.05%、1.03%。三江转债、艾录转债、宏图转债、科博...",
+      "event_en": "中证转债indexopenfall0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02loss居前，分别fall1.58%、1.20%、1.13%、1.05%、1.03%。三江转债、艾录转债、宏图转债、科博...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是小幅降息，而是以巨大幅度降息！这样赚到的钱才能用来还债，而不是让利息越滚越多。美联储必须迅速行动。”",
+      "event_en": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是slightlyrate cut，而是以巨大幅度rate cut！这样赚到的钱才能用来还债，而不是让利息越滚越多。the Fed必须迅速行动。”",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
+      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
         }
       ]
     },
@@ -241,84 +396,10 @@
       ]
     },
     {
-      "event": "据央视报道，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。",
-      "event_en": "据央视reported道，美国司法部目前没有证据表明Nvidia或其首席执行官黄仁勋涉嫌犯罪。",
-      "assets": "英伟达",
-      "assets_en": "Nvidia",
-      "dir": "up",
-      "logic": "贸易数据变化 → 全球需求/供应链预期调整 → 相关货币/股市影响",
-      "logic_en": "Trade data shift → global demand / supply chain expectations adjust → related currencies / stocks impacted",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "马斯克在社交平台转发一则消息并评论称，Colossus 2数据中心的IT电力容量将在约30天内达到当前约两倍的水平。",
-      "event_en": "马斯克在社交平台转发一则消息并评论称，Colossus 2数据中心的IT电力容量将在约30天内达到当前约两倍的水平。",
-      "assets": "OpenAI",
-      "assets_en": "OpenAI",
-      "dir": "neutral",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        }
-      ]
-    },
-    {
-      "event": "据PANews援引Whale Alert监测，东八区时间12月5日0时至18:17，共有71个沉寂约16至17年的比特币地址被激活，每个地址内含50枚BTC，合计3550枚BTC。",
-      "event_en": "据PANews援引Whale Alert监测，东八区时间12month5day0时至18:17，共有71个沉寂约16至17year的Bitcoin地址被激活，每个地址内含50枚BTC，合计3550枚BTC。",
-      "assets": "比特币",
-      "assets_en": "Bitcoin",
-      "dir": "neutral",
-      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
-      "logic_en": "Event occurs → market digests info → asset prices adjust",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "主要绿色能源指数2026年料将以大幅跑输大盘收官，美国纽约投行杰富瑞（Jefferies）全球可持续发展与转型策略主管Aniket Shah表示，其中很大一部分原因在于人工智能（AI）...",
-      "event_en": "主要绿色energyindex2026year料将以大幅跑输大盘收官，美国纽约投行杰富瑞（Jefferies）全球可持续发展与转型策略主管Aniket Shah表示，其中很大一部分原因在于人工智能（AI）...",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        }
-      ]
-    },
-    {
-      "event": "当地时间12月5日，特斯拉美国官网显示，Model Y L首发版起售价上涨2000美元至63990美元，Cybertruck的不可退还下单费从250美元提高至1000美元。",
-      "event_en": "当地时间12month5day，Tesla美国官网显示，Model Y L首发版起售价rise2000USD至63990USD，Cybertruck的不可退还下单费从250USD提高至1000USD。",
-      "assets": "美元指数 / 特斯拉",
-      "assets_en": "USD Index / Tesla",
+      "event": "美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3%。 现货黄金涨至3800美元/盎司上方，日内涨超0.3%。",
+      "event_en": "美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3%。 现货gold涨至3800USD/盎司上方，day内surge past0.3%。",
+      "assets": "纳指 / 标普500 / 美元指数 / 黄金",
+      "assets_en": "Nasdaq / S&P 500 / USD Index / Gold",
       "dir": "up",
       "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
       "logic_en": "Positive event → market expectations improve → asset prices rise",
@@ -331,67 +412,57 @@
       ]
     },
     {
-      "event": "AI算力产业链带动“算力金属”需求。金属铟价格从2020年不到每吨100万元涨到目前450万元左右。有头部公司拿下一笔预计不低于6.01亿美元的磷化铟衬底海外订单...",
-      "event_en": "AI算力产业链带动“算力金属”需求。金属铟价格从2020year不到每吨100万yuan涨到目前450万yuan左右。有头部公司拿下一笔预计不低于6.01亿USD的磷化铟衬底海外订单...",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
+      "event": "商品期货开盘，铂、钯、沪银主力合约涨超2%，国际铜、沪金、沪铜、沪锡、橡胶、20号胶涨超1%。对二甲苯、PTA、焦煤、聚丙烯跌超2%。",
+      "event_en": "commodity futuresopen，铂、钯、SHFE Silvermain contractsurge past2%，internationalcopper、沪金、SHFE Copper、SHFE Tin、橡胶、20号胶surge past1%。对二甲苯、PTA、焦煤、聚propylenedrop below2%。",
+      "assets": "铜",
+      "assets_en": "Copper",
       "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     },
     {
-      "event": "成立不到三年，资产管理公司 Lunate 正寻求募集逾230亿美元资金；",
-      "event_en": "成立不到三year，资产管理公司 Lunate 正寻求募集逾230亿USDcapital；",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
-      "dir": "neutral",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "event": "香港恒生指数高开0.29%，报22337.25点；恒生科技指数涨0.01%。MINIMAX涨超5%，长飞光纤跌超2%，中际旭创跌近2%。",
+      "event_en": "香港恒生index高开0.29%，reported22337.25点；Hang Seng Techindex涨0.01%。MINIMAXsurge past5%，长飞光纤drop below2%，中际旭hit跌近2%。",
+      "assets": "港股/恒生科技",
+      "assets_en": "HK stocks/Hang Seng Tech",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     }
   ],
   "chains": [
     {
-      "title": "AI Capex链：据Anthropic PBC，Anthrop... → 主要绿色能源指数2026年料将以大幅跑输大盘收官",
-      "title_en": "AI Capex Chain: 据Anthropic PBC，Anthrop... → 主要绿色energyindex2026year料将以大幅跑输大盘收官",
+      "title": "AI Capex链：野村估计，SK海力士HBM平均售价将从202... → 中信证券研报指出，2026年11月美国新增非...",
+      "title_en": "AI Capex Chain: 野村估计，SK海力士HBM平均售价将从202... → 中信证券研reported指出，2026year11month美国新增非...",
       "status": "unverified",
       "nodes": [
         {
-          "text": "据Anthropic PBC，Anthropic与OpenAI就近期密码学领域进展发布联合声明...",
-          "text_en": "据Anthropic PBC，Anthropic与OpenAI就近期密码学领域进展发布联合statement...",
+          "text": "野村估计，SK海力士HBM平均售价将从2026年第四季度的每GB 14.1美元升至2027年第...",
+          "text_en": "野村估计，SK海力士HBM平均售价将从2026year第四quarter的每GB 14.1USD升至2027year第...",
           "type": "cause"
         },
         {
-          "text": "AI算力产业链带动“算力金属”需求",
-          "text_en": "AI算力产业链带动“算力金属”需求",
+          "text": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹",
+          "text_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹",
           "type": "intermediate"
         },
         {
-          "text": "成立不到三年，资产管理公司 Lunate 正寻求募集逾230亿美元资金",
-          "text_en": "成立不到三year，资产管理公司 Lunate 正寻求募集逾230亿USDcapital",
-          "type": "intermediate"
-        },
-        {
-          "text": "马斯克在社交平台转发一则消息并评论称，Colossus 2数据中心的IT电力容量将在约30天内达到当前约两倍的水平",
-          "text_en": "马斯克在社交平台转发一则消息并评论称，Colossus 2数据中心的IT电力容量将在约30天内达到当前约两倍的水平",
-          "type": "intermediate"
-        },
-        {
-          "text": "主要绿色能源指数2026年料将以大幅跑输大盘收官",
-          "text_en": "主要绿色energyindex2026year料将以大幅跑输大盘收官",
+          "text": "中信证券研报指出，2026年11月美国新增非农就业人数大幅低于预期",
+          "text_en": "中信证券研reported指出，2026year11month美国新增非农就业人数大幅below expectations",
           "type": "effect"
         }
       ],
@@ -417,8 +488,8 @@
       ]
     },
     {
-      "title": "央行政策链：美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场 → 相关资产变动",
-      "title_en": "Central Bank Policy Chain: USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场 → Asset price change",
+      "title": "央行政策链：美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场 → ① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制",
+      "title_en": "Central Bank Policy Chain: USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场 → ① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制",
       "status": "unverified",
       "nodes": [
         {
@@ -427,8 +498,13 @@
           "type": "cause"
         },
         {
-          "text": "相关资产上涨",
-          "text_en": "Related assets rise",
+          "text": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是小幅降息，而是以巨大幅度降息！这样赚到的钱才能用来还债，而不是让利息越滚越多",
+          "text_en": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是slightlyrate cut，而是以巨大幅度rate cut！这样赚到的钱才能用来还债，而不是让利息越滚越多",
+          "type": "intermediate"
+        },
+        {
+          "text": "① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制",
+          "text_en": "① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制",
           "type": "effect"
         }
       ],
@@ -454,23 +530,28 @@
       ]
     },
     {
-      "title": "宏观链：据PANews援引Whale Alert监测 → 据央视报道，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪",
-      "title_en": "Macro Chain: 据PANews援引Whale Alert监测 → 据央视reported道，美国司法部目前没有证据表明Nvidia或其首席执行官黄仁勋涉嫌犯罪",
-      "status": "unverified",
+      "title": "宏观链：美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3% → 中证转债指数开盘下跌0.03%",
+      "title_en": "Macro Chain: 美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3% → 中证转债indexopenfall0.03%",
+      "status": "consensus",
       "nodes": [
         {
-          "text": "据PANews援引Whale Alert监测，东八区时间12月5日0时至18:17",
-          "text_en": "据PANews援引Whale Alert监测，东八区时间12month5day0时至18:17",
+          "text": "美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3%",
+          "text_en": "美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3%",
           "type": "cause"
         },
         {
-          "text": "当地时间12月5日，特斯拉美国官网显示，Model Y L首发版起售价上涨2000美元至639...",
-          "text_en": "当地时间12month5day，Tesla美国官网显示，Model Y L首发版起售价rise2000USD至639...",
+          "text": "商品期货开盘，铂、钯、沪银主力合约涨超2%，国际铜、沪金、沪铜、沪锡、橡胶、20号胶涨超1%",
+          "text_en": "commodity futuresopen，铂、钯、SHFE Silvermain contractsurge past2%，internationalcopper、沪金、SHFE Copper、SHFE Tin、橡胶、20号胶surge past1%",
           "type": "intermediate"
         },
         {
-          "text": "据央视报道，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪",
-          "text_en": "据央视reported道，美国司法部目前没有证据表明Nvidia或其首席执行官黄仁勋涉嫌犯罪",
+          "text": "香港恒生指数高开0.29%，报22337.25点；恒生科技指数涨0.01%",
+          "text_en": "香港恒生index高开0.29%，reported22337.25点；Hang Seng Techindex涨0.01%",
+          "type": "intermediate"
+        },
+        {
+          "text": "中证转债指数开盘下跌0.03%",
+          "text_en": "中证转债indexopenfall0.03%",
           "type": "effect"
         }
       ],
@@ -498,8 +579,8 @@
   ],
   "verifications": [
     {
-      "title": "AI Capex链：据Anthropic PBC，Anthrop... → 主要绿色能源指数2026年料将以大幅跑输大盘收官能否持续？",
-      "title_en": "Can 'AI Capex Chain: 据Anthropic PBC，Anthrop... → 主要绿色energyindex2026year料将以大幅跑输大盘收官' sustain?",
+      "title": "AI Capex链：野村估计，SK海力士HBM平均售价将从202... → 中信证券研报指出，2026年11月美国新增非...能否持续？",
+      "title_en": "Can 'AI Capex Chain: 野村估计，SK海力士HBM平均售价将从202... → 中信证券研reported指出，2026year11month美国新增非...' sustain?",
       "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
       "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
       "vars": [
@@ -516,8 +597,8 @@
       ]
     },
     {
-      "title": "央行政策链：美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场 → 相关资产变动能否持续？",
-      "title_en": "Can 'Central Bank Policy Chain: USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场 → Asset price change' sustain?",
+      "title": "央行政策链：美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场 → ① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场 → ① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制' sustain?",
       "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
       "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
       "vars": [
@@ -534,8 +615,8 @@
       ]
     },
     {
-      "title": "宏观链：据PANews援引Whale Alert监测 → 据央视报道，美国司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪能否持续？",
-      "title_en": "Can 'Macro Chain: 据PANews援引Whale Alert监测 → 据央视reported道，美国司法部目前没有证据表明Nvidia或其首席执行官黄仁勋涉嫌犯罪' sustain?",
+      "title": "宏观链：美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3% → 中证转债指数开盘下跌0.03%能否持续？",
+      "title_en": "Can 'Macro Chain: 美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3% → 中证转债indexopenfall0.03%' sustain?",
       "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
       "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
       "vars": [
@@ -576,6 +657,14 @@
       "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
       "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
       "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+    },
+    {
+      "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
+      "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
+      "lesson": "2014-2015年美元指数从80涨至100，黄金从1300跌至1050，原油从100跌至30。美元走强周期中大宗商品无一幸免。",
+      "lesson_en": "2014-2015: DXY 80 to 100, gold $1300 to $1050, oil $100 to $30. Strong dollar cycle spares no commodity.",
+      "diff": "需关注美联储实际加息路径是否如预期，以及通胀是否支撑继续加息。当前美元周期位置与2014年不同。",
+      "diff_en": "Watch whether the Fed actually hikes as expected and whether inflation supports further hikes. Current dollar cycle position differs from 2014."
     }
   ]
 }
