@@ -2,62 +2,32 @@
   "date": "2026-12-07",
   "weekday": "星期一",
   "weekday_en": "Monday",
-  "crawl_time": "约02:58（北京时间）",
+  "crawl_time": "约12:45（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
   "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
-  "stats": [
-    {
-      "label": "上周五纳指收",
-      "label_en": "上周五Nasdaq收",
-      "value": "2.4%",
-      "change": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹。\n\n",
-      "change_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹。\n\n",
-      "dir": "split"
-    },
-    {
-      "label": "OpenAI和Ant",
-      "label_en": "OpenAI和Ant",
-      "value": "new low",
-      "change": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹。\n\n",
-      "change_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹。\n\n",
-      "dir": "split"
-    },
-    {
-      "label": "中证转债指数开盘下",
-      "label_en": "中证转债indexopen下",
-      "value": "0.03%",
-      "change": "中证转债指数开盘下跌0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02跌幅居前，分别下跌1.58%、1.20",
-      "change_en": "中证转债indexopenfall0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02loss居前，分别fall1.58%、1.20",
-      "dir": "split"
-    },
-    {
-      "label": "标普500指数期货",
-      "label_en": "S&P 500indexfutures",
-      "value": "0.1%",
-      "change": "美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3%。\n\n现货黄金涨至3800美元/盎司上方，日内",
-      "change_en": "美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3%。\n\n现货gold涨至3800USD/盎司上方，day内",
-      "dir": "up"
-    },
-    {
-      "label": "恒生科技指数",
-      "label_en": "Hang Seng Techindex",
-      "value": "0.01%",
-      "change": "香港恒生指数高开0.29%，报22337.25点；恒生科技指数涨0.01%。MINIMAX涨超5%，长飞光纤跌超2%，中",
-      "change_en": "香港恒生index高开0.29%，reported22337.25点；Hang Seng Techindex涨0.01%。MINIMAXsurge past5%，长飞光纤drop below2%，中",
-      "dir": "split"
-    }
-  ],
+  "stats": [],
   "events": [
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "特斯拉美股盘前下挫，跌超11%；SpaceX盘前拉升，涨超2%，报道称，特斯拉已终止与SpaceX有关两家公司合并的谈判。",
+      "event_en": "Tesla美股pre-market下挫，drop below11%；SpaceXpre-marketrally，surge past2%，reported道称，Tesla已终止与SpaceX有关两家公司合并的谈判。",
+      "assets": "特斯拉",
+      "assets_en": "Tesla",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
         {
           "type": "central-bank",
           "text": "央行",
@@ -67,59 +37,12 @@
           "type": "energy",
           "text": "能源",
           "text_en": "Energy"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
         }
       ],
-      "event": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹。",
-      "event_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹。",
-      "assets": "纳指 / 美元指数 / 美债 / 黄金 / 比特币",
-      "assets_en": "Nasdaq / USD Index / US Treasuries / Gold / Bitcoin",
-      "dir": "split",
-      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
-      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit"
-    },
-    {
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ],
-      "event": "中信证券研报指出，2026年11月美国新增非农就业人数大幅低于预期，休闲酒店和运输仓储拖累私人部门增长，快递业本月回落可能受到旺季招聘前置影响。",
-      "event_en": "中信证券研reported指出，2026year11month美国新增非农就业人数大幅below expectations，休闲酒店和运输仓储拖累私人部门growth，快递业本month回落可能受到旺季招聘前置影响。",
-      "assets": "OpenAI",
-      "assets_en": "OpenAI",
-      "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
-    },
-    {
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        }
-      ],
-      "event": "美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场。",
-      "event_en": "USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场。",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
+      "event": "欧洲央行管委兼德国央行行长Nagel：如果欧洲央行下周四加息，不应感到意外。",
+      "event_en": "欧洲central bank管委兼德国central bank行长Nagel：如果欧洲central bank下周四rate hike，不应感到意外。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "up",
       "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
       "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit"
@@ -127,25 +50,79 @@
     {
       "tags": [
         {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "欧元兑美元扩大涨幅，上涨0.4%，刷新日内新高至1.0867。",
+      "event_en": "EUR兑USD扩rally幅，rise0.4%，刷新day内new high至1.0867。",
+      "assets": "美元指数 / 欧元",
+      "assets_en": "USD Index / EUR",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise"
+    },
+    {
+      "tags": [
         {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "为微软、Meta Platforms和Anthropic等科技巨头提供人工智能(AI)算力的新兴云服务商，由于数据中心融资、审批和建设面临挑战，到2030年的资本支出预计将比此前预测低约40%。",
+      "event_en": "为Microsoft、Meta Platforms和Anthropic等科技巨头提供人工智能(AI)算力的新兴云服务商，由于数据中心funding、审批和建设面临挑战，到2030year的资本expenditure预计将比此前预测低约40%。",
+      "assets": "美元指数 / Anthropic",
+      "assets_en": "USD Index / Anthropic",
+      "dir": "split",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
         {
           "type": "macro",
           "text": "宏观",
           "text_en": "Macro"
         }
       ],
-      "event": "① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制；",
-      "event_en": "① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制；",
-      "assets": "黄金 / 欧元",
-      "assets_en": "Gold / EUR",
+      "event": "在岸人民币兑美元北京时间16:30官方收报6.6651，较上一交易日官方收盘价涨59点，较上日夜盘收盘跌1点。",
+      "event_en": "在岸CNY兑USD北京时间16:30officialclosed at6.6651，较上一交易dayofficialclose价涨59点，较上day夜盘close跌1点。",
+      "assets": "美元指数 / 人民币",
+      "assets_en": "USD Index / CNY",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "蓝色起源（Blue Origin）宣布完成超过100亿美元的A轮融资，投资方包括亚马逊、英伟达和OpenAI。",
+      "event_en": "蓝色起源（Blue Origin）宣布完成超过100亿USD的A轮funding，投资方包括Amazon、Nvidia和OpenAI。",
+      "assets": "美元指数 / 英伟达 / OpenAI",
+      "assets_en": "USD Index / Nvidia / OpenAI",
+      "dir": "neutral",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "欧元区三季度GDP季环比终值 0.4%，预期 0.4%，初值 0.4%。",
+      "event_en": "EUR区三quarterGDP季环比终值 0.4%，expectation 0.4%，初值 0.4%。",
+      "assets": "欧元",
+      "assets_en": "EUR",
       "dir": "neutral",
       "logic": "事件发生 → 市场消化信息 → 资产价格调整",
       "logic_en": "Event occurs → market digests info → asset prices adjust"
@@ -158,153 +135,69 @@
           "text_en": "Macro"
         }
       ],
-      "event": "中证转债指数开盘下跌0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02跌幅居前，分别下跌1.58%、1.20%、1.13%、1.05%、1.03%。三江转债、艾录转债、宏图转债、科博...",
-      "event_en": "中证转债indexopenfall0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02loss居前，分别fall1.58%、1.20%、1.13%、1.05%、1.03%。三江转债、艾录转债、宏图转债、科博...",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+      "event": "欧元区三季度GDP同比终值 1.3%，预期 1.3%，初值 1.3%。",
+      "event_en": "EUR区三quarterGDP同比终值 1.3%，expectation 1.3%，初值 1.3%。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
     },
     {
       "tags": [
         {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
         }
       ],
-      "event": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是小幅降息，而是以巨大幅度降息！这样赚到的钱才能用来还债，而不是让利息越滚越多。美联储必须迅速行动。”",
-      "event_en": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是slightlyrate cut，而是以巨大幅度rate cut！这样赚到的钱才能用来还债，而不是让利息越滚越多。the Fed必须迅速行动。”",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "美股盘前，存储芯片股普跌，SK海力士跌约3%，闪迪跌约3%，美光科技跌约3%，希捷科技跌约2%。",
+      "event_en": "美股pre-market，memory chips股普跌，SK海力士跌约3%，闪迪跌约3%，美光科技跌约3%，希捷科技跌约2%。",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
       "dir": "down",
-      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
-      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit"
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
     },
     {
       "tags": [
         {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
         }
       ],
-      "event": "野村估计，SK海力士HBM平均售价将从2026年第四季度的每GB 14.1美元升至2027年第一季度的19.0美元，在该行模型中高于普通DRAM。",
-      "event_en": "野村估计，SK海力士HBM平均售价将从2026year第四quarter的每GB 14.1USD升至2027year第一quarter的19.0USD，在该行模型中高于普通DRAM。",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3%。 现货黄金涨至3800美元/盎司上方，日内涨超0.3%。",
-      "event_en": "美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3%。 现货gold涨至3800USD/盎司上方，day内surge past0.3%。",
-      "assets": "纳指 / 标普500 / 美元指数 / 黄金",
-      "assets_en": "Nasdaq / S&P 500 / USD Index / Gold",
-      "dir": "up",
-      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
-      "logic_en": "Positive event → market expectations improve → asset prices rise"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "商品期货开盘，铂、钯、沪银主力合约涨超2%，国际铜、沪金、沪铜、沪锡、橡胶、20号胶涨超1%。对二甲苯、PTA、焦煤、聚丙烯跌超2%。",
-      "event_en": "commodity futuresopen，铂、钯、SHFE Silvermain contractsurge past2%，internationalcopper、沪金、SHFE Copper、SHFE Tin、橡胶、20号胶surge past1%。对二甲苯、PTA、焦煤、聚propylenedrop below2%。",
-      "assets": "铜",
-      "assets_en": "Copper",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "香港恒生指数高开0.29%，报22337.25点；恒生科技指数涨0.01%。MINIMAX涨超5%，长飞光纤跌超2%，中际旭创跌近2%。",
-      "event_en": "香港恒生index高开0.29%，reported22337.25点；Hang Seng Techindex涨0.01%。MINIMAXsurge past5%，长飞光纤drop below2%，中际旭hit跌近2%。",
-      "assets": "港股/恒生科技",
-      "assets_en": "HK stocks/Hang Seng Tech",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+      "event": "英伟达美股盘前跌幅扩大，现跌超4%。",
+      "event_en": "Nvidia美股pre-marketlossexpanded，现drop below4%。",
+      "assets": "英伟达",
+      "assets_en": "Nvidia",
+      "dir": "down",
+      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
+      "logic_en": "Negative event → market expectations worsen → asset prices fall"
     }
   ],
   "four_column_table": [
     {
-      "event": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹。",
-      "event_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹。",
-      "assets": "纳指 / 美元指数 / 美债 / 黄金 / 比特币",
-      "assets_en": "Nasdaq / USD Index / US Treasuries / Gold / Bitcoin",
+      "event": "特斯拉美股盘前下挫，跌超11%；SpaceX盘前拉升，涨超2%，报道称，特斯拉已终止与SpaceX有关两家公司合并的谈判。",
+      "event_en": "Tesla美股pre-market下挫，drop below11%；SpaceXpre-marketrally，surge past2%，reported道称，Tesla已终止与SpaceX有关两家公司合并的谈判。",
+      "assets": "特斯拉",
+      "assets_en": "Tesla",
       "dir": "split",
-      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
-      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     },
     {
-      "event": "中信证券研报指出，2026年11月美国新增非农就业人数大幅低于预期，休闲酒店和运输仓储拖累私人部门增长，快递业本月回落可能受到旺季招聘前置影响。",
-      "event_en": "中信证券研reported指出，2026year11month美国新增非农就业人数大幅below expectations，休闲酒店和运输仓储拖累私人部门growth，快递业本month回落可能受到旺季招聘前置影响。",
-      "assets": "OpenAI",
-      "assets_en": "OpenAI",
-      "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场。",
-      "event_en": "USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场。",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
+      "event": "欧洲央行管委兼德国央行行长Nagel：如果欧洲央行下周四加息，不应感到意外。",
+      "event_en": "欧洲central bank管委兼德国central bank行长Nagel：如果欧洲central bank下周四rate hike，不应感到意外。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "up",
       "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
       "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit",
@@ -315,91 +208,17 @@
           "text_en": "Central Bank"
         },
         {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
         }
       ]
     },
     {
-      "event": "① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制；",
-      "event_en": "① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制；",
-      "assets": "黄金 / 欧元",
-      "assets_en": "Gold / EUR",
-      "dir": "neutral",
-      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
-      "logic_en": "Event occurs → market digests info → asset prices adjust",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "中证转债指数开盘下跌0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02跌幅居前，分别下跌1.58%、1.20%、1.13%、1.05%、1.03%。三江转债、艾录转债、宏图转债、科博...",
-      "event_en": "中证转债indexopenfall0.03%。联瑞转债、鼎龙转债、华峰转债、本川转债、震裕转02loss居前，分别fall1.58%、1.20%、1.13%、1.05%、1.03%。三江转债、艾录转债、宏图转债、科博...",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是小幅降息，而是以巨大幅度降息！这样赚到的钱才能用来还债，而不是让利息越滚越多。美联储必须迅速行动。”",
-      "event_en": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是slightlyrate cut，而是以巨大幅度rate cut！这样赚到的钱才能用来还债，而不是让利息越滚越多。the Fed必须迅速行动。”",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "down",
-      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
-      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "野村估计，SK海力士HBM平均售价将从2026年第四季度的每GB 14.1美元升至2027年第一季度的19.0美元，在该行模型中高于普通DRAM。",
-      "event_en": "野村估计，SK海力士HBM平均售价将从2026year第四quarter的每GB 14.1USD升至2027year第一quarter的19.0USD，在该行模型中高于普通DRAM。",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3%。 现货黄金涨至3800美元/盎司上方，日内涨超0.3%。",
-      "event_en": "美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3%。 现货gold涨至3800USD/盎司上方，day内surge past0.3%。",
-      "assets": "纳指 / 标普500 / 美元指数 / 黄金",
-      "assets_en": "Nasdaq / S&P 500 / USD Index / Gold",
+      "event": "欧元兑美元扩大涨幅，上涨0.4%，刷新日内新高至1.0867。",
+      "event_en": "EUR兑USD扩rally幅，rise0.4%，刷新day内new high至1.0867。",
+      "assets": "美元指数 / 欧元",
+      "assets_en": "USD Index / EUR",
       "dir": "up",
       "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
       "logic_en": "Positive event → market expectations improve → asset prices rise",
@@ -412,10 +231,26 @@
       ]
     },
     {
-      "event": "商品期货开盘，铂、钯、沪银主力合约涨超2%，国际铜、沪金、沪铜、沪锡、橡胶、20号胶涨超1%。对二甲苯、PTA、焦煤、聚丙烯跌超2%。",
-      "event_en": "commodity futuresopen，铂、钯、SHFE Silvermain contractsurge past2%，internationalcopper、沪金、SHFE Copper、SHFE Tin、橡胶、20号胶surge past1%。对二甲苯、PTA、焦煤、聚propylenedrop below2%。",
-      "assets": "铜",
-      "assets_en": "Copper",
+      "event": "为微软、Meta Platforms和Anthropic等科技巨头提供人工智能(AI)算力的新兴云服务商，由于数据中心融资、审批和建设面临挑战，到2030年的资本支出预计将比此前预测低约40%。",
+      "event_en": "为Microsoft、Meta Platforms和Anthropic等科技巨头提供人工智能(AI)算力的新兴云服务商，由于数据中心funding、审批和建设面临挑战，到2030year的资本expenditure预计将比此前预测低约40%。",
+      "assets": "美元指数 / Anthropic",
+      "assets_en": "USD Index / Anthropic",
+      "dir": "split",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "在岸人民币兑美元北京时间16:30官方收报6.6651，较上一交易日官方收盘价涨59点，较上日夜盘收盘跌1点。",
+      "event_en": "在岸CNY兑USD北京时间16:30officialclosed at6.6651，较上一交易dayofficialclose价涨59点，较上day夜盘close跌1点。",
+      "assets": "美元指数 / 人民币",
+      "assets_en": "USD Index / CNY",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
@@ -428,13 +263,29 @@
       ]
     },
     {
-      "event": "香港恒生指数高开0.29%，报22337.25点；恒生科技指数涨0.01%。MINIMAX涨超5%，长飞光纤跌超2%，中际旭创跌近2%。",
-      "event_en": "香港恒生index高开0.29%，reported22337.25点；Hang Seng Techindex涨0.01%。MINIMAXsurge past5%，长飞光纤drop below2%，中际旭hit跌近2%。",
-      "assets": "港股/恒生科技",
-      "assets_en": "HK stocks/Hang Seng Tech",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "event": "蓝色起源（Blue Origin）宣布完成超过100亿美元的A轮融资，投资方包括亚马逊、英伟达和OpenAI。",
+      "event_en": "蓝色起源（Blue Origin）宣布完成超过100亿USD的A轮funding，投资方包括Amazon、Nvidia和OpenAI。",
+      "assets": "美元指数 / 英伟达 / OpenAI",
+      "assets_en": "USD Index / Nvidia / OpenAI",
+      "dir": "neutral",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "欧元区三季度GDP季环比终值 0.4%，预期 0.4%，初值 0.4%。",
+      "event_en": "EUR区三quarterGDP季环比终值 0.4%，expectation 0.4%，初值 0.4%。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
       "tags": [
         {
           "type": "macro",
@@ -442,27 +293,75 @@
           "text_en": "Macro"
         }
       ]
+    },
+    {
+      "event": "欧元区三季度GDP同比终值 1.3%，预期 1.3%，初值 1.3%。",
+      "event_en": "EUR区三quarterGDP同比终值 1.3%，expectation 1.3%，初值 1.3%。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美股盘前，存储芯片股普跌，SK海力士跌约3%，闪迪跌约3%，美光科技跌约3%，希捷科技跌约2%。",
+      "event_en": "美股pre-market，memory chips股普跌，SK海力士跌约3%，闪迪跌约3%，美光科技跌约3%，希捷科技跌约2%。",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
+      "dir": "down",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "英伟达美股盘前跌幅扩大，现跌超4%。",
+      "event_en": "Nvidia美股pre-marketlossexpanded，现drop below4%。",
+      "assets": "英伟达",
+      "assets_en": "Nvidia",
+      "dir": "down",
+      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
+      "logic_en": "Negative event → market expectations worsen → asset prices fall",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
     }
   ],
   "chains": [
     {
-      "title": "AI Capex链：野村估计，SK海力士HBM平均售价将从202... → 中信证券研报指出，2026年11月美国新增非...",
-      "title_en": "AI Capex Chain: 野村估计，SK海力士HBM平均售价将从202... → 中信证券研reported指出，2026year11month美国新增非...",
-      "status": "unverified",
+      "title": "AI Capex链：为微软、Meta Platforms和Ant... → 蓝色起源（Blue Origin）宣布完成超...",
+      "title_en": "AI Capex Chain: 为Microsoft、Meta Platforms和Ant... → 蓝色起源（Blue Origin）宣布完成超...",
+      "status": "consensus",
       "nodes": [
         {
-          "text": "野村估计，SK海力士HBM平均售价将从2026年第四季度的每GB 14.1美元升至2027年第...",
-          "text_en": "野村估计，SK海力士HBM平均售价将从2026year第四quarter的每GB 14.1USD升至2027year第...",
+          "text": "为微软、Meta Platforms和Anthropic等科技巨头提供人工智能(AI)算力的新...",
+          "text_en": "为Microsoft、Meta Platforms和Anthropic等科技巨头提供人工智能(AI)算力的新...",
           "type": "cause"
         },
         {
-          "text": "上周五纳指收跌2.4%，英伟达重挫8%，甲骨文逼近三年半低点；黄金、美债上涨，油价下跌；比特币周日从近三年低点反弹",
-          "text_en": "上周五Nasdaqclose down2.4%，Nvidia重挫8%，甲骨文逼近三year半低点；gold、US Treasuriesrise，油价fall；Bitcoin周day从近三year低点反弹",
+          "text": "美股盘前，存储芯片股普跌，SK海力士跌约3%，闪迪跌约3%，美光科技跌约3%，希捷科技跌约2%",
+          "text_en": "美股pre-market，memory chips股普跌，SK海力士跌约3%，闪迪跌约3%，美光科技跌约3%，希捷科技跌约2%",
           "type": "intermediate"
         },
         {
-          "text": "中信证券研报指出，2026年11月美国新增非农就业人数大幅低于预期",
-          "text_en": "中信证券研reported指出，2026year11month美国新增非农就业人数大幅below expectations",
+          "text": "蓝色起源（Blue Origin）宣布完成超过100亿美元的A轮融资，投资方包括亚马逊、英伟达和OpenAI",
+          "text_en": "蓝色起源（Blue Origin）宣布完成超过100亿USD的A轮funding，投资方包括Amazon、Nvidia和OpenAI",
           "type": "effect"
         }
       ],
@@ -488,23 +387,18 @@
       ]
     },
     {
-      "title": "央行政策链：美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场 → ① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制",
-      "title_en": "Central Bank Policy Chain: USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场 → ① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制",
+      "title": "央行政策链：欧洲央行管委兼德国央行行长Nagel：如果欧洲央行下周四加息，不应感到意外 → 相关资产变动",
+      "title_en": "Central Bank Policy Chain: 欧洲central bank管委兼德国central bank行长Nagel：如果欧洲central bank下周四rate hike，不应感到意外 → Asset price change",
       "status": "unverified",
       "nodes": [
         {
-          "text": "美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场",
-          "text_en": "USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场",
+          "text": "欧洲央行管委兼德国央行行长Nagel：如果欧洲央行下周四加息，不应感到意外",
+          "text_en": "欧洲central bank管委兼德国central bank行长Nagel：如果欧洲central bank下周四rate hike，不应感到意外",
           "type": "cause"
         },
         {
-          "text": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是小幅降息，而是以巨大幅度降息！这样赚到的钱才能用来还债，而不是让利息越滚越多",
-          "text_en": "特朗普在社交媒体上发布的一篇全大写帖子中表示：“我们需要的不是slightlyrate cut，而是以巨大幅度rate cut！这样赚到的钱才能用来还债，而不是让利息越滚越多",
-          "type": "intermediate"
-        },
-        {
-          "text": "① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制",
-          "text_en": "① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制",
+          "text": "相关资产上涨",
+          "text_en": "Related assets rise",
           "type": "effect"
         }
       ],
@@ -530,28 +424,33 @@
       ]
     },
     {
-      "title": "宏观链：美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3% → 中证转债指数开盘下跌0.03%",
-      "title_en": "Macro Chain: 美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3% → 中证转债indexopenfall0.03%",
-      "status": "consensus",
+      "title": "宏观链：在岸人民币兑美元北京时间16:30官方收报6... → 欧元兑美元扩大涨幅，上涨0.4%，刷新日内新高至1.0867",
+      "title_en": "Macro Chain: 在岸CNY兑USD北京时间16:30officialclosed at6... → EUR兑USD扩rally幅，rise0.4%，刷新day内new high至1.0867",
+      "status": "unverified",
       "nodes": [
         {
-          "text": "美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3%",
-          "text_en": "美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3%",
+          "text": "在岸人民币兑美元北京时间16:30官方收报6.6651，较上一交易日官方收盘价涨59点，较上日夜盘收盘跌1点",
+          "text_en": "在岸CNY兑USD北京时间16:30officialclosed at6.6651，较上一交易dayofficialclose价涨59点，较上day夜盘close跌1点",
           "type": "cause"
         },
         {
-          "text": "商品期货开盘，铂、钯、沪银主力合约涨超2%，国际铜、沪金、沪铜、沪锡、橡胶、20号胶涨超1%",
-          "text_en": "commodity futuresopen，铂、钯、SHFE Silvermain contractsurge past2%，internationalcopper、沪金、SHFE Copper、SHFE Tin、橡胶、20号胶surge past1%",
+          "text": "欧元区三季度GDP同比终值 1.3%，预期 1.3%，初值 1.3%",
+          "text_en": "EUR区三quarterGDP同比终值 1.3%，expectation 1.3%，初值 1.3%",
           "type": "intermediate"
         },
         {
-          "text": "香港恒生指数高开0.29%，报22337.25点；恒生科技指数涨0.01%",
-          "text_en": "香港恒生index高开0.29%，reported22337.25点；Hang Seng Techindex涨0.01%",
+          "text": "欧元区三季度GDP季环比终值 0.4%，预期 0.4%，初值 0.4%",
+          "text_en": "EUR区三quarterGDP季环比终值 0.4%，expectation 0.4%，初值 0.4%",
           "type": "intermediate"
         },
         {
-          "text": "中证转债指数开盘下跌0.03%",
-          "text_en": "中证转债indexopenfall0.03%",
+          "text": "英伟达美股盘前跌幅扩大，现跌超4%",
+          "text_en": "Nvidia美股pre-marketlossexpanded，现drop below4%",
+          "type": "intermediate"
+        },
+        {
+          "text": "欧元兑美元扩大涨幅，上涨0.4%，刷新日内新高至1.0867",
+          "text_en": "EUR兑USD扩rally幅，rise0.4%，刷新day内new high至1.0867",
           "type": "effect"
         }
       ],
@@ -579,8 +478,8 @@
   ],
   "verifications": [
     {
-      "title": "AI Capex链：野村估计，SK海力士HBM平均售价将从202... → 中信证券研报指出，2026年11月美国新增非...能否持续？",
-      "title_en": "Can 'AI Capex Chain: 野村估计，SK海力士HBM平均售价将从202... → 中信证券研reported指出，2026year11month美国新增非...' sustain?",
+      "title": "AI Capex链：为微软、Meta Platforms和Ant... → 蓝色起源（Blue Origin）宣布完成超...能否持续？",
+      "title_en": "Can 'AI Capex Chain: 为Microsoft、Meta Platforms和Ant... → 蓝色起源（Blue Origin）宣布完成超...' sustain?",
       "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
       "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
       "vars": [
@@ -597,8 +496,8 @@
       ]
     },
     {
-      "title": "央行政策链：美元走强以及市场对美联储进一步加息的预期，在以往通常会引发投资者大举撤离新兴市场 → ① 10:00 美国纳斯达克交易所正式启动每周五个交易日、每天23小时的交易机制能否持续？",
-      "title_en": "Can 'Central Bank Policy Chain: USD走强以及市场对the Fed进一步rate hike的expectation，在以往通常会引发投资者大举撤离新兴市场 → ① 10:00 美国纳斯达克交易所正式启动每周五个交易day、每天23小时的交易机制' sustain?",
+      "title": "央行政策链：欧洲央行管委兼德国央行行长Nagel：如果欧洲央行下周四加息，不应感到意外 → 相关资产变动能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 欧洲central bank管委兼德国central bank行长Nagel：如果欧洲central bank下周四rate hike，不应感到意外 → Asset price change' sustain?",
       "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
       "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
       "vars": [
@@ -615,8 +514,8 @@
       ]
     },
     {
-      "title": "宏观链：美股期货亚市早盘小幅走高，标普500指数期货涨0.1%，纳指期货涨0.3% → 中证转债指数开盘下跌0.03%能否持续？",
-      "title_en": "Can 'Macro Chain: 美股futures亚市早盘slightly走高，S&P 500indexfutures涨0.1%，Nasdaqfutures涨0.3% → 中证转债indexopenfall0.03%' sustain?",
+      "title": "宏观链：在岸人民币兑美元北京时间16:30官方收报6... → 欧元兑美元扩大涨幅，上涨0.4%，刷新日内新高至1.0867能否持续？",
+      "title_en": "Can 'Macro Chain: 在岸CNY兑USD北京时间16:30officialclosed at6... → EUR兑USD扩rally幅，rise0.4%，刷新day内new high至1.0867' sustain?",
       "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
       "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
       "vars": [
@@ -659,12 +558,12 @@
       "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
     },
     {
-      "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
-      "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
-      "lesson": "2014-2015年美元指数从80涨至100，黄金从1300跌至1050，原油从100跌至30。美元走强周期中大宗商品无一幸免。",
-      "lesson_en": "2014-2015: DXY 80 to 100, gold $1300 to $1050, oil $100 to $30. Strong dollar cycle spares no commodity.",
-      "diff": "需关注美联储实际加息路径是否如预期，以及通胀是否支撑继续加息。当前美元周期位置与2014年不同。",
-      "diff_en": "Watch whether the Fed actually hikes as expected and whether inflation supports further hikes. Current dollar cycle position differs from 2014."
+      "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
+      "event_en": "2018 US-China trade war chip panic (Q4 2018)",
+      "lesson": "2018年中美贸易战期间，芯片股集体暴跌后迎来2019-2021年超级周期。恐慌往往是长期机会的起点，但需区分恐慌性杀跌和基本面恶化。",
+      "lesson_en": "During the 2018 US-China trade war, chip stocks collectively plunged then entered the 2019-2021 super cycle. Panic often marks long-term opportunity, but distinguish panic selling from fundamental deterioration.",
+      "diff": "2018年的恐慌由关税驱动，今天如果是AI芯片分化，则需关注国产替代的真实进展和盈利能力，不仅仅是情绪。",
+      "diff_en": "2018's panic was tariff-driven; if today's AI chip divergence, watch domestic substitution progress and profitability, not just sentiment."
     }
   ]
 }
