@@ -2,44 +2,28 @@
   "date": "2026-12-08",
   "weekday": "星期二",
   "weekday_en": "Tuesday",
-  "crawl_time": "约02:43（北京时间）",
+  "crawl_time": "约13:50（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
-  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "filter_result": "10条核心要闻 / 5条因果链 / 100条原始抓取",
   "stats": [
     {
-      "label": "标普500指数收",
-      "label_en": "S&P 500index收",
-      "value": "1%",
-      "change": "标普500指数收跌1%，纳指跌1.5%，特斯拉收跌约10%，英伟达跌近6%、黄仁勋国会闭门作证以来四日累跌16.5%；存",
-      "change_en": "S&P 500indexclose down1%，Nasdaq跌1.5%，Teslaclose down约10%，Nvidia跌近6%、黄仁勋国会闭门作证以来四day累跌16.5%；存",
+      "label": "美股盘前英伟达",
+      "label_en": "美股pre-marketNvidia",
+      "value": "2%",
+      "change": "据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。\n\n特朗普：若政府“停摆”，将从全球撤军。\n\n美国放",
+      "change_en": "据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。\n\n特朗普：若政府“停摆”，将从全球撤军。\n\n美国放",
       "dir": "split"
     },
     {
-      "label": "日本央行",
-      "label_en": "BOJ",
-      "value": "new low",
-      "change": "标普500指数收跌1%，纳指跌1.5%，特斯拉收跌约10%，英伟达跌近6%、黄仁勋国会闭门作证以来四日累跌16.5%；存",
-      "change_en": "S&P 500indexclose down1%，Nasdaq跌1.5%，Teslaclose down约10%，Nvidia跌近6%、黄仁勋国会闭门作证以来四day累跌16.5%；存",
-      "dir": "split"
-    },
-    {
-      "label": "沪指",
-      "label_en": "Shanghai Composite",
-      "value": "0.37%",
-      "change": "创业板指跌超1%，科创50跌超2%，沪指跌0.37%，深成指跌0.63%，量子科技、软件开发、白酒、半导体等方向跌幅居前",
-      "change_en": "ChiNext指drop below1%，STAR 50drop below2%，Shanghai Composite跌0.37%，Shenzhen Component跌0.63%，量子科技、软件开发、白酒、semiconductors等方向loss居前",
-      "dir": "down"
-    },
-    {
-      "label": "10点",
-      "label_en": "10点",
-      "value": "0.01%",
-      "change": "上证指数开盘报3600.10点，跌0.01%。\n\n深证成指开盘报10590.28点，跌0.08%。\n\n创业板指开盘报22",
-      "change_en": "上证indexopenreported3600.10点，跌0.01%。\n\n深证成指openreported10590.28点，跌0.08%。\n\nChiNext指openreported22",
-      "dir": "split"
+      "label": "托克集团",
+      "label_en": "托克集团",
+      "value": "new high",
+      "change": "托克集团（Trafigura Group）利润增长两倍以上，创下历史新高，使这家大宗商品交易巨头成为受伊朗冲突推动的历史",
+      "change_en": "托克集团（Trafigura Group）profitgrowth两倍以上，hit下历史new high，使这家大宗商品交易巨头成为受伊朗冲突推动的历史",
+      "dir": "up"
     }
   ],
   "events": [
@@ -59,20 +43,15 @@
           "type": "china",
           "text": "中国",
           "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
         }
       ],
-      "event": "标普500指数收跌1%，纳指跌1.5%，特斯拉收跌约10%，英伟达跌近6%、黄仁勋国会闭门作证以来四日累跌16.5%；",
-      "event_en": "S&P 500indexclose down1%，Nasdaq跌1.5%，Teslaclose down约10%，Nvidia跌近6%、黄仁勋国会闭门作证以来四day累跌16.5%；",
-      "assets": "纳指 / 标普500 / 美元指数 / 黄金 / 比特币",
-      "assets_en": "Nasdaq / S&P 500 / USD Index / Gold / Bitcoin",
+      "event": "据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。",
+      "event_en": "据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。",
+      "assets": "A股/沪指 / 美元指数 / 黄金 / 英伟达 / 阿里巴巴",
+      "assets_en": "A-shares/Shanghai Composite / USD Index / Gold / Nvidia / Alibaba",
       "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
     },
     {
       "tags": [
@@ -80,30 +59,15 @@
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
-        },
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
         }
       ],
-      "event": "① 07:50 日本三季度GDP终值，10月贸易帐、经常账；",
-      "event_en": "① 07:50 day本三quarterGDP终值，10monthtrade帐、经常账；",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "贸易数据变化 → 全球需求/供应链预期调整 → 相关货币/股市影响",
-      "logic_en": "Trade data shift → global demand / supply chain expectations adjust → related currencies / stocks impacted"
+      "event": "对于今年黄金市场的剧烈调整，纽约商品交易所委员会主席威廉·珀普拉认为，不能仅从美元走势或美联储货币政策变化寻找原因，更需要回顾此前黄金和白银市场的上涨过程。",
+      "event_en": "对于今yeargold市场的剧烈adjustment，纽约商品交易所委员会主席威廉·珀普拉认为，不能仅从USD走势或the Fed货币政策变化寻找原因，更需要回顾此前gold和白silver市场的rise过程。",
+      "assets": "美元指数 / 黄金 / 白银",
+      "assets_en": "USD Index / Gold / Silver",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
     },
     {
       "tags": [
@@ -113,22 +77,6 @@
           "text_en": "AI"
         },
         {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        }
-      ],
-      "event": "创业板指跌超1%，科创50跌超2%，沪指跌0.37%，深成指跌0.63%，量子科技、软件开发、白酒、半导体等方向跌幅居前，沪深京三市下跌个股超2300只。",
-      "event_en": "ChiNext指drop below1%，STAR 50drop below2%，Shanghai Composite跌0.37%，Shenzhen Component跌0.63%，量子科技、软件开发、白酒、semiconductors等方向loss居前，Shanghai-Shenzhen京三市fall个股超2300只。",
-      "assets": "A股/沪指 / A股/深成指 / 创业板 / 科创50 / 半导体板块",
-      "assets_en": "A-shares/Shanghai Composite / A-shares/Shenzhen Component / ChiNext / STAR 50 / Semiconductors",
-      "dir": "down",
-      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
-      "logic_en": "Negative event → market expectations worsen → asset prices fall"
-    },
-    {
-      "tags": [
-        {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
@@ -139,45 +87,13 @@
           "text_en": "Macro"
         }
       ],
-      "event": "巴西总统卢拉的提出了一项新的财政一揽子计划，包括收紧支出增长限制，以及对银行和大型科技公司加税。",
-      "event_en": "巴西总统卢拉的提出了一项新的fiscal一揽子计划，包括收紧expendituregrowth限制，以及对silver行和大型科技公司加税。",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "随着资本品进口持续激增，美国10月贸易逆差扩大。",
+      "event_en": "随着资本品imports持续激增，美国10monthtrade逆差expanded。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
       "dir": "up",
-      "logic": "财报发布 → 盈利/指引更新 → 估值重估",
-      "logic_en": "Earnings released → earnings/guidance update → re-rating"
-    },
-    {
-      "tags": [
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        }
-      ],
-      "event": "上证指数开盘报3600.10点，跌0.01%。",
-      "event_en": "上证indexopenreported3600.10点，跌0.01%。",
-      "assets": "创业板 / 科创50",
-      "assets_en": "ChiNext / STAR 50",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "商品期货开盘，沥青主力合约跌超3%，苹果、沪铝跌超2%。BR橡胶、焦炭涨近3%，20号胶、液化气、聚丙烯、甲醇、橡胶涨超2%。",
-      "event_en": "commodity futuresopen，沥青main contractdrop below3%，Apple、沪铝drop below2%。BR橡胶、焦炭涨近3%，20号胶、LPG、聚propylene、甲醇、橡胶surge past2%。",
-      "assets": "苹果",
-      "assets_en": "Apple",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+      "logic": "贸易数据变化 → 全球需求/供应链预期调整 → 相关货币/股市影响",
+      "logic_en": "Trade data shift → global demand / supply chain expectations adjust → related currencies / stocks impacted"
     },
     {
       "tags": [
@@ -185,31 +101,20 @@
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
-        }
-      ],
-      "event": "特朗普称，如果美联储加息，他将作出很不高兴的反应。",
-      "event_en": "特朗普称，如果the Fedrate hike，他将作出很不高兴的reaction。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit"
-    },
-    {
-      "tags": [
+        },
         {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
       ],
-      "event": "先正达正计划裁减约2%的全球员工，以应对燃料和化肥成本飙升冲击下的农业市场压力。2%的裁员规模相当于约1,000个岗位。（路透）",
-      "event_en": "先正达正计划裁减约2%的全球员工，以应对燃料和化肥成本surge冲击下的农业市场压力。2%的裁员scale相当于约1,000个岗位。（路透）",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+      "event": "包括阿布扎比投资局在内的全球投资者正加大对中国量化资产管理机构的资金配置，希望借助这些机构的计算机模型交易策略，把握中国股市的获利机会。",
+      "event_en": "包括阿布扎比投资局在内的全球投资者正加大对中国量化资产管理机构的capital配置，希望借助这些机构的计算机模型交易策略，把握中国股市的获利机会。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
     },
     {
       "tags": [
@@ -219,8 +124,8 @@
           "text_en": "China"
         }
       ],
-      "event": "A股三大指数集体翻红，北证50涨超2%，贵金属、军工、养殖、食品等方向领涨，沪深京三市上涨个股超4400只。",
-      "event_en": "A-sharesthree major indices集体翻红，北证50surge past2%，贵金属、军工、养殖、食品等方向领涨，Shanghai-Shenzhen京三市rise个股超4400只。",
+      "event": "中共中央政治局委员、国务院副总理何立峰12月8日下午在人民大会堂会见美国默沙东公司董事会主席兼首席执行官戴福睿。",
+      "event_en": "中共中央政治局委员、国务院副总理何立峰12month8day下午在人民大会堂会见美国默沙东公司董事会主席兼首席执行官戴福睿。",
       "assets": "详见原文",
       "assets_en": "See source",
       "dir": "up",
@@ -235,24 +140,98 @@
           "text_en": "Macro"
         }
       ],
-      "event": "日本三季度实际GDP平减指数同比终值 2.5%，预期 2.4%，初值 2.4%。",
-      "event_en": "day本三quarter实际GDP平减index同比终值 2.5%，expectation 2.4%，初值 2.4%。",
+      "event": "夜盘期货开盘，燃料油涨超2%，合成橡胶、苯乙烯、沥青、沪锡涨超1%，纯苯、低硫燃料油、玻璃涨近1%；乙二醇跌超1%，菜粕、沪镍、棕榈油、纸浆跌近1%。",
+      "event_en": "夜盘futuresopen，燃料油surge past2%，合成橡胶、苯乙烯、沥青、SHFE Tinsurge past1%，纯苯、低硫燃料油、玻璃涨近1%；EGdrop below1%，菜粕、SHFE Nickel、棕榈油、纸浆跌近1%。",
       "assets": "详见原文",
       "assets_en": "See source",
-      "dir": "down",
-      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
-      "logic_en": "Negative event → market expectations worsen → asset prices fall"
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "首药控股公告，公司董事会审议通过2026年度向特定对象发行A股股票方案，拟向不超过35名特定对象发行，发行数量不超过4461.58万股，即不超过发行前总股本的30%，募集资金总额不超过10亿元...",
+      "event_en": "首药控股公告，公司董事会审议通过2026year度向特定对象发行A-shares股票方案，拟向不超过35名特定对象发行，发行数量不超过4461.58万股，即不超过发行前总股本的30%，募集capital总额不超过10亿yuan...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ],
+      "event": "托克集团（Trafigura Group）利润增长两倍以上，创下历史新高，使这家大宗商品交易巨头成为受伊朗冲突推动的历史性暴利潮的主要受益者之一。",
+      "event_en": "托克集团（Trafigura Group）profitgrowth两倍以上，hit下历史new high，使这家大宗商品交易巨头成为受伊朗冲突推动的历史性暴利潮的主要benefit者之一。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "韩国央行行长申铉松：有信心当前芯片利润水平将持续。",
+      "event_en": "韩国central bank行长申铉松：有confidence当前chipsprofit水平将持续。",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
+      "dir": "up",
+      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
+      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "美股盘前，存储芯片股普涨，SK海力士涨约4%，闪迪涨约3%，美光科技涨约3%，希捷科技涨约3%。",
+      "event_en": "美股pre-market，memory chips股普涨，SK海力士涨约4%，闪迪涨约3%，美光科技涨约3%，希捷科技涨约3%。",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
     }
   ],
   "four_column_table": [
     {
-      "event": "标普500指数收跌1%，纳指跌1.5%，特斯拉收跌约10%，英伟达跌近6%、黄仁勋国会闭门作证以来四日累跌16.5%；",
-      "event_en": "S&P 500indexclose down1%，Nasdaq跌1.5%，Teslaclose down约10%，Nvidia跌近6%、黄仁勋国会闭门作证以来四day累跌16.5%；",
-      "assets": "纳指 / 标普500 / 美元指数 / 黄金 / 比特币",
-      "assets_en": "Nasdaq / S&P 500 / USD Index / Gold / Bitcoin",
+      "event": "据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。",
+      "event_en": "据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应。",
+      "assets": "A股/沪指 / 美元指数 / 黄金 / 英伟达 / 阿里巴巴",
+      "assets_en": "A-shares/Shanghai Composite / USD Index / Gold / Nvidia / Alibaba",
       "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
       "tags": [
         {
           "type": "ai",
@@ -268,76 +247,40 @@
           "type": "china",
           "text": "中国",
           "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
         }
       ]
     },
     {
-      "event": "① 07:50 日本三季度GDP终值，10月贸易帐、经常账；",
-      "event_en": "① 07:50 day本三quarterGDP终值，10monthtrade帐、经常账；",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "对于今年黄金市场的剧烈调整，纽约商品交易所委员会主席威廉·珀普拉认为，不能仅从美元走势或美联储货币政策变化寻找原因，更需要回顾此前黄金和白银市场的上涨过程。",
+      "event_en": "对于今yeargold市场的剧烈adjustment，纽约商品交易所委员会主席威廉·珀普拉认为，不能仅从USD走势或the Fed货币政策变化寻找原因，更需要回顾此前gold和白silver市场的rise过程。",
+      "assets": "美元指数 / 黄金 / 白银",
+      "assets_en": "USD Index / Gold / Silver",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "随着资本品进口持续激增，美国10月贸易逆差扩大。",
+      "event_en": "随着资本品imports持续激增，美国10monthtrade逆差expanded。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
       "dir": "up",
       "logic": "贸易数据变化 → 全球需求/供应链预期调整 → 相关货币/股市影响",
       "logic_en": "Trade data shift → global demand / supply chain expectations adjust → related currencies / stocks impacted",
       "tags": [
         {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "创业板指跌超1%，科创50跌超2%，沪指跌0.37%，深成指跌0.63%，量子科技、软件开发、白酒、半导体等方向跌幅居前，沪深京三市下跌个股超2300只。",
-      "event_en": "ChiNext指drop below1%，STAR 50drop below2%，Shanghai Composite跌0.37%，Shenzhen Component跌0.63%，量子科技、软件开发、白酒、semiconductors等方向loss居前，Shanghai-Shenzhen京三市fall个股超2300只。",
-      "assets": "A股/沪指 / A股/深成指 / 创业板 / 科创50 / 半导体板块",
-      "assets_en": "A-shares/Shanghai Composite / A-shares/Shenzhen Component / ChiNext / STAR 50 / Semiconductors",
-      "dir": "down",
-      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
-      "logic_en": "Negative event → market expectations worsen → asset prices fall",
-      "tags": [
-        {
           "type": "ai",
           "text": "AI",
           "text_en": "AI"
         },
         {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        }
-      ]
-    },
-    {
-      "event": "巴西总统卢拉的提出了一项新的财政一揽子计划，包括收紧支出增长限制，以及对银行和大型科技公司加税。",
-      "event_en": "巴西总统卢拉的提出了一项新的fiscal一揽子计划，包括收紧expendituregrowth限制，以及对silver行和大型科技公司加税。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "财报发布 → 盈利/指引更新 → 估值重估",
-      "logic_en": "Earnings released → earnings/guidance update → re-rating",
-      "tags": [
-        {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
@@ -350,14 +293,19 @@
       ]
     },
     {
-      "event": "上证指数开盘报3600.10点，跌0.01%。",
-      "event_en": "上证indexopenreported3600.10点，跌0.01%。",
-      "assets": "创业板 / 科创50",
-      "assets_en": "ChiNext / STAR 50",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "event": "包括阿布扎比投资局在内的全球投资者正加大对中国量化资产管理机构的资金配置，希望借助这些机构的计算机模型交易策略，把握中国股市的获利机会。",
+      "event_en": "包括阿布扎比投资局在内的全球投资者正加大对中国量化资产管理机构的capital配置，希望借助这些机构的计算机模型交易策略，把握中国股市的获利机会。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
       "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
         {
           "type": "china",
           "text": "中国",
@@ -366,56 +314,8 @@
       ]
     },
     {
-      "event": "商品期货开盘，沥青主力合约跌超3%，苹果、沪铝跌超2%。BR橡胶、焦炭涨近3%，20号胶、液化气、聚丙烯、甲醇、橡胶涨超2%。",
-      "event_en": "commodity futuresopen，沥青main contractdrop below3%，Apple、沪铝drop below2%。BR橡胶、焦炭涨近3%，20号胶、LPG、聚propylene、甲醇、橡胶surge past2%。",
-      "assets": "苹果",
-      "assets_en": "Apple",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "特朗普称，如果美联储加息，他将作出很不高兴的反应。",
-      "event_en": "特朗普称，如果the Fedrate hike，他将作出很不高兴的reaction。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "先正达正计划裁减约2%的全球员工，以应对燃料和化肥成本飙升冲击下的农业市场压力。2%的裁员规模相当于约1,000个岗位。（路透）",
-      "event_en": "先正达正计划裁减约2%的全球员工，以应对燃料和化肥成本surge冲击下的农业市场压力。2%的裁员scale相当于约1,000个岗位。（路透）",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "A股三大指数集体翻红，北证50涨超2%，贵金属、军工、养殖、食品等方向领涨，沪深京三市上涨个股超4400只。",
-      "event_en": "A-sharesthree major indices集体翻红，北证50surge past2%，贵金属、军工、养殖、食品等方向领涨，Shanghai-Shenzhen京三市rise个股超4400只。",
+      "event": "中共中央政治局委员、国务院副总理何立峰12月8日下午在人民大会堂会见美国默沙东公司董事会主席兼首席执行官戴福睿。",
+      "event_en": "中共中央政治局委员、国务院副总理何立峰12month8day下午在人民大会堂会见美国默沙东公司董事会主席兼首席执行官戴福睿。",
       "assets": "详见原文",
       "assets_en": "See source",
       "dir": "up",
@@ -430,13 +330,13 @@
       ]
     },
     {
-      "event": "日本三季度实际GDP平减指数同比终值 2.5%，预期 2.4%，初值 2.4%。",
-      "event_en": "day本三quarter实际GDP平减index同比终值 2.5%，expectation 2.4%，初值 2.4%。",
+      "event": "夜盘期货开盘，燃料油涨超2%，合成橡胶、苯乙烯、沥青、沪锡涨超1%，纯苯、低硫燃料油、玻璃涨近1%；乙二醇跌超1%，菜粕、沪镍、棕榈油、纸浆跌近1%。",
+      "event_en": "夜盘futuresopen，燃料油surge past2%，合成橡胶、苯乙烯、沥青、SHFE Tinsurge past1%，纯苯、低硫燃料油、玻璃涨近1%；EGdrop below1%，菜粕、SHFE Nickel、棕榈油、纸浆跌近1%。",
       "assets": "详见原文",
       "assets_en": "See source",
-      "dir": "down",
-      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
-      "logic_en": "Negative event → market expectations worsen → asset prices fall",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
           "type": "macro",
@@ -444,32 +344,175 @@
           "text_en": "Macro"
         }
       ]
+    },
+    {
+      "event": "首药控股公告，公司董事会审议通过2026年度向特定对象发行A股股票方案，拟向不超过35名特定对象发行，发行数量不超过4461.58万股，即不超过发行前总股本的30%，募集资金总额不超过10亿元...",
+      "event_en": "首药控股公告，公司董事会审议通过2026year度向特定对象发行A-shares股票方案，拟向不超过35名特定对象发行，发行数量不超过4461.58万股，即不超过发行前总股本的30%，募集capital总额不超过10亿yuan...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "托克集团（Trafigura Group）利润增长两倍以上，创下历史新高，使这家大宗商品交易巨头成为受伊朗冲突推动的历史性暴利潮的主要受益者之一。",
+      "event_en": "托克集团（Trafigura Group）profitgrowth两倍以上，hit下历史new high，使这家大宗商品交易巨头成为受伊朗冲突推动的历史性暴利潮的主要benefit者之一。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "event": "韩国央行行长申铉松：有信心当前芯片利润水平将持续。",
+      "event_en": "韩国central bank行长申铉松：有confidence当前chipsprofit水平将持续。",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
+      "dir": "up",
+      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
+      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美股盘前，存储芯片股普涨，SK海力士涨约4%，闪迪涨约3%，美光科技涨约3%，希捷科技涨约3%。",
+      "event_en": "美股pre-market，memory chips股普涨，SK海力士涨约4%，闪迪涨约3%，美光科技涨约3%，希捷科技涨约3%。",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
     }
   ],
   "chains": [
     {
-      "title": "央行政策链：巴西总统卢拉的提出了一项新的财政一揽子计划 → 特朗普称，如果美联储加息，他将作出很不高兴的反应",
-      "title_en": "Central Bank Policy Chain: 巴西总统卢拉的提出了一项新的fiscal一揽子计划 → 特朗普称，如果the Fedrate hike，他将作出很不高兴的reaction",
+      "title": "地缘链：托克集团（Trafigura Group）利... → 中共中央政治局委员、国务院副总理何立峰12月...",
+      "title_en": "Geopolitical Chain: 托克集团（Trafigura Group）利... → 中共中央政治局委员、国务院副总理何立峰12month...",
       "status": "unverified",
       "nodes": [
         {
-          "text": "巴西总统卢拉的提出了一项新的财政一揽子计划，包括收紧支出增长限制，以及对银行和大型科技公司加税",
-          "text_en": "巴西总统卢拉的提出了一项新的fiscal一揽子计划，包括收紧expendituregrowth限制，以及对silver行和大型科技公司加税",
+          "text": "托克集团（Trafigura Group）利润增长两倍以上，创下历史新高",
+          "text_en": "托克集团（Trafigura Group）profitgrowth两倍以上，hit下历史new high",
           "type": "cause"
         },
         {
-          "text": "① 07:50 日本三季度GDP终值，10月贸易帐、经常账",
-          "text_en": "① 07:50 day本三quarterGDP终值，10monthtrade帐、经常账",
+          "text": "中共中央政治局委员、国务院副总理何立峰12月8日下午在人民大会堂会见美国默沙东公司董事会主席兼首席执行官戴福睿",
+          "text_en": "中共中央政治局委员、国务院副总理何立峰12month8day下午在人民大会堂会见美国默沙东公司董事会主席兼首席执行官戴福睿",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
+    {
+      "title": "AI Capex链：美股盘前，存储芯片股普涨，SK海力士涨约4% → 据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应",
+      "title_en": "AI Capex Chain: 美股pre-market，memory chips股普涨，SK海力士涨约4% → 据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "美股盘前，存储芯片股普涨，SK海力士涨约4%，闪迪涨约3%，美光科技涨约3%，希捷科技涨约3%",
+          "text_en": "美股pre-market，memory chips股普涨，SK海力士涨约4%，闪迪涨约3%，美光科技涨约3%，希捷科技涨约3%",
+          "type": "cause"
+        },
+        {
+          "text": "据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应",
+          "text_en": "据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：对于今年黄金市场的剧烈调整，纽约商品交易所委... → 随着资本品进口持续激增，美国10月贸易逆差扩大",
+      "title_en": "Central Bank Policy Chain: 对于今yeargold市场的剧烈adjustment，纽约商品交易所委... → 随着资本品imports持续激增，美国10monthtrade逆差expanded",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "对于今年黄金市场的剧烈调整，纽约商品交易所委员会主席威廉·珀普拉认为",
+          "text_en": "对于今yeargold市场的剧烈adjustment，纽约商品交易所委员会主席威廉·珀普拉认为",
+          "type": "cause"
+        },
+        {
+          "text": "韩国央行行长申铉松：有信心当前芯片利润水平将持续",
+          "text_en": "韩国central bank行长申铉松：有confidence当前chipsprofit水平将持续",
           "type": "intermediate"
         },
         {
-          "text": "标普500指数收跌1%，纳指跌1.5%，特斯拉收跌约10%，英伟达跌近6%、黄仁勋国会闭门作证以来四日累跌16.5%",
-          "text_en": "S&P 500indexclose down1%，Nasdaq跌1.5%，Teslaclose down约10%，Nvidia跌近6%、黄仁勋国会闭门作证以来四day累跌16.5%",
-          "type": "intermediate"
-        },
-        {
-          "text": "特朗普称，如果美联储加息，他将作出很不高兴的反应",
-          "text_en": "特朗普称，如果the Fedrate hike，他将作出很不高兴的reaction",
+          "text": "随着资本品进口持续激增，美国10月贸易逆差扩大",
+          "text_en": "随着资本品imports持续激增，美国10monthtrade逆差expanded",
           "type": "effect"
         }
       ],
@@ -495,23 +538,18 @@
       ]
     },
     {
-      "title": "中国市场链：上证指数开盘报3600.10点，跌0.01% → A股三大指数集体翻红，北证50涨超2%，贵金...",
-      "title_en": "China Market Chain: 上证indexopenreported3600.10点，跌0.01% → A-sharesthree major indices集体翻红，北证50surge past2%，贵金...",
-      "status": "consensus",
+      "title": "中国市场链：包括阿布扎比投资局在内的全球投资者正加大对中... → 首药控股公告，公司董事会审议通过2026年度...",
+      "title_en": "China Market Chain: 包括阿布扎比投资局在内的全球投资者正加大对中... → 首药控股公告，公司董事会审议通过2026year度...",
+      "status": "unverified",
       "nodes": [
         {
-          "text": "上证指数开盘报3600.10点，跌0.01%",
-          "text_en": "上证indexopenreported3600.10点，跌0.01%",
+          "text": "包括阿布扎比投资局在内的全球投资者正加大对中国量化资产管理机构的资金配置，希望借助这些机构的计算机模型交易策略，把握中国股市的获利机会",
+          "text_en": "包括阿布扎比投资局在内的全球投资者正加大对中国量化资产管理机构的capital配置，希望借助这些机构的计算机模型交易策略，把握中国股市的获利机会",
           "type": "cause"
         },
         {
-          "text": "创业板指跌超1%，科创50跌超2%，沪指跌0.37%，深成指跌0.63%",
-          "text_en": "ChiNext指drop below1%，STAR 50drop below2%，Shanghai Composite跌0.37%，Shenzhen Component跌0.63%",
-          "type": "intermediate"
-        },
-        {
-          "text": "A股三大指数集体翻红，北证50涨超2%，贵金属、军工、养殖、食品等方向领涨，沪深京三市上涨个股超4400只",
-          "text_en": "A-sharesthree major indices集体翻红，北证50surge past2%，贵金属、军工、养殖、食品等方向领涨，Shanghai-Shenzhen京三市rise个股超4400只",
+          "text": "首药控股公告，公司董事会审议通过2026年度向特定对象发行A股股票方案",
+          "text_en": "首药控股公告，公司董事会审议通过2026year度向特定对象发行A-shares股票方案",
           "type": "effect"
         }
       ],
@@ -537,23 +575,18 @@
       ]
     },
     {
-      "title": "宏观链：日本三季度实际GDP平减指数同比终值 2.5%，预期 2.4%，初值 2.4% → 商品期货开盘，沥青主力合约跌超3%，苹果、沪铝跌超2%",
-      "title_en": "Macro Chain: day本三quarter实际GDP平减index同比终值 2.5%，expectation 2.4%，初值 2.4% → commodity futuresopen，沥青main contractdrop below3%，Apple、沪铝drop below2%",
-      "status": "unverified",
+      "title": "宏观链：夜盘期货开盘，燃料油涨超2%，合成橡胶、苯乙... → 相关资产变动",
+      "title_en": "Macro Chain: 夜盘futuresopen，燃料油surge past2%，合成橡胶、苯乙... → Asset price change",
+      "status": "consensus",
       "nodes": [
         {
-          "text": "日本三季度实际GDP平减指数同比终值 2.5%，预期 2.4%，初值 2.4%",
-          "text_en": "day本三quarter实际GDP平减index同比终值 2.5%，expectation 2.4%，初值 2.4%",
+          "text": "夜盘期货开盘，燃料油涨超2%，合成橡胶、苯乙烯、沥青、沪锡涨超1%，纯苯、低硫燃料油、玻璃涨近1%",
+          "text_en": "夜盘futuresopen，燃料油surge past2%，合成橡胶、苯乙烯、沥青、SHFE Tinsurge past1%，纯苯、低硫燃料油、玻璃涨近1%",
           "type": "cause"
         },
         {
-          "text": "先正达正计划裁减约2%的全球员工，以应对燃料和化肥成本飙升冲击下的农业市场压力",
-          "text_en": "先正达正计划裁减约2%的全球员工，以应对燃料和化肥成本surge冲击下的农业市场压力",
-          "type": "intermediate"
-        },
-        {
-          "text": "商品期货开盘，沥青主力合约跌超3%，苹果、沪铝跌超2%",
-          "text_en": "commodity futuresopen，沥青main contractdrop below3%，Apple、沪铝drop below2%",
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
           "type": "effect"
         }
       ],
@@ -581,8 +614,44 @@
   ],
   "verifications": [
     {
-      "title": "央行政策链：巴西总统卢拉的提出了一项新的财政一揽子计划 → 特朗普称，如果美联储加息，他将作出很不高兴的反应能否持续？",
-      "title_en": "Can 'Central Bank Policy Chain: 巴西总统卢拉的提出了一项新的fiscal一揽子计划 → 特朗普称，如果the Fedrate hike，他将作出很不高兴的reaction' sustain?",
+      "title": "地缘链：托克集团（Trafigura Group）利... → 中共中央政治局委员、国务院副总理何立峰12月...能否持续？",
+      "title_en": "Can 'Geopolitical Chain: 托克集团（Trafigura Group）利... → 中共中央政治局委员、国务院副总理何立峰12month...' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
+    {
+      "title": "AI Capex链：美股盘前，存储芯片股普涨，SK海力士涨约4% → 据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应能否持续？",
+      "title_en": "Can 'AI Capex Chain: 美股pre-market，memory chips股普涨，SK海力士涨约4% → 据澎湃，中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "央行政策链：对于今年黄金市场的剧烈调整，纽约商品交易所委... → 随着资本品进口持续激增，美国10月贸易逆差扩大能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 对于今yeargold市场的剧烈adjustment，纽约商品交易所委... → 随着资本品imports持续激增，美国10monthtrade逆差expanded' sustain?",
       "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
       "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
       "vars": [
@@ -599,8 +668,8 @@
       ]
     },
     {
-      "title": "中国市场链：上证指数开盘报3600.10点，跌0.01% → A股三大指数集体翻红，北证50涨超2%，贵金...能否持续？",
-      "title_en": "Can 'China Market Chain: 上证indexopenreported3600.10点，跌0.01% → A-sharesthree major indices集体翻红，北证50surge past2%，贵金...' sustain?",
+      "title": "中国市场链：包括阿布扎比投资局在内的全球投资者正加大对中... → 首药控股公告，公司董事会审议通过2026年度...能否持续？",
+      "title_en": "Can 'China Market Chain: 包括阿布扎比投资局在内的全球投资者正加大对中... → 首药控股公告，公司董事会审议通过2026year度...' sustain?",
       "layer1": "中国市场多空因素交织：财报分化、政策预期、资金流向如何演变？",
       "layer1_en": "China market mixed signals: how will earnings divergence, policy expectations, and capital flows evolve?",
       "vars": [
@@ -615,34 +684,24 @@
         "A-share volume: high volume + up = confidence recovery, low volume = wait-and-see",
         "China ADR pre/post-market: how market assesses earnings quality post-report"
       ]
-    },
-    {
-      "title": "宏观链：日本三季度实际GDP平减指数同比终值 2.5%，预期 2.4%，初值 2.4% → 商品期货开盘，沥青主力合约跌超3%，苹果、沪铝跌超2%能否持续？",
-      "title_en": "Can 'Macro Chain: day本三quarter实际GDP平减index同比终值 2.5%，expectation 2.4%，初值 2.4% → commodity futuresopen，沥青main contractdrop below3%，Apple、沪铝drop below2%' sustain?",
-      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
-      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
-      "vars": [
-        "相关资产价格次日开盘方向",
-        "成交量是否异常放大（恐慌or追涨）",
-        "官方/央行是否有后续声明或澄清",
-        "关联资产是否同步反应（验证逻辑链）"
-      ],
-      "vars_en": [
-        "Related asset price direction at next open",
-        "Volume anomaly (panic or chasing)",
-        "Official/central bank follow-up statement",
-        "Correlated assets confirmation"
-      ]
     }
   ],
   "historical_analogies": [
     {
-      "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
-      "event_en": "European Debt Crisis: Greece-Italy-Spain spread spiral (2011-2012)",
-      "lesson": "央行在通胀压力下过早加息、随后引爆债务螺旋的剧本高度相似。加息加上高债务等于火药桶。2011年欧央行加息后，意大利债务利差飙升，最终靠Draghi的whatever it takes才稳住。",
-      "lesson_en": "The script of a central bank raising rates prematurely under inflation pressure then triggering a debt spiral is highly similar. Rate hikes plus high debt equals powder keg. In 2011, the ECB hiked, Italian spreads surged, only stabilized by Draghi's whatever it takes.",
-      "diff": "2012年Draghi的承诺和OMT/PEPP/TPI等工具箱今天已存在。央行自己也在监控这条线。但工具存在不等于能无成本使用，政治博弈才是关键。",
-      "diff_en": "Draghi's 2012 pledge and tools like OMT/PEPP/TPI now exist. The central bank is monitoring this line. But tool existence does not equal cost-free usage; political gaming is the key."
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
     },
     {
       "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
