@@ -1,0 +1,638 @@
+{
+  "date": "2026-12-10",
+  "weekday": "星期四",
+  "weekday_en": "Thursday",
+  "crawl_time": "约02:02（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "stats": [
+    {
+      "label": "美光飙",
+      "label_en": "美光飙",
+      "value": "11%",
+      "change": "美股大幅震荡后三大指数大体收平，美光飙升11%，黄金、美债上涨，盘后英伟达涨4%。\n\n美联储如期加息25基点，为年内第二",
+      "change_en": "美股大幅volatile后three major indices大体收平，美光surge11%，gold、US Treasuriesrise，post-marketNvidia涨4%。\n\nthe Fed如期rate hike25基点，为year内第二",
+      "dir": "up"
+    },
+    {
+      "label": "强劲AI需求持续",
+      "label_en": "强劲AI需求持续",
+      "value": "new high",
+      "change": "美股大幅震荡后三大指数大体收平，美光飙升11%，黄金、美债上涨，盘后英伟达涨4%。\n\n美联储如期加息25基点，为年内第二",
+      "change_en": "美股大幅volatile后three major indices大体收平，美光surge11%，gold、US Treasuriesrise，post-marketNvidia涨4%。\n\nthe Fed如期rate hike25基点，为year内第二",
+      "dir": "up"
+    },
+    {
+      "label": "02",
+      "label_en": "02",
+      "value": "new low",
+      "change": "周三（12月9日）纽约尾盘，美国10年期基准国债收益率跌7.05个基点，报4.9513%，日内交投于5.0157%-4.",
+      "change_en": "周三（12month9day）纽约尾盘，美国10year期基准government bondsyield跌7.05个基点，reported4.9513%，day内交投于5.0157%-4.",
+      "dir": "split"
+    },
+    {
+      "label": "中证转债指数开盘上",
+      "label_en": "中证转债indexopen上",
+      "value": "0.18%",
+      "change": "中证转债指数开盘上涨0.18%。珂玛转债、微导转债、集智转债、华懋转债、联瑞转债涨幅居前，分别上涨5.62%、3.45%",
+      "change_en": "中证转债indexopenrise0.18%。珂玛转债、微导转债、集智转债、华懋转债、联瑞转债gain居前，分别rise5.62%、3.45%",
+      "dir": "split"
+    },
+    {
+      "label": "博通美股盘后",
+      "label_en": "博通美股post-market",
+      "value": "1%",
+      "change": "博通第四财季调整后净营收354.4亿美元，分析师预期349.1亿美元。\n\n第四财季半导体解决方案营收265.3亿美元，分",
+      "change_en": "博通第四fiscal quarteradjustment后净revenue354.4亿USD，分析师expectation349.1亿USD。\n\n第四fiscal quartersemiconductors解决方案revenue265.3亿USD，分",
+      "dir": "up"
+    },
+    {
+      "label": "银行业ETF收",
+      "label_en": "silver行业ETF收",
+      "value": "0.82%",
+      "change": "周三（12月9日），美股行业ETF涨跌各异，银行业ETF收跌0.82%，区域银行ETF跌0.73%，网络股指数ETF跌0",
+      "change_en": "周三（12month9day），美股行业ETF涨跌各异，silver行业ETFclose down0.82%，区域silver行ETF跌0.73%，网络股indexETF跌0",
+      "dir": "split"
+    }
+  ],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "美股大幅震荡后三大指数大体收平，美光飙升11%，黄金、美债上涨，盘后英伟达涨4%。",
+      "event_en": "美股大幅volatile后three major indices大体收平，美光surge11%，gold、US Treasuriesrise，post-marketNvidia涨4%。",
+      "assets": "美元指数 / 美债 / 黄金 / 比特币 / 英伟达",
+      "assets_en": "USD Index / US Treasuries / Gold / Bitcoin / Nvidia",
+      "dir": "up",
+      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周三（12月9日）纽约尾盘，美国10年期基准国债收益率跌7.05个基点，报4.9513%，日内交投于5.0157%-4.9212%区间，全天处于下跌状态，整体持续走低...",
+      "event_en": "周三（12month9day）纽约尾盘，美国10year期基准government bondsyield跌7.05个基点，reported4.9513%，day内交投于5.0157%-4.9212%区间，全天处于fall状态，整体持续走低...",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "美联储宣布加息、预计2027年还会加息50个基点之后不久，美国总统特朗普表示：美联储正在竭尽全力扼杀可能是美国历史上最伟大的经济。",
+      "event_en": "the Fed宣布rate hike、预计2027year还会rate hike50个基点之后不久，US President Trump表示：the Fed正在竭尽全力扼杀可能是美国历史上最伟大的经济。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "周三（12月9日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.6744元，较周二纽约尾盘涨5点，日内整体交投于6.6835-6.6732元区间...",
+      "event_en": "周三（12month9day）纽约尾盘（周四北京时间05:59），离岸CNY（CNH）兑USDreported6.6744yuan，较周二纽约尾盘涨5点，day内整体交投于6.6835-6.6732yuan区间...",
+      "assets": "美元指数 / 人民币",
+      "assets_en": "USD Index / CNY",
+      "dir": "up",
+      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "纳斯达克100指数期货跌幅扩大至2%，标普500指数期货跌幅扩大至1.2%。",
+      "event_en": "纳斯达克100indexfutureslossexpanded至2%，S&P 500indexfutureslossexpanded至1.2%。",
+      "assets": "标普500 / 美元指数 / 黄金 / 白银",
+      "assets_en": "S&P 500 / USD Index / Gold / Silver",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "中证转债指数开盘上涨0.18%。珂玛转债、微导转债、集智转债、华懋转债、联瑞转债涨幅居前，分别上涨5.62%、3.45%、2.84%、2.70%、2.51%。山石转债、盛德转债、三房转债、三江转...",
+      "event_en": "中证转债indexopenrise0.18%。珂玛转债、微导转债、集智转债、华懋转债、联瑞转债gain居前，分别rise5.62%、3.45%、2.84%、2.70%、2.51%。山石转债、盛德转债、三房转债、三江转...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "10-Q报告显示，英伟达发现内部控制方面的重大缺陷，公司正在采取措施弥补漏洞。",
+      "event_en": "10-Qreported告显示，Nvidia发现内部控制方面的重大缺陷，公司正在采取措施弥补漏洞。",
+      "assets": "美元指数 / 英伟达",
+      "assets_en": "USD Index / Nvidia",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "博通第四财季调整后净营收354.4亿美元，分析师预期349.1亿美元。",
+      "event_en": "博通第四fiscal quarteradjustment后净revenue354.4亿USD，分析师expectation349.1亿USD。",
+      "assets": "美元指数 / 半导体板块",
+      "assets_en": "USD Index / Semiconductors",
+      "dir": "up",
+      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
+      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "周三（12月9日），美股行业ETF涨跌各异，银行业ETF收跌0.82%，区域银行ETF跌0.73%，网络股指数ETF跌0.59%，全球科技股指数ETF涨0.78%，科技行业ETF涨0.81%...",
+      "event_en": "周三（12month9day），美股行业ETF涨跌各异，silver行业ETFclose down0.82%，区域silver行ETF跌0.73%，网络股indexETF跌0.59%，全球科技股indexETF涨0.78%，科技行业ETF涨0.81%...",
+      "assets": "半导体板块",
+      "assets_en": "Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "韩国称，将密切关注美联储加息对金融和外汇市场的影响。",
+      "event_en": "韩国称，将密切关注the Fedrate hike对金融和外汇市场的影响。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "美股大幅震荡后三大指数大体收平，美光飙升11%，黄金、美债上涨，盘后英伟达涨4%。",
+      "event_en": "美股大幅volatile后three major indices大体收平，美光surge11%，gold、US Treasuriesrise，post-marketNvidia涨4%。",
+      "assets": "美元指数 / 美债 / 黄金 / 比特币 / 英伟达",
+      "assets_en": "USD Index / US Treasuries / Gold / Bitcoin / Nvidia",
+      "dir": "up",
+      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "周三（12月9日）纽约尾盘，美国10年期基准国债收益率跌7.05个基点，报4.9513%，日内交投于5.0157%-4.9212%区间，全天处于下跌状态，整体持续走低...",
+      "event_en": "周三（12month9day）纽约尾盘，美国10year期基准government bondsyield跌7.05个基点，reported4.9513%，day内交投于5.0157%-4.9212%区间，全天处于fall状态，整体持续走低...",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美联储宣布加息、预计2027年还会加息50个基点之后不久，美国总统特朗普表示：美联储正在竭尽全力扼杀可能是美国历史上最伟大的经济。",
+      "event_en": "the Fed宣布rate hike、预计2027year还会rate hike50个基点之后不久，US President Trump表示：the Fed正在竭尽全力扼杀可能是美国历史上最伟大的经济。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "周三（12月9日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.6744元，较周二纽约尾盘涨5点，日内整体交投于6.6835-6.6732元区间...",
+      "event_en": "周三（12month9day）纽约尾盘（周四北京时间05:59），离岸CNY（CNH）兑USDreported6.6744yuan，较周二纽约尾盘涨5点，day内整体交投于6.6835-6.6732yuan区间...",
+      "assets": "美元指数 / 人民币",
+      "assets_en": "USD Index / CNY",
+      "dir": "up",
+      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "纳斯达克100指数期货跌幅扩大至2%，标普500指数期货跌幅扩大至1.2%。",
+      "event_en": "纳斯达克100indexfutureslossexpanded至2%，S&P 500indexfutureslossexpanded至1.2%。",
+      "assets": "标普500 / 美元指数 / 黄金 / 白银",
+      "assets_en": "S&P 500 / USD Index / Gold / Silver",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "中证转债指数开盘上涨0.18%。珂玛转债、微导转债、集智转债、华懋转债、联瑞转债涨幅居前，分别上涨5.62%、3.45%、2.84%、2.70%、2.51%。山石转债、盛德转债、三房转债、三江转...",
+      "event_en": "中证转债indexopenrise0.18%。珂玛转债、微导转债、集智转债、华懋转债、联瑞转债gain居前，分别rise5.62%、3.45%、2.84%、2.70%、2.51%。山石转债、盛德转债、三房转债、三江转...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "10-Q报告显示，英伟达发现内部控制方面的重大缺陷，公司正在采取措施弥补漏洞。",
+      "event_en": "10-Qreported告显示，Nvidia发现内部控制方面的重大缺陷，公司正在采取措施弥补漏洞。",
+      "assets": "美元指数 / 英伟达",
+      "assets_en": "USD Index / Nvidia",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "博通第四财季调整后净营收354.4亿美元，分析师预期349.1亿美元。",
+      "event_en": "博通第四fiscal quarteradjustment后净revenue354.4亿USD，分析师expectation349.1亿USD。",
+      "assets": "美元指数 / 半导体板块",
+      "assets_en": "USD Index / Semiconductors",
+      "dir": "up",
+      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
+      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "周三（12月9日），美股行业ETF涨跌各异，银行业ETF收跌0.82%，区域银行ETF跌0.73%，网络股指数ETF跌0.59%，全球科技股指数ETF涨0.78%，科技行业ETF涨0.81%...",
+      "event_en": "周三（12month9day），美股行业ETF涨跌各异，silver行业ETFclose down0.82%，区域silver行ETF跌0.73%，网络股indexETF跌0.59%，全球科技股indexETF涨0.78%，科技行业ETF涨0.81%...",
+      "assets": "半导体板块",
+      "assets_en": "Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "韩国称，将密切关注美联储加息对金融和外汇市场的影响。",
+      "event_en": "韩国称，将密切关注the Fedrate hike对金融和外汇市场的影响。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "AI Capex链：博通第四财季调整后净营收354.4亿美元，分析师预期349.1亿美元 → 美股大幅震荡后三大指数大体收平，美光飙升11%，黄金、美债上涨，盘后英伟达涨4%",
+      "title_en": "AI Capex Chain: 博通第四fiscal quarteradjustment后净revenue354.4亿USD，分析师expectation349.1亿USD → 美股大幅volatile后three major indices大体收平，美光surge11%，gold、US Treasuriesrise，post-marketNvidia涨4%",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "博通第四财季调整后净营收354.4亿美元，分析师预期349.1亿美元",
+          "text_en": "博通第四fiscal quarteradjustment后净revenue354.4亿USD，分析师expectation349.1亿USD",
+          "type": "cause"
+        },
+        {
+          "text": "10-Q报告显示，英伟达发现内部控制方面的重大缺陷，公司正在采取措施弥补漏洞",
+          "text_en": "10-Qreported告显示，Nvidia发现内部控制方面的重大缺陷，公司正在采取措施弥补漏洞",
+          "type": "intermediate"
+        },
+        {
+          "text": "美股大幅震荡后三大指数大体收平，美光飙升11%，黄金、美债上涨，盘后英伟达涨4%",
+          "text_en": "美股大幅volatile后three major indices大体收平，美光surge11%，gold、US Treasuriesrise，post-marketNvidia涨4%",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：美联储宣布加息、预计2027年还会加息50个... → 韩国称，将密切关注美联储加息对金融和外汇市场的影响",
+      "title_en": "Central Bank Policy Chain: the Fed宣布rate hike、预计2027year还会rate hike50个... → 韩国称，将密切关注the Fedrate hike对金融和外汇市场的影响",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "美联储宣布加息、预计2027年还会加息50个基点之后不久，美国总统特朗普表示：美联储正在竭尽全力扼杀可能是美国历史上最伟大的经济",
+          "text_en": "the Fed宣布rate hike、预计2027year还会rate hike50个基点之后不久，US President Trump表示：the Fed正在竭尽全力扼杀可能是美国历史上最伟大的经济",
+          "type": "cause"
+        },
+        {
+          "text": "周三（12月9日）纽约尾盘（周四北京时间05:59），离岸人民币（CNH）兑美元报6.6744元",
+          "text_en": "周三（12month9day）纽约尾盘（周四北京时间05:59），离岸CNY（CNH）兑USDreported6.6744yuan",
+          "type": "intermediate"
+        },
+        {
+          "text": "周三（12月9日）纽约尾盘，美国10年期基准国债收益率跌7.05个基点，报4.9513%",
+          "text_en": "周三（12month9day）纽约尾盘，美国10year期基准government bondsyield跌7.05个基点，reported4.9513%",
+          "type": "intermediate"
+        },
+        {
+          "text": "韩国称，将密切关注美联储加息对金融和外汇市场的影响",
+          "text_en": "韩国称，将密切关注the Fedrate hike对金融和外汇市场的影响",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "鹰派",
+          "term_en": "Hawkish",
+          "explain": "央行官员倾向于加息、收紧货币政策来压制通胀的态度。",
+          "explain_en": "Central bank officials' tendency to raise rates and tighten policy to suppress inflation."
+        },
+        {
+          "term": "终点利率",
+          "term_en": "Terminal Rate",
+          "explain": "市场预期央行加息到哪个水平就会停。终点利率上移=还要加，下移=快停了。",
+          "explain_en": "The rate level at which the market expects the central bank to stop hiking."
+        },
+        {
+          "term": "国债利差",
+          "term_en": "Bond Spread",
+          "explain": "两个国家国债收益率的差额。利差走阔=市场认为某国债务风险上升。",
+          "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：周三（12月9日），美股行业ETF涨跌各异 → 纳斯达克100指数期货跌幅扩大至2%，标普500指数期货跌幅扩大至1.2%",
+      "title_en": "Macro Chain: 周三（12month9day），美股行业ETF涨跌各异 → 纳斯达克100indexfutureslossexpanded至2%，S&P 500indexfutureslossexpanded至1.2%",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "周三（12月9日），美股行业ETF涨跌各异，银行业ETF收跌0.82%，区域银行ETF跌0.73%",
+          "text_en": "周三（12month9day），美股行业ETF涨跌各异，silver行业ETFclose down0.82%，区域silver行ETF跌0.73%",
+          "type": "cause"
+        },
+        {
+          "text": "中证转债指数开盘上涨0.18%",
+          "text_en": "中证转债indexopenrise0.18%",
+          "type": "intermediate"
+        },
+        {
+          "text": "纳斯达克100指数期货跌幅扩大至2%，标普500指数期货跌幅扩大至1.2%",
+          "text_en": "纳斯达克100indexfutureslossexpanded至2%，S&P 500indexfutureslossexpanded至1.2%",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "AI Capex链：博通第四财季调整后净营收354.4亿美元，分析师预期349.1亿美元 → 美股大幅震荡后三大指数大体收平，美光飙升11%，黄金、美债上涨，盘后英伟达涨4%能否持续？",
+      "title_en": "Can 'AI Capex Chain: 博通第四fiscal quarteradjustment后净revenue354.4亿USD，分析师expectation349.1亿USD → 美股大幅volatile后three major indices大体收平，美光surge11%，gold、US Treasuriesrise，post-marketNvidia涨4%' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "央行政策链：美联储宣布加息、预计2027年还会加息50个... → 韩国称，将密切关注美联储加息对金融和外汇市场的影响能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: the Fed宣布rate hike、预计2027year还会rate hike50个... → 韩国称，将密切关注the Fedrate hike对金融和外汇市场的影响' sustain?",
+      "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
+      "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
+      "vars": [
+        "10年期国债利差：若走阔至85bp+，市场开始定价财政失控风险",
+        "劳动力成本：工资上涨是核心通胀的最后一英里，若继续走高央行确实会加息",
+        "财政预算案进展：若无法通过可信的财政方案，利差危机风险上升",
+        "传导保护工具使用条件：若被触发，等同于危机信号"
+      ],
+      "vars_en": [
+        "10Y bond spread: widening to 85bp+ = market prices fiscal loss of control",
+        "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
+        "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
+        "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    },
+    {
+      "title": "宏观链：周三（12月9日），美股行业ETF涨跌各异 → 纳斯达克100指数期货跌幅扩大至2%，标普500指数期货跌幅扩大至1.2%能否持续？",
+      "title_en": "Can 'Macro Chain: 周三（12month9day），美股行业ETF涨跌各异 → 纳斯达克100indexfutureslossexpanded至2%，S&P 500indexfutureslossexpanded至1.2%' sustain?",
+      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
+      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
+      "vars": [
+        "相关资产价格次日开盘方向",
+        "成交量是否异常放大（恐慌or追涨）",
+        "官方/央行是否有后续声明或澄清",
+        "关联资产是否同步反应（验证逻辑链）"
+      ],
+      "vars_en": [
+        "Related asset price direction at next open",
+        "Volume anomaly (panic or chasing)",
+        "Official/central bank follow-up statement",
+        "Correlated assets confirmation"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
+      "event_en": "European Debt Crisis: Greece-Italy-Spain spread spiral (2011-2012)",
+      "lesson": "央行在通胀压力下过早加息、随后引爆债务螺旋的剧本高度相似。加息加上高债务等于火药桶。2011年欧央行加息后，意大利债务利差飙升，最终靠Draghi的whatever it takes才稳住。",
+      "lesson_en": "The script of a central bank raising rates prematurely under inflation pressure then triggering a debt spiral is highly similar. Rate hikes plus high debt equals powder keg. In 2011, the ECB hiked, Italian spreads surged, only stabilized by Draghi's whatever it takes.",
+      "diff": "2012年Draghi的承诺和OMT/PEPP/TPI等工具箱今天已存在。央行自己也在监控这条线。但工具存在不等于能无成本使用，政治博弈才是关键。",
+      "diff_en": "Draghi's 2012 pledge and tools like OMT/PEPP/TPI now exist. The central bank is monitoring this line. But tool existence does not equal cost-free usage; political gaming is the key."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+    },
+    {
+      "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
+      "event_en": "2018 US-China trade war chip panic (Q4 2018)",
+      "lesson": "2018年中美贸易战期间，芯片股集体暴跌后迎来2019-2021年超级周期。恐慌往往是长期机会的起点，但需区分恐慌性杀跌和基本面恶化。",
+      "lesson_en": "During the 2018 US-China trade war, chip stocks collectively plunged then entered the 2019-2021 super cycle. Panic often marks long-term opportunity, but distinguish panic selling from fundamental deterioration.",
+      "diff": "2018年的恐慌由关税驱动，今天如果是AI芯片分化，则需关注国产替代的真实进展和盈利能力，不仅仅是情绪。",
+      "diff_en": "2018's panic was tariff-driven; if today's AI chip divergence, watch domestic substitution progress and profitability, not just sentiment."
+    },
+    {
+      "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
+      "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
+      "lesson": "2014-2015年美元指数从80涨至100，黄金从1300跌至1050，原油从100跌至30。美元走强周期中大宗商品无一幸免。",
+      "lesson_en": "2014-2015: DXY 80 to 100, gold $1300 to $1050, oil $100 to $30. Strong dollar cycle spares no commodity.",
+      "diff": "需关注美联储实际加息路径是否如预期，以及通胀是否支撑继续加息。当前美元周期位置与2014年不同。",
+      "diff_en": "Watch whether the Fed actually hikes as expected and whether inflation supports further hikes. Current dollar cycle position differs from 2014."
+    }
+  ]
+}
