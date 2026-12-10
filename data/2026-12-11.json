@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-11",
+  "weekday": "星期五",
+  "weekday_en": "Friday",
+  "crawl_time": "约17:03（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 2条因果链 / 100条原始抓取",
+  "stats": [
+    {
+      "label": "彭博美元指数",
+      "label_en": "彭博Dollar Index",
+      "value": "0.6%",
+      "change": "现货白银日内跌幅达5.0%，报44.6美元/盎司；纽约银日内跌幅达2.5%，报44.73美元/盎司。\n\nICE美元指数涨",
+      "change_en": "现货白silverday内loss达5.0%，reported44.6USD/盎司；纽约silverday内loss达2.5%，reported44.73USD/盎司。\n\nICEDollar Index涨",
+      "dir": "split"
+    },
+    {
+      "label": "国11月CPI同比上",
+      "label_en": "国11monthCPI同比上",
+      "value": "3.7%",
+      "change": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话。\n\n李成钢：中国产业竞争力不是靠补贴补出来的，而是基于中国市场",
+      "change_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话。\n\n李成钢：中国产业竞争力不是靠补贴补出来的，而是基于中国市场",
+      "dir": "split"
+    },
+    {
+      "label": "台积电三季度代工份额",
+      "label_en": "台积电三quarter代工份额",
+      "value": "new low",
+      "change": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话。\n\n李成钢：中国产业竞争力不是靠补贴补出来的，而是基于中国市场",
+      "change_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话。\n\n李成钢：中国产业竞争力不是靠补贴补出来的，而是基于中国市场",
+      "dir": "split"
+    },
+    {
+      "label": "国11月CPI环比下",
+      "label_en": "国11monthCPI环比下",
+      "value": "0.1%",
+      "change": "美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解。具体数据显示，美国11月CPI同比增长3.",
+      "change_en": "美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解。具体数据显示，美国11monthCPI同比growth3.",
+      "dir": "split"
+    },
+    {
+      "label": "英伟达",
+      "label_en": "Nvidia",
+      "value": "1.4%",
+      "change": "美股盘初，英伟达跌1.4%。\n\n算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。\n\n特斯拉、Met",
+      "change_en": "美股盘初，Nvidia跌1.4%。\n\n算力云concept股中，CoreWeave跌4%，Nebius集团跌5.6%。\n\nTesla、Met",
+      "dir": "split"
+    },
+    {
+      "label": "Birkenstoc",
+      "label_en": "Birkenstoc",
+      "value": "new low",
+      "change": "美股盘初，英伟达跌1.4%。\n\n算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。\n\n特斯拉、Met",
+      "change_en": "美股盘初，Nvidia跌1.4%。\n\n算力云concept股中，CoreWeave跌4%，Nebius集团跌5.6%。\n\nTesla、Met",
+      "dir": "split"
+    }
+  ],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "现货白银日内跌幅达5.0%，报44.6美元/盎司；纽约银日内跌幅达2.5%，报44.73美元/盎司。",
+      "event_en": "现货白silverday内loss达5.0%，reported44.6USD/盎司；纽约silverday内loss达2.5%，reported44.73USD/盎司。",
+      "assets": "美元指数 / 白银",
+      "assets_en": "USD Index / Silver",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "“新美联储通讯社”Nick Timiraos发文称，相较于最新公布的CPI数据，美联储昨日释放的政策信号更为重要。",
+      "event_en": "“新the Fed通讯社”Nick Timiraos发文称，相较于最新公布的CPI数据，the Fed昨day释放的政策信号更为重要。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话。",
+      "event_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话。",
+      "assets": "A股/沪指 / 纳指 / 美元指数 / 美债",
+      "assets_en": "A-shares/Shanghai Composite / Nasdaq / USD Index / US Treasuries",
+      "dir": "split",
+      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
+      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "美国国债小幅下跌，此前公布的美国消费者价格数据符合预期，强化了交易员对美联储未来几个月将继续加息的押注。",
+      "event_en": "美国government bondsslightlyfall，此前公布的美国消费者价格数据符合expectation，强化了交易员对the Fed未来几个month将继续rate hike的押注。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解。",
+      "event_en": "美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "美国总统特朗普批评了他亲自挑选的美联储主席凯文·沃什，指责其不愿挑战央行内部的其他政策制定者以降低利率。",
+      "event_en": "US President Trump批评了他亲自挑选的the Fed主席凯文·沃什，指责其不愿挑战central bank内部的其他政策制定者以降低interest rate。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "瑞银集团调整了对美联储明年利率走势的预测，预计除了1月加息外，3月还将加息25个基点。",
+      "event_en": "瑞silver集团adjustment了对the Fed明yearinterest rate走势的预测，预计除了1monthrate hike外，3month还将rate hike25个基点。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "11月份，受美国财政部1万亿美元的现金余额以及大量国库券供应影响，融资市场出现紧张迹象，推动关键隔夜利率飙升，并使美联储流动性后备工具 —— 常备回购便利的使用量升至2025年年底以来最高。",
+      "event_en": "11month份，受美国fiscal部1trillionUSD的现金余额以及大量国库券supply影响，funding市场出现紧张迹象，推动关键隔夜interest ratesurge，并使the Fedliquidity后备工具 —— 常备回购便利的使用量升至2025yearyear底以来最高。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "白宫经济顾问哈塞特：美国（CPI）通胀数据不错。 未来还将有更多月份出现类似数据。 如果出现更多类似的CPI报告，就不想看到美联储还要加息两次。（CNBC）",
+      "event_en": "白宫经济顾问哈塞特：美国（CPI）inflation数据不错。 未来还将有更多month份出现类似数据。 如果出现更多类似的CPIreported告，就不想看到the Fed还要rate hike两次。（CNBC）",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "美股盘初，英伟达跌1.4%。 算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。 特斯拉、Meta、Anthropic至多涨2.2%。 博通高开5.3%...",
+      "event_en": "美股盘初，Nvidia跌1.4%。 算力云concept股中，CoreWeave跌4%，Nebius集团跌5.6%。 Tesla、Meta、Anthropic至多涨2.2%。 博通高开5.3%...",
+      "assets": "英伟达 / 特斯拉 / Anthropic",
+      "assets_en": "Nvidia / Tesla / Anthropic",
+      "dir": "split",
+      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
+      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "现货白银日内跌幅达5.0%，报44.6美元/盎司；纽约银日内跌幅达2.5%，报44.73美元/盎司。",
+      "event_en": "现货白silverday内loss达5.0%，reported44.6USD/盎司；纽约silverday内loss达2.5%，reported44.73USD/盎司。",
+      "assets": "美元指数 / 白银",
+      "assets_en": "USD Index / Silver",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "“新美联储通讯社”Nick Timiraos发文称，相较于最新公布的CPI数据，美联储昨日释放的政策信号更为重要。",
+      "event_en": "“新the Fed通讯社”Nick Timiraos发文称，相较于最新公布的CPI数据，the Fed昨day释放的政策信号更为重要。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话。",
+      "event_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话。",
+      "assets": "A股/沪指 / 纳指 / 美元指数 / 美债",
+      "assets_en": "A-shares/Shanghai Composite / Nasdaq / USD Index / US Treasuries",
+      "dir": "split",
+      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
+      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "美国国债小幅下跌，此前公布的美国消费者价格数据符合预期，强化了交易员对美联储未来几个月将继续加息的押注。",
+      "event_en": "美国government bondsslightlyfall，此前公布的美国消费者价格数据符合expectation，强化了交易员对the Fed未来几个month将继续rate hike的押注。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解。",
+      "event_en": "美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    },
+    {
+      "event": "美国总统特朗普批评了他亲自挑选的美联储主席凯文·沃什，指责其不愿挑战央行内部的其他政策制定者以降低利率。",
+      "event_en": "US President Trump批评了他亲自挑选的the Fed主席凯文·沃什，指责其不愿挑战central bank内部的其他政策制定者以降低interest rate。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "瑞银集团调整了对美联储明年利率走势的预测，预计除了1月加息外，3月还将加息25个基点。",
+      "event_en": "瑞silver集团adjustment了对the Fed明yearinterest rate走势的预测，预计除了1monthrate hike外，3month还将rate hike25个基点。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "11月份，受美国财政部1万亿美元的现金余额以及大量国库券供应影响，融资市场出现紧张迹象，推动关键隔夜利率飙升，并使美联储流动性后备工具 —— 常备回购便利的使用量升至2025年年底以来最高。",
+      "event_en": "11month份，受美国fiscal部1trillionUSD的现金余额以及大量国库券supply影响，funding市场出现紧张迹象，推动关键隔夜interest ratesurge，并使the Fedliquidity后备工具 —— 常备回购便利的使用量升至2025yearyear底以来最高。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "白宫经济顾问哈塞特：美国（CPI）通胀数据不错。 未来还将有更多月份出现类似数据。 如果出现更多类似的CPI报告，就不想看到美联储还要加息两次。（CNBC）",
+      "event_en": "白宫经济顾问哈塞特：美国（CPI）inflation数据不错。 未来还将有更多month份出现类似数据。 如果出现更多类似的CPIreported告，就不想看到the Fed还要rate hike两次。（CNBC）",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "美股盘初，英伟达跌1.4%。 算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。 特斯拉、Meta、Anthropic至多涨2.2%。 博通高开5.3%...",
+      "event_en": "美股盘初，Nvidia跌1.4%。 算力云concept股中，CoreWeave跌4%，Nebius集团跌5.6%。 Tesla、Meta、Anthropic至多涨2.2%。 博通高开5.3%...",
+      "assets": "英伟达 / 特斯拉 / Anthropic",
+      "assets_en": "Nvidia / Tesla / Anthropic",
+      "dir": "split",
+      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
+      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "AI Capex链：据新华社，中央经济工作会议在北京举行，习近平发表重要讲话 → 美股盘初，英伟达跌1.4%",
+      "title_en": "AI Capex Chain: 据新华社，中央经济工作会议在北京held，习近平发表重要讲话 → 美股盘初，Nvidia跌1.4%",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话",
+          "text_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话",
+          "type": "cause"
+        },
+        {
+          "text": "美股盘初，英伟达跌1.4%",
+          "text_en": "美股盘初，Nvidia跌1.4%",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解 → 现货白银日内跌幅达5.0%，报44.6美元/盎司",
+      "title_en": "Central Bank Policy Chain: 美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解 → 现货白silverday内loss达5.0%，reported44.6USD/盎司",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解",
+          "text_en": "美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解",
+          "type": "cause"
+        },
+        {
+          "text": "瑞银集团调整了对美联储明年利率走势的预测，预计除了1月加息外，3月还将加息25个基点",
+          "text_en": "瑞silver集团adjustment了对the Fed明yearinterest rate走势的预测，预计除了1monthrate hike外，3month还将rate hike25个基点",
+          "type": "intermediate"
+        },
+        {
+          "text": "美国国债小幅下跌，此前公布的美国消费者价格数据符合预期，强化了交易员对美联储未来几个月将继续加息的押注",
+          "text_en": "美国government bondsslightlyfall，此前公布的美国消费者价格数据符合expectation，强化了交易员对the Fed未来几个month将继续rate hike的押注",
+          "type": "intermediate"
+        },
+        {
+          "text": "美国总统特朗普批评了他亲自挑选的美联储主席凯文·沃什，指责其不愿挑战央行内部的其他政策制定者以降低利率",
+          "text_en": "US President Trump批评了他亲自挑选的the Fed主席凯文·沃什，指责其不愿挑战central bank内部的其他政策制定者以降低interest rate",
+          "type": "intermediate"
+        },
+        {
+          "text": "现货白银日内跌幅达5.0%，报44.6美元/盎司；纽约银日内跌幅达2.5%，报44.73美元/盎司",
+          "text_en": "现货白silverday内loss达5.0%，reported44.6USD/盎司；纽约silverday内loss达2.5%，reported44.73USD/盎司",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "鹰派",
+          "term_en": "Hawkish",
+          "explain": "央行官员倾向于加息、收紧货币政策来压制通胀的态度。",
+          "explain_en": "Central bank officials' tendency to raise rates and tighten policy to suppress inflation."
+        },
+        {
+          "term": "终点利率",
+          "term_en": "Terminal Rate",
+          "explain": "市场预期央行加息到哪个水平就会停。终点利率上移=还要加，下移=快停了。",
+          "explain_en": "The rate level at which the market expects the central bank to stop hiking."
+        },
+        {
+          "term": "国债利差",
+          "term_en": "Bond Spread",
+          "explain": "两个国家国债收益率的差额。利差走阔=市场认为某国债务风险上升。",
+          "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "AI Capex链：据新华社，中央经济工作会议在北京举行，习近平发表重要讲话 → 美股盘初，英伟达跌1.4%能否持续？",
+      "title_en": "Can 'AI Capex Chain: 据新华社，中央经济工作会议在北京held，习近平发表重要讲话 → 美股盘初，Nvidia跌1.4%' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "央行政策链：美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解 → 现货白银日内跌幅达5.0%，报44.6美元/盎司能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解 → 现货白silverday内loss达5.0%，reported44.6USD/盎司' sustain?",
+      "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
+      "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
+      "vars": [
+        "10年期国债利差：若走阔至85bp+，市场开始定价财政失控风险",
+        "劳动力成本：工资上涨是核心通胀的最后一英里，若继续走高央行确实会加息",
+        "财政预算案进展：若无法通过可信的财政方案，利差危机风险上升",
+        "传导保护工具使用条件：若被触发，等同于危机信号"
+      ],
+      "vars_en": [
+        "10Y bond spread: widening to 85bp+ = market prices fiscal loss of control",
+        "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
+        "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
+        "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "2000年互联网泡沫：Capex暴增先于盈利崩塌（1999-2001年）",
+      "event_en": "Dot-com bubble: Capex surge preceded profit collapse (1999-2001)",
+      "lesson": "当市场为单一公司IPO狂欢时，不要忘记2000年电信公司疯狂铺设光缆、随后盈利无法覆盖投入的教训。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate a single company's IPO, remember the 2000 telecom companies frantically laying fiber, then profits failing to cover investment. Massive funding does not equal profitability validation.",
+      "diff": "2000年铺设的光缆后来确实被用了，只是用了5-10年才回本。AI基础设施的变现周期可能更短，且这次有真实的B端付费需求在支撑，不像当年很多流量是免费的。",
+      "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
+    },
+    {
+      "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
+      "event_en": "European Debt Crisis: Greece-Italy-Spain spread spiral (2011-2012)",
+      "lesson": "央行在通胀压力下过早加息、随后引爆债务螺旋的剧本高度相似。加息加上高债务等于火药桶。2011年欧央行加息后，意大利债务利差飙升，最终靠Draghi的whatever it takes才稳住。",
+      "lesson_en": "The script of a central bank raising rates prematurely under inflation pressure then triggering a debt spiral is highly similar. Rate hikes plus high debt equals powder keg. In 2011, the ECB hiked, Italian spreads surged, only stabilized by Draghi's whatever it takes.",
+      "diff": "2012年Draghi的承诺和OMT/PEPP/TPI等工具箱今天已存在。央行自己也在监控这条线。但工具存在不等于能无成本使用，政治博弈才是关键。",
+      "diff_en": "Draghi's 2012 pledge and tools like OMT/PEPP/TPI now exist. The central bank is monitoring this line. But tool existence does not equal cost-free usage; political gaming is the key."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+    }
+  ]
+}
