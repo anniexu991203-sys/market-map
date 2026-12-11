@@ -2,59 +2,43 @@
   "date": "2026-12-11",
   "weekday": "星期五",
   "weekday_en": "Friday",
-  "crawl_time": "约17:03（北京时间）",
+  "crawl_time": "约08:37（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
-  "filter_result": "10条核心要闻 / 2条因果链 / 100条原始抓取",
+  "filter_result": "10条核心要闻 / 5条因果链 / 100条原始抓取",
   "stats": [
     {
-      "label": "彭博美元指数",
-      "label_en": "彭博Dollar Index",
-      "value": "0.6%",
-      "change": "现货白银日内跌幅达5.0%，报44.6美元/盎司；纽约银日内跌幅达2.5%，报44.73美元/盎司。\n\nICE美元指数涨",
-      "change_en": "现货白silverday内loss达5.0%，reported44.6USD/盎司；纽约silverday内loss达2.5%，reported44.73USD/盎司。\n\nICEDollar Index涨",
+      "label": "恒指半日",
+      "label_en": "恒指半day",
+      "value": "1.04%",
+      "change": "创业板指半日跌超2%，大消费板块逆势走强。\n\n恒指半日跌1.04%，恒生科技指数跌0.27%，MINIMAX大涨逾16%",
+      "change_en": "ChiNext指半daydrop below2%，大消费sectorbucking trend走强。\n\n恒指半day跌1.04%，Hang Seng Techindex跌0.27%，MINIMAXrally逾16%",
       "dir": "split"
     },
     {
-      "label": "国11月CPI同比上",
-      "label_en": "国11monthCPI同比上",
-      "value": "3.7%",
-      "change": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话。\n\n李成钢：中国产业竞争力不是靠补贴补出来的，而是基于中国市场",
-      "change_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话。\n\n李成钢：中国产业竞争力不是靠补贴补出来的，而是基于中国市场",
-      "dir": "split"
-    },
-    {
-      "label": "台积电三季度代工份额",
-      "label_en": "台积电三quarter代工份额",
+      "label": "国际金价此前多年持续",
+      "label_en": "international金价此前多year持续",
       "value": "new low",
-      "change": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话。\n\n李成钢：中国产业竞争力不是靠补贴补出来的，而是基于中国市场",
-      "change_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话。\n\n李成钢：中国产业竞争力不是靠补贴补出来的，而是基于中国市场",
+      "change": "国际金价此前多年持续上涨、屡创历史新高，今年1月冲高至每盎司5500美元上方。自触及高点以来，金价回撤幅度已接近35%。",
+      "change_en": "international金价此前多year持续rise、屡hit历史new high，今year1month冲高至每盎司5500USD上方。自触及高点以来，金价回撤幅度已接近35%。",
       "dir": "split"
     },
     {
-      "label": "国11月CPI环比下",
-      "label_en": "国11monthCPI环比下",
-      "value": "0.1%",
-      "change": "美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解。具体数据显示，美国11月CPI同比增长3.",
-      "change_en": "美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解。具体数据显示，美国11monthCPI同比growth3.",
+      "label": "截止收盘沪指",
+      "label_en": "截止closeShanghai Composite",
+      "value": "0.65%",
+      "change": "1、市场全天低开回升，创业板指午后一度翻红。大消费板块集体走强，旅游、家电、零售、食品等方向表现活跃，西安饮食5连板，峨",
+      "change_en": "1、市场全天低开回升，ChiNext指午后一度翻红。大消费sector集体走强，旅游、家电、零售、食品等方向表现active，西安饮食5连板，峨",
       "dir": "split"
     },
     {
-      "label": "英伟达",
-      "label_en": "Nvidia",
-      "value": "1.4%",
-      "change": "美股盘初，英伟达跌1.4%。\n\n算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。\n\n特斯拉、Met",
-      "change_en": "美股盘初，Nvidia跌1.4%。\n\n算力云concept股中，CoreWeave跌4%，Nebius集团跌5.6%。\n\nTesla、Met",
-      "dir": "split"
-    },
-    {
-      "label": "Birkenstoc",
-      "label_en": "Birkenstoc",
-      "value": "new low",
-      "change": "美股盘初，英伟达跌1.4%。\n\n算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。\n\n特斯拉、Met",
-      "change_en": "美股盘初，Nvidia跌1.4%。\n\n算力云concept股中，CoreWeave跌4%，Nebius集团跌5.6%。\n\nTesla、Met",
+      "label": "沪铝期货下",
+      "label_en": "沪铝futures下",
+      "value": "2.5%",
+      "change": "随着交易员大举押注供应增加将缓解短期供应紧张局面，上海期货交易所铝价创下疫情以来最大单周跌幅。周五，沪铝期货下跌2.5%",
+      "change_en": "随着交易员大举押注supply增加将缓解短期supply紧张局面，上海futures交易所铝价hit下疫情以来最大单周loss。周五，沪铝futuresfall2.5%",
       "dir": "split"
     }
   ],
@@ -65,31 +49,30 @@
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
-        }
-      ],
-      "event": "现货白银日内跌幅达5.0%，报44.6美元/盎司；纽约银日内跌幅达2.5%，报44.73美元/盎司。",
-      "event_en": "现货白silverday内loss达5.0%，reported44.6USD/盎司；纽约silverday内loss达2.5%，reported44.73USD/盎司。",
-      "assets": "美元指数 / 白银",
-      "assets_en": "USD Index / Silver",
-      "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
-    },
-    {
-      "tags": [
+        },
         {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ],
-      "event": "“新美联储通讯社”Nick Timiraos发文称，相较于最新公布的CPI数据，美联储昨日释放的政策信号更为重要。",
-      "event_en": "“新the Fed通讯社”Nick Timiraos发文称，相较于最新公布的CPI数据，the Fed昨day释放的政策信号更为重要。",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "① 15:00 英国10月GDP，工业产出，商品贸易帐；",
+      "event_en": "① 15:00 英国10monthGDP，工业产出，商品trade帐；",
+      "assets": "原油 / 欧元",
+      "assets_en": "Crude Oil / EUR",
       "dir": "neutral",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
     },
     {
       "tags": [
@@ -104,115 +87,31 @@
           "text_en": "Central Bank"
         },
         {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        },
-        {
           "type": "china",
           "text": "中国",
           "text_en": "China"
         }
       ],
-      "event": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话。",
-      "event_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话。",
-      "assets": "A股/沪指 / 纳指 / 美元指数 / 美债",
-      "assets_en": "A-shares/Shanghai Composite / Nasdaq / USD Index / US Treasuries",
+      "event": "创业板指半日跌超2%，大消费板块逆势走强。 恒指半日跌1.04%，恒生科技指数跌0.27%，MINIMAX大涨逾16%。 韩国首尔综指跌超4%，日经225指数一度跌超3%...",
+      "event_en": "ChiNext指半daydrop below2%，大消费sectorbucking trend走强。 恒指半day跌1.04%，Hang Seng Techindex跌0.27%，MINIMAXrally逾16%。 韩国首尔综指drop below4%，day经225index一度drop below3%...",
+      "assets": "创业板 / 港股/恒生科技 / 日元 / Anthropic",
+      "assets_en": "ChiNext / HK stocks/Hang Seng Tech / JPY / Anthropic",
       "dir": "split",
-      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
-      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge"
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
     },
     {
       "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
         {
           "type": "macro",
           "text": "宏观",
           "text_en": "Macro"
         }
       ],
-      "event": "美国国债小幅下跌，此前公布的美国消费者价格数据符合预期，强化了交易员对美联储未来几个月将继续加息的押注。",
-      "event_en": "美国government bondsslightlyfall，此前公布的美国消费者价格数据符合expectation，强化了交易员对the Fed未来几个month将继续rate hike的押注。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
-    },
-    {
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        }
-      ],
-      "event": "美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解。",
-      "event_en": "美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
-      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
-    },
-    {
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ],
-      "event": "美国总统特朗普批评了他亲自挑选的美联储主席凯文·沃什，指责其不愿挑战央行内部的其他政策制定者以降低利率。",
-      "event_en": "US President Trump批评了他亲自挑选的the Fed主席凯文·沃什，指责其不愿挑战central bank内部的其他政策制定者以降低interest rate。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "down",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
-    },
-    {
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ],
-      "event": "瑞银集团调整了对美联储明年利率走势的预测，预计除了1月加息外，3月还将加息25个基点。",
-      "event_en": "瑞silver集团adjustment了对the Fed明yearinterest rate走势的预测，预计除了1monthrate hike外，3month还将rate hike25个基点。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "neutral",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
-    },
-    {
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "11月份，受美国财政部1万亿美元的现金余额以及大量国库券供应影响，融资市场出现紧张迹象，推动关键隔夜利率飙升，并使美联储流动性后备工具 —— 常备回购便利的使用量升至2025年年底以来最高。",
-      "event_en": "11month份，受美国fiscal部1trillionUSD的现金余额以及大量国库券supply影响，funding市场出现紧张迹象，推动关键隔夜interest ratesurge，并使the Fedliquidity后备工具 —— 常备回购便利的使用量升至2025yearyear底以来最高。",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
+      "event": "国际金价此前多年持续上涨、屡创历史新高，今年1月冲高至每盎司5500美元上方。",
+      "event_en": "international金价此前多year持续rise、屡hit历史new high，今year1month冲高至每盎司5500USD上方。",
+      "assets": "美元指数 / 黄金",
+      "assets_en": "USD Index / Gold",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
@@ -220,13 +119,50 @@
     {
       "tags": [
         {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "美国德州动用紧急预备金近5亿美元买进金条；该基金可供该州在预算出现缺口时动用。",
+      "event_en": "美国德州动用紧急预备金近5亿USD买进金条；该基金可供该州在预算出现缺口时动用。",
+      "assets": "美元指数 / 黄金",
+      "assets_en": "USD Index / Gold",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "1、市场全天低开回升，创业板指午后一度翻红。",
+      "event_en": "1、市场全天低开回升，ChiNext指午后一度翻红。",
+      "assets": "A股/沪指 / A股/深成指 / 创业板 / 黄金 / 半导体板块",
+      "assets_en": "A-shares/Shanghai Composite / A-shares/Shenzhen Component / ChiNext / Gold / Semiconductors",
+      "dir": "split",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
         }
       ],
-      "event": "白宫经济顾问哈塞特：美国（CPI）通胀数据不错。 未来还将有更多月份出现类似数据。 如果出现更多类似的CPI报告，就不想看到美联储还要加息两次。（CNBC）",
-      "event_en": "白宫经济顾问哈塞特：美国（CPI）inflation数据不错。 未来还将有更多month份出现类似数据。 如果出现更多类似的CPIreported告，就不想看到the Fed还要rate hike两次。（CNBC）",
+      "event": "瑞银全球财富管理预计美联储2027年再加息两次。",
+      "event_en": "瑞silver全球财富管理预计the Fed2027year再rate hike两次。",
       "assets": "详见原文",
       "assets_en": "See source",
       "dir": "neutral",
@@ -236,67 +172,78 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ],
-      "event": "美股盘初，英伟达跌1.4%。 算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。 特斯拉、Meta、Anthropic至多涨2.2%。 博通高开5.3%...",
-      "event_en": "美股盘初，Nvidia跌1.4%。 算力云concept股中，CoreWeave跌4%，Nebius集团跌5.6%。 Tesla、Meta、Anthropic至多涨2.2%。 博通高开5.3%...",
-      "assets": "英伟达 / 特斯拉 / Anthropic",
-      "assets_en": "Nvidia / Tesla / Anthropic",
+      "event": "在岸人民币兑美元北京时间16:30官方收报6.6785，较上一交易日官方收盘价跌65点，较上日夜盘收盘涨1点。",
+      "event_en": "在岸CNY兑USD北京时间16:30officialclosed at6.6785，较上一交易dayofficialclose价跌65点，较上day夜盘close涨1点。",
+      "assets": "美元指数 / 人民币",
+      "assets_en": "USD Index / CNY",
       "dir": "split",
-      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
-      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge"
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "伊朗波斯湾海峡管理局11日凌晨在社交媒体上发表声明说，自2027年1月1日起，任何船只一旦停靠以色列港口，则此后两年内禁止通行霍尔木兹海峡。",
+      "event_en": "伊朗波斯湾海峡管理局11day凌晨在社交媒体上发表statement说，自2027year1month1day起，任何船只一旦停靠以色列港口，则此后两year内禁止通行Strait of Hormuz。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "商品期货收盘，沪银主力合约跌超6%，LU燃油跌超5%，燃料油跌近5%，烧碱、钯、铂跌超4%。集运欧线涨超5%，多晶硅涨超2%。",
+      "event_en": "commodity futuresclose，SHFE Silvermain contractdrop below6%，LU燃油drop below5%，燃料油跌近5%，烧碱、钯、铂drop below4%。集运欧线surge past5%，多晶硅surge past2%。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "随着交易员大举押注供应增加将缓解短期供应紧张局面，上海期货交易所铝价创下疫情以来最大单周跌幅。",
+      "event_en": "随着交易员大举押注supply增加将缓解短期supply紧张局面，上海futures交易所铝价hit下疫情以来最大单周loss。",
+      "assets": "人民币",
+      "assets_en": "CNY",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
     }
   ],
   "four_column_table": [
     {
-      "event": "现货白银日内跌幅达5.0%，报44.6美元/盎司；纽约银日内跌幅达2.5%，报44.73美元/盎司。",
-      "event_en": "现货白silverday内loss达5.0%，reported44.6USD/盎司；纽约silverday内loss达2.5%，reported44.73USD/盎司。",
-      "assets": "美元指数 / 白银",
-      "assets_en": "USD Index / Silver",
-      "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "“新美联储通讯社”Nick Timiraos发文称，相较于最新公布的CPI数据，美联储昨日释放的政策信号更为重要。",
-      "event_en": "“新the Fed通讯社”Nick Timiraos发文称，相较于最新公布的CPI数据，the Fed昨day释放的政策信号更为重要。",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "① 15:00 英国10月GDP，工业产出，商品贸易帐；",
+      "event_en": "① 15:00 英国10monthGDP，工业产出，商品trade帐；",
+      "assets": "原油 / 欧元",
+      "assets_en": "Crude Oil / EUR",
       "dir": "neutral",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
       "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话。",
-      "event_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话。",
-      "assets": "A股/沪指 / 纳指 / 美元指数 / 美债",
-      "assets_en": "A-shares/Shanghai Composite / Nasdaq / USD Index / US Treasuries",
-      "dir": "split",
-      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
-      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
         {
           "type": "central-bank",
           "text": "央行",
@@ -306,6 +253,37 @@
           "type": "energy",
           "text": "能源",
           "text_en": "Energy"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "创业板指半日跌超2%，大消费板块逆势走强。 恒指半日跌1.04%，恒生科技指数跌0.27%，MINIMAX大涨逾16%。 韩国首尔综指跌超4%，日经225指数一度跌超3%...",
+      "event_en": "ChiNext指半daydrop below2%，大消费sectorbucking trend走强。 恒指半day跌1.04%，Hang Seng Techindex跌0.27%，MINIMAXrally逾16%。 韩国首尔综指drop below4%，day经225index一度drop below3%...",
+      "assets": "创业板 / 港股/恒生科技 / 日元 / Anthropic",
+      "assets_en": "ChiNext / HK stocks/Hang Seng Tech / JPY / Anthropic",
+      "dir": "split",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
         },
         {
           "type": "china",
@@ -315,19 +293,14 @@
       ]
     },
     {
-      "event": "美国国债小幅下跌，此前公布的美国消费者价格数据符合预期，强化了交易员对美联储未来几个月将继续加息的押注。",
-      "event_en": "美国government bondsslightlyfall，此前公布的美国消费者价格数据符合expectation，强化了交易员对the Fed未来几个month将继续rate hike的押注。",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "国际金价此前多年持续上涨、屡创历史新高，今年1月冲高至每盎司5500美元上方。",
+      "event_en": "international金价此前多year持续rise、屡hit历史new high，今year1month冲高至每盎司5500USD上方。",
+      "assets": "美元指数 / 黄金",
+      "assets_en": "USD Index / Gold",
       "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
         {
           "type": "macro",
           "text": "宏观",
@@ -336,19 +309,83 @@
       ]
     },
     {
-      "event": "美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解。",
-      "event_en": "美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解。",
+      "event": "美国德州动用紧急预备金近5亿美元买进金条；该基金可供该州在预算出现缺口时动用。",
+      "event_en": "美国德州动用紧急预备金近5亿USD买进金条；该基金可供该州在预算出现缺口时动用。",
+      "assets": "美元指数 / 黄金",
+      "assets_en": "USD Index / Gold",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "1、市场全天低开回升，创业板指午后一度翻红。",
+      "event_en": "1、市场全天低开回升，ChiNext指午后一度翻红。",
+      "assets": "A股/沪指 / A股/深成指 / 创业板 / 黄金 / 半导体板块",
+      "assets_en": "A-shares/Shanghai Composite / A-shares/Shenzhen Component / ChiNext / Gold / Semiconductors",
+      "dir": "split",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "瑞银全球财富管理预计美联储2027年再加息两次。",
+      "event_en": "瑞silver全球财富管理预计the Fed2027year再rate hike两次。",
       "assets": "详见原文",
       "assets_en": "See source",
-      "dir": "split",
-      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
-      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
       "tags": [
         {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
-        },
+        }
+      ]
+    },
+    {
+      "event": "在岸人民币兑美元北京时间16:30官方收报6.6785，较上一交易日官方收盘价跌65点，较上日夜盘收盘涨1点。",
+      "event_en": "在岸CNY兑USD北京时间16:30officialclosed at6.6785，较上一交易dayofficialclose价跌65点，较上day夜盘close涨1点。",
+      "assets": "美元指数 / 人民币",
+      "assets_en": "USD Index / CNY",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "伊朗波斯湾海峡管理局11日凌晨在社交媒体上发表声明说，自2027年1月1日起，任何船只一旦停靠以色列港口，则此后两年内禁止通行霍尔木兹海峡。",
+      "event_en": "伊朗波斯湾海峡管理局11day凌晨在社交媒体上发表statement说，自2027year1month1day起，任何船只一旦停靠以色列港口，则此后两year内禁止通行Strait of Hormuz。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
         {
           "type": "energy",
           "text": "能源",
@@ -357,51 +394,14 @@
       ]
     },
     {
-      "event": "美国总统特朗普批评了他亲自挑选的美联储主席凯文·沃什，指责其不愿挑战央行内部的其他政策制定者以降低利率。",
-      "event_en": "US President Trump批评了他亲自挑选的the Fed主席凯文·沃什，指责其不愿挑战central bank内部的其他政策制定者以降低interest rate。",
+      "event": "商品期货收盘，沪银主力合约跌超6%，LU燃油跌超5%，燃料油跌近5%，烧碱、钯、铂跌超4%。集运欧线涨超5%，多晶硅涨超2%。",
+      "event_en": "commodity futuresclose，SHFE Silvermain contractdrop below6%，LU燃油drop below5%，燃料油跌近5%，烧碱、钯、铂drop below4%。集运欧线surge past5%，多晶硅surge past2%。",
       "assets": "详见原文",
       "assets_en": "See source",
-      "dir": "down",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "瑞银集团调整了对美联储明年利率走势的预测，预计除了1月加息外，3月还将加息25个基点。",
-      "event_en": "瑞silver集团adjustment了对the Fed明yearinterest rate走势的预测，预计除了1monthrate hike外，3month还将rate hike25个基点。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "neutral",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "11月份，受美国财政部1万亿美元的现金余额以及大量国库券供应影响，融资市场出现紧张迹象，推动关键隔夜利率飙升，并使美联储流动性后备工具 —— 常备回购便利的使用量升至2025年年底以来最高。",
-      "event_en": "11month份，受美国fiscal部1trillionUSD的现金余额以及大量国库券supply影响，funding市场出现紧张迹象，推动关键隔夜interest ratesurge，并使the Fedliquidity后备工具 —— 常备回购便利的使用量升至2025yearyear底以来最高。",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
         {
           "type": "macro",
           "text": "宏观",
@@ -410,52 +410,73 @@
       ]
     },
     {
-      "event": "白宫经济顾问哈塞特：美国（CPI）通胀数据不错。 未来还将有更多月份出现类似数据。 如果出现更多类似的CPI报告，就不想看到美联储还要加息两次。（CNBC）",
-      "event_en": "白宫经济顾问哈塞特：美国（CPI）inflation数据不错。 未来还将有更多month份出现类似数据。 如果出现更多类似的CPIreported告，就不想看到the Fed还要rate hike两次。（CNBC）",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "neutral",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "美股盘初，英伟达跌1.4%。 算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。 特斯拉、Meta、Anthropic至多涨2.2%。 博通高开5.3%...",
-      "event_en": "美股盘初，Nvidia跌1.4%。 算力云concept股中，CoreWeave跌4%，Nebius集团跌5.6%。 Tesla、Meta、Anthropic至多涨2.2%。 博通高开5.3%...",
-      "assets": "英伟达 / 特斯拉 / Anthropic",
-      "assets_en": "Nvidia / Tesla / Anthropic",
+      "event": "随着交易员大举押注供应增加将缓解短期供应紧张局面，上海期货交易所铝价创下疫情以来最大单周跌幅。",
+      "event_en": "随着交易员大举押注supply增加将缓解短期supply紧张局面，上海futures交易所铝价hit下疫情以来最大单周loss。",
+      "assets": "人民币",
+      "assets_en": "CNY",
       "dir": "split",
-      "logic": "AI公司IPO/融资 → AI capex叙事验证 → 半导体/算力需求预期上修 → 相关板块大涨",
-      "logic_en": "AI company IPO/funding → AI capex narrative validated → semiconductor/compute demand expectations revised up → related sectors surge",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     }
   ],
   "chains": [
     {
-      "title": "AI Capex链：据新华社，中央经济工作会议在北京举行，习近平发表重要讲话 → 美股盘初，英伟达跌1.4%",
-      "title_en": "AI Capex Chain: 据新华社，中央经济工作会议在北京held，习近平发表重要讲话 → 美股盘初，Nvidia跌1.4%",
+      "title": "地缘链：① 15:00 英国10月GDP，工业产出，商品贸易帐 → 相关资产变动",
+      "title_en": "Geopolitical Chain: ① 15:00 英国10monthGDP，工业产出，商品trade帐 → Asset price change",
       "status": "unverified",
       "nodes": [
         {
-          "text": "据新华社，中央经济工作会议在北京举行，习近平发表重要讲话",
-          "text_en": "据新华社，中央经济工作会议在北京held，习近平发表重要讲话",
+          "text": "① 15:00 英国10月GDP，工业产出，商品贸易帐",
+          "text_en": "① 15:00 英国10monthGDP，工业产出，商品trade帐",
           "type": "cause"
         },
         {
-          "text": "美股盘初，英伟达跌1.4%",
-          "text_en": "美股盘初，Nvidia跌1.4%",
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
+    {
+      "title": "AI Capex链：创业板指半日跌超2%，大消费板块逆势走强 → 市场全天低开回升，创业板指午后一度翻红",
+      "title_en": "AI Capex Chain: ChiNext指半daydrop below2%，大消费sectorbucking trend走强 → 市场全天低开回升，ChiNext指午后一度翻红",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "创业板指半日跌超2%，大消费板块逆势走强",
+          "text_en": "ChiNext指半daydrop below2%，大消费sectorbucking trend走强",
+          "type": "cause"
+        },
+        {
+          "text": "市场全天低开回升，创业板指午后一度翻红",
+          "text_en": "市场全天低开回升，ChiNext指午后一度翻红",
           "type": "effect"
         }
       ],
@@ -481,33 +502,18 @@
       ]
     },
     {
-      "title": "央行政策链：美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解 → 现货白银日内跌幅达5.0%，报44.6美元/盎司",
-      "title_en": "Central Bank Policy Chain: 美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解 → 现货白silverday内loss达5.0%，reported44.6USD/盎司",
+      "title": "央行政策链：瑞银全球财富管理预计美联储2027年再加息两次 → 相关资产变动",
+      "title_en": "Central Bank Policy Chain: 瑞silver全球财富管理预计the Fed2027year再rate hike两次 → Asset price change",
       "status": "unverified",
       "nodes": [
         {
-          "text": "美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解",
-          "text_en": "美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解",
+          "text": "瑞银全球财富管理预计美联储2027年再加息两次",
+          "text_en": "瑞silver全球财富管理预计the Fed2027year再rate hike两次",
           "type": "cause"
         },
         {
-          "text": "瑞银集团调整了对美联储明年利率走势的预测，预计除了1月加息外，3月还将加息25个基点",
-          "text_en": "瑞silver集团adjustment了对the Fed明yearinterest rate走势的预测，预计除了1monthrate hike外，3month还将rate hike25个基点",
-          "type": "intermediate"
-        },
-        {
-          "text": "美国国债小幅下跌，此前公布的美国消费者价格数据符合预期，强化了交易员对美联储未来几个月将继续加息的押注",
-          "text_en": "美国government bondsslightlyfall，此前公布的美国消费者价格数据符合expectation，强化了交易员对the Fed未来几个month将继续rate hike的押注",
-          "type": "intermediate"
-        },
-        {
-          "text": "美国总统特朗普批评了他亲自挑选的美联储主席凯文·沃什，指责其不愿挑战央行内部的其他政策制定者以降低利率",
-          "text_en": "US President Trump批评了他亲自挑选的the Fed主席凯文·沃什，指责其不愿挑战central bank内部的其他政策制定者以降低interest rate",
-          "type": "intermediate"
-        },
-        {
-          "text": "现货白银日内跌幅达5.0%，报44.6美元/盎司；纽约银日内跌幅达2.5%，报44.73美元/盎司",
-          "text_en": "现货白silverday内loss达5.0%，reported44.6USD/盎司；纽约silverday内loss达2.5%，reported44.73USD/盎司",
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
           "type": "effect"
         }
       ],
@@ -531,12 +537,119 @@
           "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
         }
       ]
+    },
+    {
+      "title": "能源链：伊朗波斯湾海峡管理局11日凌晨在社交媒体上发... → 相关资产变动",
+      "title_en": "Energy Chain: 伊朗波斯湾海峡管理局11day凌晨在社交媒体上发... → Asset price change",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "伊朗波斯湾海峡管理局11日凌晨在社交媒体上发表声明说，自2027年1月1日起，任何船只一旦停靠以色列港口，则此后两年内禁止通行霍尔木兹海峡",
+          "text_en": "伊朗波斯湾海峡管理局11day凌晨在社交媒体上发表statement说，自2027year1month1day起，任何船只一旦停靠以色列港口，则此后两year内禁止通行Strait of Hormuz",
+          "type": "cause"
+        },
+        {
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "霍尔木兹海峡",
+          "term_en": "Strait of Hormuz",
+          "explain": "全球约20%的石油运输必经之路。谁控制了这里，就掐住了全球能源的咽喉。",
+          "explain_en": "About 20% of global oil transport passes through here. Whoever controls it holds the world's energy throat."
+        },
+        {
+          "term": "超级油轮（VLCC）",
+          "term_en": "VLCC (Very Large Crude Carrier)",
+          "explain": "能装200万桶原油的巨型油轮。VLCC运费飙升=供应受阻的先行指标。",
+          "explain_en": "Giant tanker carrying 2M barrels. VLCC freight surge = leading indicator of supply disruption."
+        },
+        {
+          "term": "OPEC+",
+          "term_en": "OPEC+",
+          "explain": "石油输出国组织及其盟友，控制全球约40%原油产量。减产=涨价，增产=跌价。",
+          "explain_en": "Oil producers' alliance controlling ~40% of global supply. Cut = price up, increase = price down."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：美国德州动用紧急预备金近5亿美元买进金条；该基金可供该州在预算出现缺口时动用 → 在岸人民币兑美元北京时间16:30官方收报6...",
+      "title_en": "Macro Chain: 美国德州动用紧急预备金近5亿USD买进金条；该基金可供该州在预算出现缺口时动用 → 在岸CNY兑USD北京时间16:30officialclosed at6...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "美国德州动用紧急预备金近5亿美元买进金条；该基金可供该州在预算出现缺口时动用",
+          "text_en": "美国德州动用紧急预备金近5亿USD买进金条；该基金可供该州在预算出现缺口时动用",
+          "type": "cause"
+        },
+        {
+          "text": "商品期货收盘，沪银主力合约跌超6%，LU燃油跌超5%，燃料油跌近5%，烧碱、钯、铂跌超4%",
+          "text_en": "commodity futuresclose，SHFE Silvermain contractdrop below6%，LU燃油drop below5%，燃料油跌近5%，烧碱、钯、铂drop below4%",
+          "type": "intermediate"
+        },
+        {
+          "text": "随着交易员大举押注供应增加将缓解短期供应紧张局面，上海期货交易所铝价创下疫情以来最大单周跌幅",
+          "text_en": "随着交易员大举押注supply增加将缓解短期supply紧张局面，上海futures交易所铝价hit下疫情以来最大单周loss",
+          "type": "intermediate"
+        },
+        {
+          "text": "国际金价此前多年持续上涨、屡创历史新高，今年1月冲高至每盎司5500美元上方",
+          "text_en": "international金价此前多year持续rise、屡hit历史new high，今year1month冲高至每盎司5500USD上方",
+          "type": "intermediate"
+        },
+        {
+          "text": "在岸人民币兑美元北京时间16:30官方收报6.6785，较上一交易日官方收盘价跌65点，较上日夜盘收盘涨1点",
+          "text_en": "在岸CNY兑USD北京时间16:30officialclosed at6.6785，较上一交易dayofficialclose价跌65点，较上day夜盘close涨1点",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
     }
   ],
   "verifications": [
     {
-      "title": "AI Capex链：据新华社，中央经济工作会议在北京举行，习近平发表重要讲话 → 美股盘初，英伟达跌1.4%能否持续？",
-      "title_en": "Can 'AI Capex Chain: 据新华社，中央经济工作会议在北京held，习近平发表重要讲话 → 美股盘初，Nvidia跌1.4%' sustain?",
+      "title": "地缘链：① 15:00 英国10月GDP，工业产出，商品贸易帐 → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: ① 15:00 英国10monthGDP，工业产出，商品trade帐 → Asset price change' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
+    {
+      "title": "AI Capex链：创业板指半日跌超2%，大消费板块逆势走强 → 市场全天低开回升，创业板指午后一度翻红能否持续？",
+      "title_en": "Can 'AI Capex Chain: ChiNext指半daydrop below2%，大消费sectorbucking trend走强 → 市场全天低开回升，ChiNext指午后一度翻红' sustain?",
       "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
       "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
       "vars": [
@@ -553,8 +666,8 @@
       ]
     },
     {
-      "title": "央行政策链：美国11月消费者价格因汽油价格下降而下跌，为应对持续通胀的美国人带来一些缓解 → 现货白银日内跌幅达5.0%，报44.6美元/盎司能否持续？",
-      "title_en": "Can 'Central Bank Policy Chain: 美国11month消费者价格因汽油价格decline而fall，为应对持续inflation的美国人带来一些缓解 → 现货白silverday内loss达5.0%，reported44.6USD/盎司' sustain?",
+      "title": "央行政策链：瑞银全球财富管理预计美联储2027年再加息两次 → 相关资产变动能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 瑞silver全球财富管理预计the Fed2027year再rate hike两次 → Asset price change' sustain?",
       "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
       "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
       "vars": [
@@ -569,6 +682,24 @@
         "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
         "Transmission protection tool conditions: if triggered, equals crisis signal"
       ]
+    },
+    {
+      "title": "能源链：伊朗波斯湾海峡管理局11日凌晨在社交媒体上发... → 相关资产变动能否持续？",
+      "title_en": "Can 'Energy Chain: 伊朗波斯湾海峡管理局11day凌晨在社交媒体上发... → Asset price change' sustain?",
+      "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
+      "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
+      "vars": [
+        "布伦特原油日内波动：单日涨幅超3%=市场开始定价封锁风险",
+        "VLCC运费指数（BDTI）：超级油轮运费飙升=船东要求额外风险补偿",
+        "后续军事行动：若出现第二次袭击，局势将质变",
+        "战略石油储备动向：若启动储备释放，说明官方认为风险可控度下降"
+      ],
+      "vars_en": [
+        "Brent intraday volatility: single-day move >3% = market pricing blockade risk",
+        "BDTI (VLCC freight index): surging rates = owners demanding risk premium",
+        "Follow-up military actions: second incident = qualitative escalation",
+        "SPR movements: if reserve release activated, officials see risk declining"
+      ]
     }
   ],
   "historical_analogies": [
@@ -579,6 +710,14 @@
       "lesson_en": "When markets celebrate a single company's IPO, remember the 2000 telecom companies frantically laying fiber, then profits failing to cover investment. Massive funding does not equal profitability validation.",
       "diff": "2000年铺设的光缆后来确实被用了，只是用了5-10年才回本。AI基础设施的变现周期可能更短，且这次有真实的B端付费需求在支撑，不像当年很多流量是免费的。",
       "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
+    },
+    {
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
     },
     {
       "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
