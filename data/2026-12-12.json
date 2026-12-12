@@ -1,0 +1,680 @@
+{
+  "date": "2026-12-12",
+  "weekday": "星期六",
+  "weekday_en": "Saturday",
+  "crawl_time": "约02:01（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 4条因果链 / 100条原始抓取",
+  "stats": [
+    {
+      "label": "ICE美元指数",
+      "label_en": "ICEDollar Index",
+      "value": "0.15%",
+      "change": "周五（12月11日）纽约尾盘，ICE美元指数跌0.15%，报105.514点，本周累计上涨0.58%，连续第七周上涨，交",
+      "change_en": "周五（12month11day）纽约尾盘，ICEDollar Index跌0.15%，reported105.514点，本周累计rise0.58%，连续第七周rise，交",
+      "dir": "split"
+    },
+    {
+      "label": "周五",
+      "label_en": "周五",
+      "value": "new low",
+      "change": "周五（12月11日）纽约尾盘，ICE美元指数跌0.15%，报105.514点，本周累计上涨0.58%，连续第七周上涨，交",
+      "change_en": "周五（12month11day）纽约尾盘，ICEDollar Index跌0.15%，reported105.514点，本周累计rise0.58%，连续第七周rise，交",
+      "dir": "split"
+    },
+    {
+      "label": "本周累计下",
+      "label_en": "本周累计下",
+      "value": "3.16%",
+      "change": "标普500指数收涨19.60点，涨幅0.28%，报7066.17点，本周累计下跌3.16%，整体处于下跌状态，12月10",
+      "change_en": "S&P 500indexclose up19.60点，gain0.28%，reported7066.17点，本周累计fall3.16%，整体处于fall状态，12month10",
+      "dir": "split"
+    },
+    {
+      "label": "现货黄金",
+      "label_en": "现货gold",
+      "value": "1.31%",
+      "change": "周五（12月11日）纽约尾盘，现货黄金涨1.31%，报3731.87美元/盎司，本周累计下跌1.68%。\n\nCOMEX黄",
+      "change_en": "周五（12month11day）纽约尾盘，现货gold涨1.31%，reported3731.87USD/盎司，本周累计fall1.68%。\n\nCOMEX黄",
+      "dir": "split"
+    },
+    {
+      "label": "30指数收",
+      "label_en": "30index收",
+      "value": "1.13%",
+      "change": "德国DAX 30指数收跌1.13%，报25315.60点，本周累计下跌2.32%。\n\n法国CAC 40指数收跌0.37%",
+      "change_en": "德国DAX 30indexclose down1.13%，reported25315.60点，本周累计fall2.32%。\n\n法国CAC 40indexclose down0.37%",
+      "dir": "split"
+    }
+  ],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "随着市场对人工智能（AI）热潮回报率的疑虑与不断攀升的资金成本发生正面碰撞，数万亿美元的股市财富已蒸发殆尽，华尔街在2026年大部分时间里的高涨情绪正让位于更悲观的基调。",
+      "event_en": "随着市场对人工智能（AI）热潮回reported率的疑虑与不断攀升的capital成本发生正面碰撞，数trillionUSD的股市财富已蒸发殆尽，华尔街在2026year大部分时间里的高涨sentiment正让位于更悲观的基调。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "周五（12月11日）纽约尾盘，ICE美元指数跌0.15%，报105.514点，本周累计上涨0.58%，连续第七周上涨，交投区间为104.444-105.762点...",
+      "event_en": "周五（12month11day）纽约尾盘，ICEDollar Index跌0.15%，reported105.514点，本周累计rise0.58%，连续第七周rise，交投区间为104.444-105.762点...",
+      "assets": "美元指数 / 日元 / 人民币 / 欧元 / 英镑",
+      "assets_en": "USD Index / JPY / CNY / EUR / GBP",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "标普500指数收涨19.60点，涨幅0.28%，报7066.17点，本周累计下跌3.16%，整体处于下跌状态，12月10日（美国CPI通胀报告发布日、即美联储加息日的次日）显著扩大跌幅。",
+      "event_en": "S&P 500indexclose up19.60点，gain0.28%，reported7066.17点，本周累计fall3.16%，整体处于fall状态，12month10day（美国CPIinflationreported告发布day、即the Fedrate hikeday的次day）显著扩selloff幅。",
+      "assets": "纳指 / 标普500",
+      "assets_en": "Nasdaq / S&P 500",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "美联储理事沃勒：需要看到通胀持续下降才能降息。",
+      "event_en": "the Fed理事沃勒：需要看到inflation持续decline才能rate cut。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "美联储理事库克（Lisa Cook）表示，通胀居高不下且持续顽固，是她支持联储本周加息的原因。",
+      "event_en": "the Fed理事库克（Lisa Cook）表示，inflation居高不下且持续顽固，是她支持联储本周rate hike的原因。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周五（12月11日）纽约尾盘，美国10年期国债收益率跌2.81个基点，报4.8831%，本周累计下跌12.85个基点，整体持续走低。",
+      "event_en": "周五（12month11day）纽约尾盘，美国10year期government bondsyield跌2.81个基点，reported4.8831%，本周累计fall12.85个基点，整体持续走低。",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周五（12月11日）纽约尾盘，现货黄金涨1.31%，报3731.87美元/盎司，本周累计下跌1.68%。",
+      "event_en": "周五（12month11day）纽约尾盘，现货gold涨1.31%，reported3731.87USD/盎司，本周累计fall1.68%。",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "“新美联储通讯社”Nick Timiraos援引美联储工作人员最新发布的研究报告称，在经济过热的情况下，能源价格上涨向核心通胀的传导效应将显著增强。",
+      "event_en": "“新the Fed通讯社”Nick Timiraos援引the Fed工作人员最新发布的研究reported告称，在经济过热的情况下，energy价格rise向核心inflation的传导效应将显著增强。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周五（12月11日）欧市尾盘，英国10年期国债收益率跌7.2个基点，报5.030%，本周累计下跌14.9个基点，整体持续下跌，12月11日加速走低。",
+      "event_en": "周五（12month11day）欧市尾盘，英国10year期government bondsyield跌7.2个基点，reported5.030%，本周累计fall14.9个基点，整体持续fall，12month11day加速走低。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "德国DAX 30指数收跌1.13%，报25315.60点，本周累计下跌2.32%。",
+      "event_en": "德国DAX 30indexclose down1.13%，reported25315.60点，本周累计fall2.32%。",
+      "assets": "原油",
+      "assets_en": "Crude Oil",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "随着市场对人工智能（AI）热潮回报率的疑虑与不断攀升的资金成本发生正面碰撞，数万亿美元的股市财富已蒸发殆尽，华尔街在2026年大部分时间里的高涨情绪正让位于更悲观的基调。",
+      "event_en": "随着市场对人工智能（AI）热潮回reported率的疑虑与不断攀升的capital成本发生正面碰撞，数trillionUSD的股市财富已蒸发殆尽，华尔街在2026year大部分时间里的高涨sentiment正让位于更悲观的基调。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "周五（12月11日）纽约尾盘，ICE美元指数跌0.15%，报105.514点，本周累计上涨0.58%，连续第七周上涨，交投区间为104.444-105.762点...",
+      "event_en": "周五（12month11day）纽约尾盘，ICEDollar Index跌0.15%，reported105.514点，本周累计rise0.58%，连续第七周rise，交投区间为104.444-105.762点...",
+      "assets": "美元指数 / 日元 / 人民币 / 欧元 / 英镑",
+      "assets_en": "USD Index / JPY / CNY / EUR / GBP",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "标普500指数收涨19.60点，涨幅0.28%，报7066.17点，本周累计下跌3.16%，整体处于下跌状态，12月10日（美国CPI通胀报告发布日、即美联储加息日的次日）显著扩大跌幅。",
+      "event_en": "S&P 500indexclose up19.60点，gain0.28%，reported7066.17点，本周累计fall3.16%，整体处于fall状态，12month10day（美国CPIinflationreported告发布day、即the Fedrate hikeday的次day）显著扩selloff幅。",
+      "assets": "纳指 / 标普500",
+      "assets_en": "Nasdaq / S&P 500",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "美联储理事沃勒：需要看到通胀持续下降才能降息。",
+      "event_en": "the Fed理事沃勒：需要看到inflation持续decline才能rate cut。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "美联储理事库克（Lisa Cook）表示，通胀居高不下且持续顽固，是她支持联储本周加息的原因。",
+      "event_en": "the Fed理事库克（Lisa Cook）表示，inflation居高不下且持续顽固，是她支持联储本周rate hike的原因。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "周五（12月11日）纽约尾盘，美国10年期国债收益率跌2.81个基点，报4.8831%，本周累计下跌12.85个基点，整体持续走低。",
+      "event_en": "周五（12month11day）纽约尾盘，美国10year期government bondsyield跌2.81个基点，reported4.8831%，本周累计fall12.85个基点，整体持续走低。",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周五（12月11日）纽约尾盘，现货黄金涨1.31%，报3731.87美元/盎司，本周累计下跌1.68%。",
+      "event_en": "周五（12month11day）纽约尾盘，现货gold涨1.31%，reported3731.87USD/盎司，本周累计fall1.68%。",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "“新美联储通讯社”Nick Timiraos援引美联储工作人员最新发布的研究报告称，在经济过热的情况下，能源价格上涨向核心通胀的传导效应将显著增强。",
+      "event_en": "“新the Fed通讯社”Nick Timiraos援引the Fed工作人员最新发布的研究reported告称，在经济过热的情况下，energy价格rise向核心inflation的传导效应将显著增强。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    },
+    {
+      "event": "周五（12月11日）欧市尾盘，英国10年期国债收益率跌7.2个基点，报5.030%，本周累计下跌14.9个基点，整体持续下跌，12月11日加速走低。",
+      "event_en": "周五（12month11day）欧市尾盘，英国10year期government bondsyield跌7.2个基点，reported5.030%，本周累计fall14.9个基点，整体持续fall，12month11day加速走低。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "德国DAX 30指数收跌1.13%，报25315.60点，本周累计下跌2.32%。",
+      "event_en": "德国DAX 30indexclose down1.13%，reported25315.60点，本周累计fall2.32%。",
+      "assets": "原油",
+      "assets_en": "Crude Oil",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "AI Capex链：随着市场对人工智能（AI）热潮回报率的疑虑与... → 相关资产变动",
+      "title_en": "AI Capex Chain: 随着市场对人工智能（AI）热潮回reported率的疑虑与... → Asset price change",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "随着市场对人工智能（AI）热潮回报率的疑虑与不断攀升的资金成本发生正面碰撞",
+          "text_en": "随着市场对人工智能（AI）热潮回reported率的疑虑与不断攀升的capital成本发生正面碰撞",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：美联储理事沃勒：需要看到通胀持续下降才能降息 → 标普500指数收涨19.60点，涨幅0.28%",
+      "title_en": "Central Bank Policy Chain: the Fed理事沃勒：需要看到inflation持续decline才能rate cut → S&P 500indexclose up19.60点，gain0.28%",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "美联储理事沃勒：需要看到通胀持续下降才能降息",
+          "text_en": "the Fed理事沃勒：需要看到inflation持续decline才能rate cut",
+          "type": "cause"
+        },
+        {
+          "text": "美联储理事库克（Lisa Cook）表示，通胀居高不下且持续顽固，是她支持联储本周加息的原因",
+          "text_en": "the Fed理事库克（Lisa Cook）表示，inflation居高不下且持续顽固，是她支持联储本周rate hike的原因",
+          "type": "intermediate"
+        },
+        {
+          "text": "周五（12月11日）纽约尾盘，美国10年期国债收益率跌2.81个基点，报4.8831%，本周累计下跌12.85个基点，整体持续走低",
+          "text_en": "周五（12month11day）纽约尾盘，美国10year期government bondsyield跌2.81个基点，reported4.8831%，本周累计fall12.85个基点，整体持续走低",
+          "type": "intermediate"
+        },
+        {
+          "text": "周五（12月11日）纽约尾盘，ICE美元指数跌0.15%，报105.514点",
+          "text_en": "周五（12month11day）纽约尾盘，ICEDollar Index跌0.15%，reported105.514点",
+          "type": "intermediate"
+        },
+        {
+          "text": "标普500指数收涨19.60点，涨幅0.28%，报7066.17点，本周累计下跌3.16%",
+          "text_en": "S&P 500indexclose up19.60点，gain0.28%，reported7066.17点，本周累计fall3.16%",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "鹰派",
+          "term_en": "Hawkish",
+          "explain": "央行官员倾向于加息、收紧货币政策来压制通胀的态度。",
+          "explain_en": "Central bank officials' tendency to raise rates and tighten policy to suppress inflation."
+        },
+        {
+          "term": "终点利率",
+          "term_en": "Terminal Rate",
+          "explain": "市场预期央行加息到哪个水平就会停。终点利率上移=还要加，下移=快停了。",
+          "explain_en": "The rate level at which the market expects the central bank to stop hiking."
+        },
+        {
+          "term": "国债利差",
+          "term_en": "Bond Spread",
+          "explain": "两个国家国债收益率的差额。利差走阔=市场认为某国债务风险上升。",
+          "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
+        }
+      ]
+    },
+    {
+      "title": "能源链：德国DAX 30指数收跌1.13%，报25315.60点，本周累计下跌2.32% → 相关资产变动",
+      "title_en": "Energy Chain: 德国DAX 30indexclose down1.13%，reported25315.60点，本周累计fall2.32% → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "德国DAX 30指数收跌1.13%，报25315.60点，本周累计下跌2.32%",
+          "text_en": "德国DAX 30indexclose down1.13%，reported25315.60点，本周累计fall2.32%",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "霍尔木兹海峡",
+          "term_en": "Strait of Hormuz",
+          "explain": "全球约20%的石油运输必经之路。谁控制了这里，就掐住了全球能源的咽喉。",
+          "explain_en": "About 20% of global oil transport passes through here. Whoever controls it holds the world's energy throat."
+        },
+        {
+          "term": "超级油轮（VLCC）",
+          "term_en": "VLCC (Very Large Crude Carrier)",
+          "explain": "能装200万桶原油的巨型油轮。VLCC运费飙升=供应受阻的先行指标。",
+          "explain_en": "Giant tanker carrying 2M barrels. VLCC freight surge = leading indicator of supply disruption."
+        },
+        {
+          "term": "OPEC+",
+          "term_en": "OPEC+",
+          "explain": "石油输出国组织及其盟友，控制全球约40%原油产量。减产=涨价，增产=跌价。",
+          "explain_en": "Oil producers' alliance controlling ~40% of global supply. Cut = price up, increase = price down."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：周五（12月11日）欧市尾盘，英国10年期国... → 周五（12月11日）纽约尾盘，现货黄金涨1....",
+      "title_en": "Macro Chain: 周五（12month11day）欧市尾盘，英国10year期国... → 周五（12month11day）纽约尾盘，现货gold涨1....",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "周五（12月11日）欧市尾盘，英国10年期国债收益率跌7.2个基点，报5.030%",
+          "text_en": "周五（12month11day）欧市尾盘，英国10year期government bondsyield跌7.2个基点，reported5.030%",
+          "type": "cause"
+        },
+        {
+          "text": "周五（12月11日）纽约尾盘，现货黄金涨1.31%，报3731.87美元/盎司，本周累计下跌1.68%",
+          "text_en": "周五（12month11day）纽约尾盘，现货gold涨1.31%，reported3731.87USD/盎司，本周累计fall1.68%",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "AI Capex链：随着市场对人工智能（AI）热潮回报率的疑虑与... → 相关资产变动能否持续？",
+      "title_en": "Can 'AI Capex Chain: 随着市场对人工智能（AI）热潮回reported率的疑虑与... → Asset price change' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "央行政策链：美联储理事沃勒：需要看到通胀持续下降才能降息 → 标普500指数收涨19.60点，涨幅0.28%能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: the Fed理事沃勒：需要看到inflation持续decline才能rate cut → S&P 500indexclose up19.60点，gain0.28%' sustain?",
+      "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
+      "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
+      "vars": [
+        "10年期国债利差：若走阔至85bp+，市场开始定价财政失控风险",
+        "劳动力成本：工资上涨是核心通胀的最后一英里，若继续走高央行确实会加息",
+        "财政预算案进展：若无法通过可信的财政方案，利差危机风险上升",
+        "传导保护工具使用条件：若被触发，等同于危机信号"
+      ],
+      "vars_en": [
+        "10Y bond spread: widening to 85bp+ = market prices fiscal loss of control",
+        "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
+        "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
+        "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    },
+    {
+      "title": "能源链：德国DAX 30指数收跌1.13%，报25315.60点，本周累计下跌2.32% → 相关资产变动能否持续？",
+      "title_en": "Can 'Energy Chain: 德国DAX 30indexclose down1.13%，reported25315.60点，本周累计fall2.32% → Asset price change' sustain?",
+      "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
+      "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
+      "vars": [
+        "布伦特原油日内波动：单日涨幅超3%=市场开始定价封锁风险",
+        "VLCC运费指数（BDTI）：超级油轮运费飙升=船东要求额外风险补偿",
+        "后续军事行动：若出现第二次袭击，局势将质变",
+        "战略石油储备动向：若启动储备释放，说明官方认为风险可控度下降"
+      ],
+      "vars_en": [
+        "Brent intraday volatility: single-day move >3% = market pricing blockade risk",
+        "BDTI (VLCC freight index): surging rates = owners demanding risk premium",
+        "Follow-up military actions: second incident = qualitative escalation",
+        "SPR movements: if reserve release activated, officials see risk declining"
+      ]
+    },
+    {
+      "title": "宏观链：周五（12月11日）欧市尾盘，英国10年期国... → 周五（12月11日）纽约尾盘，现货黄金涨1....能否持续？",
+      "title_en": "Can 'Macro Chain: 周五（12month11day）欧市尾盘，英国10year期国... → 周五（12month11day）纽约尾盘，现货gold涨1....' sustain?",
+      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
+      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
+      "vars": [
+        "相关资产价格次日开盘方向",
+        "成交量是否异常放大（恐慌or追涨）",
+        "官方/央行是否有后续声明或澄清",
+        "关联资产是否同步反应（验证逻辑链）"
+      ],
+      "vars_en": [
+        "Related asset price direction at next open",
+        "Volume anomaly (panic or chasing)",
+        "Official/central bank follow-up statement",
+        "Correlated assets confirmation"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "2000年互联网泡沫：Capex暴增先于盈利崩塌（1999-2001年）",
+      "event_en": "Dot-com bubble: Capex surge preceded profit collapse (1999-2001)",
+      "lesson": "当市场为单一公司IPO狂欢时，不要忘记2000年电信公司疯狂铺设光缆、随后盈利无法覆盖投入的教训。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate a single company's IPO, remember the 2000 telecom companies frantically laying fiber, then profits failing to cover investment. Massive funding does not equal profitability validation.",
+      "diff": "2000年铺设的光缆后来确实被用了，只是用了5-10年才回本。AI基础设施的变现周期可能更短，且这次有真实的B端付费需求在支撑，不像当年很多流量是免费的。",
+      "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
+    },
+    {
+      "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
+      "event_en": "European Debt Crisis: Greece-Italy-Spain spread spiral (2011-2012)",
+      "lesson": "央行在通胀压力下过早加息、随后引爆债务螺旋的剧本高度相似。加息加上高债务等于火药桶。2011年欧央行加息后，意大利债务利差飙升，最终靠Draghi的whatever it takes才稳住。",
+      "lesson_en": "The script of a central bank raising rates prematurely under inflation pressure then triggering a debt spiral is highly similar. Rate hikes plus high debt equals powder keg. In 2011, the ECB hiked, Italian spreads surged, only stabilized by Draghi's whatever it takes.",
+      "diff": "2012年Draghi的承诺和OMT/PEPP/TPI等工具箱今天已存在。央行自己也在监控这条线。但工具存在不等于能无成本使用，政治博弈才是关键。",
+      "diff_en": "Draghi's 2012 pledge and tools like OMT/PEPP/TPI now exist. The central bank is monitoring this line. But tool existence does not equal cost-free usage; political gaming is the key."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+    },
+    {
+      "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
+      "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
+      "lesson": "2014-2015年美元指数从80涨至100，黄金从1300跌至1050，原油从100跌至30。美元走强周期中大宗商品无一幸免。",
+      "lesson_en": "2014-2015: DXY 80 to 100, gold $1300 to $1050, oil $100 to $30. Strong dollar cycle spares no commodity.",
+      "diff": "需关注美联储实际加息路径是否如预期，以及通胀是否支撑继续加息。当前美元周期位置与2014年不同。",
+      "diff_en": "Watch whether the Fed actually hikes as expected and whether inflation supports further hikes. Current dollar cycle position differs from 2014."
+    }
+  ]
+}
