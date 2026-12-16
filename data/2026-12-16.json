@@ -1,0 +1,798 @@
+{
+  "date": "2026-12-16",
+  "weekday": "星期三",
+  "weekday_en": "Wednesday",
+  "crawl_time": "约03:22（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 6条因果链 / 99条原始抓取",
+  "stats": [
+    {
+      "label": "美国布伦特油价基金收",
+      "label_en": "美国布伦特油价基金收",
+      "value": "1.95%",
+      "change": "周二（12月15日），美国布伦特油价基金收跌1.95%，道指ETF跌1.6%，新兴市场ETF跌1.59%，标普ETF、罗",
+      "change_en": "周二（12month15day），美国布伦特油价基金close down1.95%，Dow JonesETF跌1.6%，新兴市场ETF跌1.59%，S&PETF、罗",
+      "dir": "split"
+    },
+    {
+      "label": "现货黄金",
+      "label_en": "现货gold",
+      "value": "1.1%",
+      "change": "周二（12月15日）纽约尾盘，现货黄金涨1.1%，报3705.50美元/盎司，北京时间21:30发布美国PPI批发通胀数",
+      "change_en": "周二（12month15day）纽约尾盘，现货gold涨1.1%，reported3705.50USD/盎司，北京时间21:30发布美国PPI批发inflation数",
+      "dir": "up"
+    },
+    {
+      "label": "沪指",
+      "label_en": "Shanghai Composite",
+      "value": "0.18%",
+      "change": "创业板指涨超2%，此前一度跌超1%，沪指涨0.18%，深成指涨0.88%，光通信、PCB、半导体、锂电池等方向涨幅居前，",
+      "change_en": "ChiNext指surge past2%，此前一度drop below1%，Shanghai Composite涨0.18%，Shenzhen Component涨0.88%，光通信、PCB、semiconductors、锂电池等方向gain居前，",
+      "dir": "split"
+    },
+    {
+      "label": "近期",
+      "label_en": "近期",
+      "value": "new low",
+      "change": "近期，沪铝期货跌破20000元/吨，一度失守19000元/吨。文华财经数据显示，12月15日，沪铝期货主力合约最低触及1",
+      "change_en": "近期，沪铝futures跌破20000yuan/吨，一度失守19000yuan/吨。文华财经数据显示，12month15day，沪铝futuresmain contract最低触及1",
+      "dir": "split"
+    }
+  ],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "① 07:50 日本10月核心机械订单；11月进出口与商品贸易帐； ② 08:30 日本12月制造业、服务业、综合PMI初值； ③ 时间待定 2026数据中心算电协同大会； ④ 13:00 印度...",
+      "event_en": "① 07:50 day本10month核心机械订单；11month进exports与商品trade帐； ② 08:30 day本12month制造业、服务业、综合PMI初值； ③ 时间待定 2026数据中心算电协同大会； ④ 13:00 印度...",
+      "assets": "标普500 / 原油 / 欧元",
+      "assets_en": "S&P 500 / Crude Oil / EUR",
+      "dir": "neutral",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周二（12月15日），美国布伦特油价基金收跌1.95%，道指ETF跌1.6%，新兴市场ETF跌1.59%，标普ETF、罗素2000指数ETF跌1.27%...",
+      "event_en": "周二（12month15day），美国布伦特油价基金close down1.95%，Dow JonesETF跌1.6%，新兴市场ETF跌1.59%，S&PETF、罗素2000indexETF跌1.27%...",
+      "assets": "标普500 / 道指 / 美元指数 / 日元 / 黄金",
+      "assets_en": "S&P 500 / Dow Jones / USD Index / JPY / Gold",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "周二（12月15日）纽约尾盘，现货黄金涨1.1%，报3705.50美元/盎司，北京时间21:30发布美国PPI批发通胀数据之际回吐涨幅。",
+      "event_en": "周二（12month15day）纽约尾盘，现货gold涨1.1%，reported3705.50USD/盎司，北京时间21:30发布美国PPI批发inflation数据之际回吐gain。",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ],
+      "event": "当前，世界百年变局加速演进，科技创新和产业创新方兴未艾，世界发展格局深刻调整。",
+      "event_en": "当前，世界百year变局加速演进，科技hit新和产业hit新方兴未艾，世界发展格局深刻adjustment。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "A股三大指数集体翻红，创业板指涨超1%，此前一度跌超1%，半导体、光通信、锂电池等方向涨幅居前，沪深京三市上涨个股近1700只。",
+      "event_en": "A-sharesthree major indices集体翻红，ChiNext指surge past1%，此前一度drop below1%，semiconductors、光通信、锂电池等方向gain居前，Shanghai-Shenzhen京三市rise个股近1700只。",
+      "assets": "创业板 / 半导体板块",
+      "assets_en": "ChiNext / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "创业板指涨超2%，此前一度跌超1%，沪指涨0.18%，深成指涨0.88%，光通信、PCB、半导体、锂电池等方向涨幅居前，沪深京三市上涨个股近2300只。",
+      "event_en": "ChiNext指surge past2%，此前一度drop below1%，Shanghai Composite涨0.18%，Shenzhen Component涨0.88%，光通信、PCB、semiconductors、锂电池等方向gain居前，Shanghai-Shenzhen京三市rise个股近2300只。",
+      "assets": "A股/沪指 / A股/深成指 / 创业板 / 半导体板块",
+      "assets_en": "A-shares/Shanghai Composite / A-shares/Shenzhen Component / ChiNext / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "商品期货开盘，燃料油主力合约跌超3%，原油跌近3%，LU燃油跌超2%，苹果、豆二、白糖跌超1%。沪锡涨近2%，沪银、铂、聚乙烯、焦煤、铁矿石、热卷涨超1%。",
+      "event_en": "commodity futuresopen，燃料油main contractdrop below3%，crude oil跌近3%，LU燃油drop below2%，Apple、豆二、白糖drop below1%。SHFE Tin涨近2%，SHFE Silver、铂、聚乙烯、焦煤、铁矿石、热卷surge past1%。",
+      "assets": "原油 / 铁矿石 / 苹果",
+      "assets_en": "Crude Oil / Iron Ore / Apple",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "近期，沪铝期货跌破20000元/吨，一度失守19000元/吨。",
+      "event_en": "近期，沪铝futures跌破20000yuan/吨，一度失守19000yuan/吨。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "美国总统特朗普：（重申）美联储应该多次降息。 美联储该“醒醒了”，降息。",
+      "event_en": "US President Trump：（重申）the Fed应该多次rate cut。 the Fed该“醒醒了”，rate cut。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
+      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit"
+    },
+    {
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "在法国和日本持仓增加的引领下，10月外国持有的美国国债规模反弹至6月以来的最高水平。",
+      "event_en": "在法国和day本持仓增加的引领下，10month外国持有的美国government bondsscale反弹至6month以来的最高水平。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "① 07:50 日本10月核心机械订单；11月进出口与商品贸易帐； ② 08:30 日本12月制造业、服务业、综合PMI初值； ③ 时间待定 2026数据中心算电协同大会； ④ 13:00 印度...",
+      "event_en": "① 07:50 day本10month核心机械订单；11month进exports与商品trade帐； ② 08:30 day本12month制造业、服务业、综合PMI初值； ③ 时间待定 2026数据中心算电协同大会； ④ 13:00 印度...",
+      "assets": "标普500 / 原油 / 欧元",
+      "assets_en": "S&P 500 / Crude Oil / EUR",
+      "dir": "neutral",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周二（12月15日），美国布伦特油价基金收跌1.95%，道指ETF跌1.6%，新兴市场ETF跌1.59%，标普ETF、罗素2000指数ETF跌1.27%...",
+      "event_en": "周二（12month15day），美国布伦特油价基金close down1.95%，Dow JonesETF跌1.6%，新兴市场ETF跌1.59%，S&PETF、罗素2000indexETF跌1.27%...",
+      "assets": "标普500 / 道指 / 美元指数 / 日元 / 黄金",
+      "assets_en": "S&P 500 / Dow Jones / USD Index / JPY / Gold",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周二（12月15日）纽约尾盘，现货黄金涨1.1%，报3705.50美元/盎司，北京时间21:30发布美国PPI批发通胀数据之际回吐涨幅。",
+      "event_en": "周二（12month15day）纽约尾盘，现货gold涨1.1%，reported3705.50USD/盎司，北京时间21:30发布美国PPI批发inflation数据之际回吐gain。",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "当前，世界百年变局加速演进，科技创新和产业创新方兴未艾，世界发展格局深刻调整。",
+      "event_en": "当前，世界百year变局加速演进，科技hit新和产业hit新方兴未艾，世界发展格局深刻adjustment。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "event": "A股三大指数集体翻红，创业板指涨超1%，此前一度跌超1%，半导体、光通信、锂电池等方向涨幅居前，沪深京三市上涨个股近1700只。",
+      "event_en": "A-sharesthree major indices集体翻红，ChiNext指surge past1%，此前一度drop below1%，semiconductors、光通信、锂电池等方向gain居前，Shanghai-Shenzhen京三市rise个股近1700只。",
+      "assets": "创业板 / 半导体板块",
+      "assets_en": "ChiNext / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "创业板指涨超2%，此前一度跌超1%，沪指涨0.18%，深成指涨0.88%，光通信、PCB、半导体、锂电池等方向涨幅居前，沪深京三市上涨个股近2300只。",
+      "event_en": "ChiNext指surge past2%，此前一度drop below1%，Shanghai Composite涨0.18%，Shenzhen Component涨0.88%，光通信、PCB、semiconductors、锂电池等方向gain居前，Shanghai-Shenzhen京三市rise个股近2300只。",
+      "assets": "A股/沪指 / A股/深成指 / 创业板 / 半导体板块",
+      "assets_en": "A-shares/Shanghai Composite / A-shares/Shenzhen Component / ChiNext / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "商品期货开盘，燃料油主力合约跌超3%，原油跌近3%，LU燃油跌超2%，苹果、豆二、白糖跌超1%。沪锡涨近2%，沪银、铂、聚乙烯、焦煤、铁矿石、热卷涨超1%。",
+      "event_en": "commodity futuresopen，燃料油main contractdrop below3%，crude oil跌近3%，LU燃油drop below2%，Apple、豆二、白糖drop below1%。SHFE Tin涨近2%，SHFE Silver、铂、聚乙烯、焦煤、铁矿石、热卷surge past1%。",
+      "assets": "原油 / 铁矿石 / 苹果",
+      "assets_en": "Crude Oil / Iron Ore / Apple",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    },
+    {
+      "event": "近期，沪铝期货跌破20000元/吨，一度失守19000元/吨。",
+      "event_en": "近期，沪铝futures跌破20000yuan/吨，一度失守19000yuan/吨。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美国总统特朗普：（重申）美联储应该多次降息。 美联储该“醒醒了”，降息。",
+      "event_en": "US President Trump：（重申）the Fed应该多次rate cut。 the Fed该“醒醒了”，rate cut。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "down",
+      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
+      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "在法国和日本持仓增加的引领下，10月外国持有的美国国债规模反弹至6月以来的最高水平。",
+      "event_en": "在法国和day本持仓增加的引领下，10month外国持有的美国government bondsscale反弹至6month以来的最高水平。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "地缘链：当前，世界百年变局加速演进，科技创新和产业创新方兴未艾，世界发展格局深刻调整 → 相关资产变动",
+      "title_en": "Geopolitical Chain: 当前，世界百year变局加速演进，科技hit新和产业hit新方兴未艾，世界发展格局深刻adjustment → Asset price change",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "当前，世界百年变局加速演进，科技创新和产业创新方兴未艾，世界发展格局深刻调整",
+          "text_en": "当前，世界百year变局加速演进，科技hit新和产业hit新方兴未艾，世界发展格局深刻adjustment",
+          "type": "cause"
+        },
+        {
+          "text": "相关资产上涨",
+          "text_en": "Related assets rise",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
+    {
+      "title": "AI Capex链：A股三大指数集体翻红，创业板指涨超1%，此前... → 创业板指涨超2%，此前一度跌超1%，沪指涨0...",
+      "title_en": "AI Capex Chain: A-sharesthree major indices集体翻红，ChiNext指surge past1%，此前... → ChiNext指surge past2%，此前一度drop below1%，Shanghai Composite涨0...",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "A股三大指数集体翻红，创业板指涨超1%，此前一度跌超1%，半导体、光通信、锂电池等方向涨幅居前，沪深京三市上涨个股近1700只",
+          "text_en": "A-sharesthree major indices集体翻红，ChiNext指surge past1%，此前一度drop below1%，semiconductors、光通信、锂电池等方向gain居前，Shanghai-Shenzhen京三市rise个股近1700只",
+          "type": "cause"
+        },
+        {
+          "text": "创业板指涨超2%，此前一度跌超1%，沪指涨0.18%，深成指涨0.88%",
+          "text_en": "ChiNext指surge past2%，此前一度drop below1%，Shanghai Composite涨0.18%，Shenzhen Component涨0.88%",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：周二（12月15日）纽约尾盘，现货黄金涨1.1% → ① 07:50 日本10月核心机械订单",
+      "title_en": "Central Bank Policy Chain: 周二（12month15day）纽约尾盘，现货gold涨1.1% → ① 07:50 day本10month核心机械订单",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "周二（12月15日）纽约尾盘，现货黄金涨1.1%，报3705.50美元/盎司，北京时间21:30发布美国PPI批发通胀数据之际回吐涨幅",
+          "text_en": "周二（12month15day）纽约尾盘，现货gold涨1.1%，reported3705.50USD/盎司，北京时间21:30发布美国PPI批发inflation数据之际回吐gain",
+          "type": "cause"
+        },
+        {
+          "text": "美国总统特朗普：（重申）美联储应该多次降息",
+          "text_en": "US President Trump：（重申）the Fed应该多次rate cut",
+          "type": "intermediate"
+        },
+        {
+          "text": "① 07:50 日本10月核心机械订单",
+          "text_en": "① 07:50 day本10month核心机械订单",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "鹰派",
+          "term_en": "Hawkish",
+          "explain": "央行官员倾向于加息、收紧货币政策来压制通胀的态度。",
+          "explain_en": "Central bank officials' tendency to raise rates and tighten policy to suppress inflation."
+        },
+        {
+          "term": "终点利率",
+          "term_en": "Terminal Rate",
+          "explain": "市场预期央行加息到哪个水平就会停。终点利率上移=还要加，下移=快停了。",
+          "explain_en": "The rate level at which the market expects the central bank to stop hiking."
+        },
+        {
+          "term": "国债利差",
+          "term_en": "Bond Spread",
+          "explain": "两个国家国债收益率的差额。利差走阔=市场认为某国债务风险上升。",
+          "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
+        }
+      ]
+    },
+    {
+      "title": "能源链：周二（12月15日），美国布伦特油价基金收跌... → 商品期货开盘，燃料油主力合约跌超3%，原油跌...",
+      "title_en": "Energy Chain: 周二（12month15day），美国布伦特油价基金close down... → commodity futuresopen，燃料油main contractdrop below3%，crude oil跌...",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "周二（12月15日），美国布伦特油价基金收跌1.95%，道指ETF跌1.6%",
+          "text_en": "周二（12month15day），美国布伦特油价基金close down1.95%，Dow JonesETF跌1.6%",
+          "type": "cause"
+        },
+        {
+          "text": "商品期货开盘，燃料油主力合约跌超3%，原油跌近3%，LU燃油跌超2%，苹果、豆二、白糖跌超1%",
+          "text_en": "commodity futuresopen，燃料油main contractdrop below3%，crude oil跌近3%，LU燃油drop below2%，Apple、豆二、白糖drop below1%",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "霍尔木兹海峡",
+          "term_en": "Strait of Hormuz",
+          "explain": "全球约20%的石油运输必经之路。谁控制了这里，就掐住了全球能源的咽喉。",
+          "explain_en": "About 20% of global oil transport passes through here. Whoever controls it holds the world's energy throat."
+        },
+        {
+          "term": "超级油轮（VLCC）",
+          "term_en": "VLCC (Very Large Crude Carrier)",
+          "explain": "能装200万桶原油的巨型油轮。VLCC运费飙升=供应受阻的先行指标。",
+          "explain_en": "Giant tanker carrying 2M barrels. VLCC freight surge = leading indicator of supply disruption."
+        },
+        {
+          "term": "OPEC+",
+          "term_en": "OPEC+",
+          "explain": "石油输出国组织及其盟友，控制全球约40%原油产量。减产=涨价，增产=跌价。",
+          "explain_en": "Oil producers' alliance controlling ~40% of global supply. Cut = price up, increase = price down."
+        }
+      ]
+    },
+    {
+      "title": "中国市场链：在法国和日本持仓增加的引领下，10月外国持有的美国国债规模反弹至6月以来的最高水平 → 相关资产变动",
+      "title_en": "China Market Chain: 在法国和day本持仓增加的引领下，10month外国持有的美国government bondsscale反弹至6month以来的最高水平 → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "在法国和日本持仓增加的引领下，10月外国持有的美国国债规模反弹至6月以来的最高水平",
+          "text_en": "在法国和day本持仓增加的引领下，10month外国持有的美国government bondsscale反弹至6month以来的最高水平",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "自由现金流（FCF）",
+          "term_en": "Free Cash Flow (FCF)",
+          "explain": "赚的钱减去必须花的钱后，真正落袋的现金。FCF为负=花得比赚得多。",
+          "explain_en": "Earnings minus mandatory spending, actual pocketed cash. Negative FCF = spending exceeds earnings."
+        },
+        {
+          "term": "社零（社会消费品零售总额）",
+          "term_en": "Retail Sales",
+          "explain": "老百姓花钱消费的总量，反映内需强弱。升=消费旺，降=消费弱。",
+          "explain_en": "Total consumer spending, reflecting domestic demand strength."
+        },
+        {
+          "term": "北向资金",
+          "term_en": "Northbound Capital",
+          "explain": "通过沪港通/深港通从香港流入A股的资金，被视为外资风向标。",
+          "explain_en": "Capital flowing from HK into A-shares via Stock Connect, seen as foreign capital barometer."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：近期，沪铝期货跌破20000元/吨，一度失守19000元/吨 → 相关资产变动",
+      "title_en": "Macro Chain: 近期，沪铝futures跌破20000yuan/吨，一度失守19000yuan/吨 → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "近期，沪铝期货跌破20000元/吨，一度失守19000元/吨",
+          "text_en": "近期，沪铝futures跌破20000yuan/吨，一度失守19000yuan/吨",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "地缘链：当前，世界百年变局加速演进，科技创新和产业创新方兴未艾，世界发展格局深刻调整 → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: 当前，世界百year变局加速演进，科技hit新和产业hit新方兴未艾，世界发展格局深刻adjustment → Asset price change' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
+    {
+      "title": "AI Capex链：A股三大指数集体翻红，创业板指涨超1%，此前... → 创业板指涨超2%，此前一度跌超1%，沪指涨0...能否持续？",
+      "title_en": "Can 'AI Capex Chain: A-sharesthree major indices集体翻红，ChiNext指surge past1%，此前... → ChiNext指surge past2%，此前一度drop below1%，Shanghai Composite涨0...' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "央行政策链：周二（12月15日）纽约尾盘，现货黄金涨1.1% → ① 07:50 日本10月核心机械订单能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 周二（12month15day）纽约尾盘，现货gold涨1.1% → ① 07:50 day本10month核心机械订单' sustain?",
+      "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
+      "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
+      "vars": [
+        "10年期国债利差：若走阔至85bp+，市场开始定价财政失控风险",
+        "劳动力成本：工资上涨是核心通胀的最后一英里，若继续走高央行确实会加息",
+        "财政预算案进展：若无法通过可信的财政方案，利差危机风险上升",
+        "传导保护工具使用条件：若被触发，等同于危机信号"
+      ],
+      "vars_en": [
+        "10Y bond spread: widening to 85bp+ = market prices fiscal loss of control",
+        "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
+        "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
+        "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    },
+    {
+      "title": "能源链：周二（12月15日），美国布伦特油价基金收跌... → 商品期货开盘，燃料油主力合约跌超3%，原油跌...能否持续？",
+      "title_en": "Can 'Energy Chain: 周二（12month15day），美国布伦特油价基金close down... → commodity futuresopen，燃料油main contractdrop below3%，crude oil跌...' sustain?",
+      "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
+      "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
+      "vars": [
+        "布伦特原油日内波动：单日涨幅超3%=市场开始定价封锁风险",
+        "VLCC运费指数（BDTI）：超级油轮运费飙升=船东要求额外风险补偿",
+        "后续军事行动：若出现第二次袭击，局势将质变",
+        "战略石油储备动向：若启动储备释放，说明官方认为风险可控度下降"
+      ],
+      "vars_en": [
+        "Brent intraday volatility: single-day move >3% = market pricing blockade risk",
+        "BDTI (VLCC freight index): surging rates = owners demanding risk premium",
+        "Follow-up military actions: second incident = qualitative escalation",
+        "SPR movements: if reserve release activated, officials see risk declining"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
+    },
+    {
+      "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
+      "event_en": "2018 US-China trade war chip panic (Q4 2018)",
+      "lesson": "2018年中美贸易战期间，芯片股集体暴跌后迎来2019-2021年超级周期。恐慌往往是长期机会的起点，但需区分恐慌性杀跌和基本面恶化。",
+      "lesson_en": "During the 2018 US-China trade war, chip stocks collectively plunged then entered the 2019-2021 super cycle. Panic often marks long-term opportunity, but distinguish panic selling from fundamental deterioration.",
+      "diff": "2018年的恐慌由关税驱动，今天如果是AI芯片分化，则需关注国产替代的真实进展和盈利能力，不仅仅是情绪。",
+      "diff_en": "2018's panic was tariff-driven; if today's AI chip divergence, watch domestic substitution progress and profitability, not just sentiment."
+    },
+    {
+      "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
+      "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
+      "lesson": "2014-2015年美元指数从80涨至100，黄金从1300跌至1050，原油从100跌至30。美元走强周期中大宗商品无一幸免。",
+      "lesson_en": "2014-2015: DXY 80 to 100, gold $1300 to $1050, oil $100 to $30. Strong dollar cycle spares no commodity.",
+      "diff": "需关注美联储实际加息路径是否如预期，以及通胀是否支撑继续加息。当前美元周期位置与2014年不同。",
+      "diff_en": "Watch whether the Fed actually hikes as expected and whether inflation supports further hikes. Current dollar cycle position differs from 2014."
+    }
+  ]
+}
