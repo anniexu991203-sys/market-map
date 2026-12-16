@@ -1,0 +1,699 @@
+{
+  "date": "2026-12-17",
+  "weekday": "星期四",
+  "weekday_en": "Thursday",
+  "crawl_time": "约22:27（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 4条因果链 / 100条原始抓取",
+  "stats": [
+    {
+      "label": "随着标普500指数暴",
+      "label_en": "随着S&P 500index暴",
+      "value": "3.2%",
+      "change": "美银零售客户仍未逢低买入：上周，随着标普500指数暴跌3.2%，美银客户大举抛售美股，散户投资者继续纷纷离场。\n\n美银证",
+      "change_en": "美silver零售客户仍未逢低买入：上周，随着S&P 500indexplunge3.2%，美silver客户大举抛售美股，散户投资者继续纷纷离场。\n\n美silver证",
+      "dir": "down"
+    },
+    {
+      "label": "普500相等权重指数",
+      "label_en": "普500相等权重index",
+      "value": "1.36%",
+      "change": "标普500指数收涨80.62点，涨幅1.17%，报6974.08点。标普500相等权重指数跌1.36%，报8378.49",
+      "change_en": "S&P 500indexclose up80.62点，gain1.17%，reported6974.08点。S&P 500相等权重index跌1.36%，reported8378.49",
+      "dir": "split"
+    },
+    {
+      "label": "美元兑日元",
+      "label_en": "USD兑JPY",
+      "value": "0.2%",
+      "change": "周三（12月16日）纽约尾盘，美元兑日元涨0.2%，报162.18日元，日内交投区间为161.69-162.26日元。\n",
+      "change_en": "周三（12month16day）纽约尾盘，USD兑JPY涨0.2%，reported162.18JPY，day内交投区间为161.69-162.26JPY。\n",
+      "dir": "split"
+    },
+    {
+      "label": "斯达克金龙中国指数收",
+      "label_en": "斯达克金龙中国index收",
+      "value": "0.55%",
+      "change": "纳斯达克金龙中国指数收跌0.55%，报5380.04点，北京时间03:10前后曾短暂地转涨。\n\n热门中概股里，理想初步收",
+      "change_en": "纳斯达克金龙中国indexclose down0.55%，reported5380.04点，北京时间03:10前后曾短暂地转涨。\n\n热门中概股里，理想初步收",
+      "dir": "split"
+    }
+  ],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "美银零售客户仍未逢低买入：上周，随着标普500指数暴跌3.2%，美银客户大举抛售美股，散户投资者继续纷纷离场。",
+      "event_en": "美silver零售客户仍未逢低买入：上周，随着S&P 500indexplunge3.2%，美silver客户大举抛售美股，散户投资者继续纷纷离场。",
+      "assets": "标普500 / 美元指数",
+      "assets_en": "S&P 500 / USD Index",
+      "dir": "down",
+      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
+      "logic_en": "Negative event → market expectations worsen → asset prices fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "德科斯（Pablo Hernández de Cos）已获得欧盟领导人的最终批准，将于2027年2月8日正式接替克里斯蒂娜·拉加德出任欧洲央行（ECB）行长。",
+      "event_en": "德科斯（Pablo Hernández de Cos）已获得欧盟领导人的最终批准，将于2027year2month8day正式接替克里斯蒂娜·拉加德出任欧洲central bank（ECB）行长。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "up",
+      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周三（12月16日）纽约尾盘，美国10年期国债收益率涨6.17个基点，报4.8950%，整体震荡上行、北京时间01:47达到4.9110%。",
+      "event_en": "周三（12month16day）纽约尾盘，美国10year期government bondsyield涨6.17个基点，reported4.8950%，整体volatile上行、北京时间01:47达到4.9110%。",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周三（12月16日）欧市尾盘，英国10年期国债收益率涨0.8个基点，报4.978%。",
+      "event_en": "周三（12month16day）欧市尾盘，英国10year期government bondsyield涨0.8个基点，reported4.978%。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "富国银行：美联储未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素，持续的加息将有利于资金配置到回购协议（repo）和浮动利率票据（floaters）上。",
+      "event_en": "富国silver行：the Fed未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素，持续的rate hike将有利于capital配置到回购协议（repo）和浮动interest rate票据（floaters）上。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "标普500指数收涨80.62点，涨幅1.17%，报6974.08点。",
+      "event_en": "S&P 500indexclose up80.62点，gain1.17%，reported6974.08点。",
+      "assets": "纳指 / 标普500",
+      "assets_en": "Nasdaq / S&P 500",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周三（12月16日）欧市尾盘，德国10年期国债收益率涨0.1个基点，报3.108%，整体呈现出W形反转行情，交投于3.080%-3.114%区间。",
+      "event_en": "周三（12month16day）欧市尾盘，德国10year期government bondsyield涨0.1个基点，reported3.108%，整体呈现出W形反转行情，交投于3.080%-3.114%区间。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周三（12月16日）纽约尾盘，美元兑日元涨0.2%，报162.18日元，日内交投区间为161.69-162.26日元。",
+      "event_en": "周三（12month16day）纽约尾盘，USD兑JPY涨0.2%，reported162.18JPY，day内交投区间为161.69-162.26JPY。",
+      "assets": "美元指数 / 日元 / 人民币 / 欧元 / 英镑",
+      "assets_en": "USD Index / JPY / CNY / EUR / GBP",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "富国银行表示，随着市场参与者需要消化超过5000亿美元的净新增短期国债（T-Bill）发行，第一季度的货币市场利率可能会出现一些摩擦。",
+      "event_en": "富国silver行表示，随着市场参与者需要消化超过5000亿USD的净新增短期government bonds（T-Bill）发行，第一quarter的货币市场interest rate可能会出现一些摩擦。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "up",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "纳斯达克金龙中国指数收跌0.55%，报5380.04点，北京时间03:10前后曾短暂地转涨。",
+      "event_en": "纳斯达克金龙中国indexclose down0.55%，reported5380.04点，北京时间03:10前后曾短暂地转涨。",
+      "assets": "阿里巴巴 / 半导体板块",
+      "assets_en": "Alibaba / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "美银零售客户仍未逢低买入：上周，随着标普500指数暴跌3.2%，美银客户大举抛售美股，散户投资者继续纷纷离场。",
+      "event_en": "美silver零售客户仍未逢低买入：上周，随着S&P 500indexplunge3.2%，美silver客户大举抛售美股，散户投资者继续纷纷离场。",
+      "assets": "标普500 / 美元指数",
+      "assets_en": "S&P 500 / USD Index",
+      "dir": "down",
+      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
+      "logic_en": "Negative event → market expectations worsen → asset prices fall",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "德科斯（Pablo Hernández de Cos）已获得欧盟领导人的最终批准，将于2027年2月8日正式接替克里斯蒂娜·拉加德出任欧洲央行（ECB）行长。",
+      "event_en": "德科斯（Pablo Hernández de Cos）已获得欧盟领导人的最终批准，将于2027year2month8day正式接替克里斯蒂娜·拉加德出任欧洲central bank（ECB）行长。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "up",
+      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周三（12月16日）纽约尾盘，美国10年期国债收益率涨6.17个基点，报4.8950%，整体震荡上行、北京时间01:47达到4.9110%。",
+      "event_en": "周三（12month16day）纽约尾盘，美国10year期government bondsyield涨6.17个基点，reported4.8950%，整体volatile上行、北京时间01:47达到4.9110%。",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周三（12月16日）欧市尾盘，英国10年期国债收益率涨0.8个基点，报4.978%。",
+      "event_en": "周三（12month16day）欧市尾盘，英国10year期government bondsyield涨0.8个基点，reported4.978%。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "富国银行：美联储未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素，持续的加息将有利于资金配置到回购协议（repo）和浮动利率票据（floaters）上。",
+      "event_en": "富国silver行：the Fed未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素，持续的rate hike将有利于capital配置到回购协议（repo）和浮动interest rate票据（floaters）上。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "标普500指数收涨80.62点，涨幅1.17%，报6974.08点。",
+      "event_en": "S&P 500indexclose up80.62点，gain1.17%，reported6974.08点。",
+      "assets": "纳指 / 标普500",
+      "assets_en": "Nasdaq / S&P 500",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周三（12月16日）欧市尾盘，德国10年期国债收益率涨0.1个基点，报3.108%，整体呈现出W形反转行情，交投于3.080%-3.114%区间。",
+      "event_en": "周三（12month16day）欧市尾盘，德国10year期government bondsyield涨0.1个基点，reported3.108%，整体呈现出W形反转行情，交投于3.080%-3.114%区间。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周三（12月16日）纽约尾盘，美元兑日元涨0.2%，报162.18日元，日内交投区间为161.69-162.26日元。",
+      "event_en": "周三（12month16day）纽约尾盘，USD兑JPY涨0.2%，reported162.18JPY，day内交投区间为161.69-162.26JPY。",
+      "assets": "美元指数 / 日元 / 人民币 / 欧元 / 英镑",
+      "assets_en": "USD Index / JPY / CNY / EUR / GBP",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "富国银行表示，随着市场参与者需要消化超过5000亿美元的净新增短期国债（T-Bill）发行，第一季度的货币市场利率可能会出现一些摩擦。",
+      "event_en": "富国silver行表示，随着市场参与者需要消化超过5000亿USD的净新增短期government bonds（T-Bill）发行，第一quarter的货币市场interest rate可能会出现一些摩擦。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "up",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "纳斯达克金龙中国指数收跌0.55%，报5380.04点，北京时间03:10前后曾短暂地转涨。",
+      "event_en": "纳斯达克金龙中国indexclose down0.55%，reported5380.04点，北京时间03:10前后曾短暂地转涨。",
+      "assets": "阿里巴巴 / 半导体板块",
+      "assets_en": "Alibaba / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "地缘链：德科斯（Pablo Hernández de... → 相关资产变动",
+      "title_en": "Geopolitical Chain: 德科斯（Pablo Hernández de... → Asset price change",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "德科斯（Pablo Hernández de Cos）已获得欧盟领导人的最终批准",
+          "text_en": "德科斯（Pablo Hernández de Cos）已获得欧盟领导人的最终批准",
+          "type": "cause"
+        },
+        {
+          "text": "相关资产上涨",
+          "text_en": "Related assets rise",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：周三（12月16日）纽约尾盘，美国10年期国... → 富国银行：美联储未来的政策路径仍将是决定货币...",
+      "title_en": "Central Bank Policy Chain: 周三（12month16day）纽约尾盘，美国10year期国... → 富国silver行：the Fed未来的政策路径仍将是决定货币...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "周三（12月16日）纽约尾盘，美国10年期国债收益率涨6.17个基点，报4.8950%，整体震荡上行、北京时间01:47达到4.9110%",
+          "text_en": "周三（12month16day）纽约尾盘，美国10year期government bondsyield涨6.17个基点，reported4.8950%，整体volatile上行、北京时间01:47达到4.9110%",
+          "type": "cause"
+        },
+        {
+          "text": "富国银行表示，随着市场参与者需要消化超过5000亿美元的净新增短期国债（T-Bill）发行，第一季度的货币市场利率可能会出现一些摩擦",
+          "text_en": "富国silver行表示，随着市场参与者需要消化超过5000亿USD的净新增短期government bonds（T-Bill）发行，第一quarter的货币市场interest rate可能会出现一些摩擦",
+          "type": "intermediate"
+        },
+        {
+          "text": "富国银行：美联储未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素",
+          "text_en": "富国silver行：the Fed未来的政策路径仍将是决定货币市场基金整体头寸布局的主要因素",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "鹰派",
+          "term_en": "Hawkish",
+          "explain": "央行官员倾向于加息、收紧货币政策来压制通胀的态度。",
+          "explain_en": "Central bank officials' tendency to raise rates and tighten policy to suppress inflation."
+        },
+        {
+          "term": "终点利率",
+          "term_en": "Terminal Rate",
+          "explain": "市场预期央行加息到哪个水平就会停。终点利率上移=还要加，下移=快停了。",
+          "explain_en": "The rate level at which the market expects the central bank to stop hiking."
+        },
+        {
+          "term": "国债利差",
+          "term_en": "Bond Spread",
+          "explain": "两个国家国债收益率的差额。利差走阔=市场认为某国债务风险上升。",
+          "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
+        }
+      ]
+    },
+    {
+      "title": "中国市场链：纳斯达克金龙中国指数收跌0.55%，报538... → 相关资产变动",
+      "title_en": "China Market Chain: 纳斯达克金龙中国indexclose down0.55%，reported538... → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "纳斯达克金龙中国指数收跌0.55%，报5380.04点，北京时间03:10前后曾短暂地转涨",
+          "text_en": "纳斯达克金龙中国indexclose down0.55%，reported5380.04点，北京时间03:10前后曾短暂地转涨",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "自由现金流（FCF）",
+          "term_en": "Free Cash Flow (FCF)",
+          "explain": "赚的钱减去必须花的钱后，真正落袋的现金。FCF为负=花得比赚得多。",
+          "explain_en": "Earnings minus mandatory spending, actual pocketed cash. Negative FCF = spending exceeds earnings."
+        },
+        {
+          "term": "社零（社会消费品零售总额）",
+          "term_en": "Retail Sales",
+          "explain": "老百姓花钱消费的总量，反映内需强弱。升=消费旺，降=消费弱。",
+          "explain_en": "Total consumer spending, reflecting domestic demand strength."
+        },
+        {
+          "term": "北向资金",
+          "term_en": "Northbound Capital",
+          "explain": "通过沪港通/深港通从香港流入A股的资金，被视为外资风向标。",
+          "explain_en": "Capital flowing from HK into A-shares via Stock Connect, seen as foreign capital barometer."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：美银零售客户仍未逢低买入：上周，随着标普50... → 标普500指数收涨80.62点，涨幅1.17%，报6974.08点",
+      "title_en": "Macro Chain: 美silver零售客户仍未逢低买入：上周，随着S&P50... → S&P 500indexclose up80.62点，gain1.17%，reported6974.08点",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "美银零售客户仍未逢低买入：上周，随着标普500指数暴跌3.2%，美银客户大举抛售美股，散户投资者继续纷纷离场",
+          "text_en": "美silver零售客户仍未逢低买入：上周，随着S&P 500indexplunge3.2%，美silver客户大举抛售美股，散户投资者继续纷纷离场",
+          "type": "cause"
+        },
+        {
+          "text": "周三（12月16日）欧市尾盘，英国10年期国债收益率涨0.8个基点，报4.978%",
+          "text_en": "周三（12month16day）欧市尾盘，英国10year期government bondsyield涨0.8个基点，reported4.978%",
+          "type": "intermediate"
+        },
+        {
+          "text": "周三（12月16日）欧市尾盘，德国10年期国债收益率涨0.1个基点，报3.108%",
+          "text_en": "周三（12month16day）欧市尾盘，德国10year期government bondsyield涨0.1个基点，reported3.108%",
+          "type": "intermediate"
+        },
+        {
+          "text": "周三（12月16日）纽约尾盘，美元兑日元涨0.2%，报162.18日元，日内交投区间为161.69-162.26日元",
+          "text_en": "周三（12month16day）纽约尾盘，USD兑JPY涨0.2%，reported162.18JPY，day内交投区间为161.69-162.26JPY",
+          "type": "intermediate"
+        },
+        {
+          "text": "标普500指数收涨80.62点，涨幅1.17%，报6974.08点",
+          "text_en": "S&P 500indexclose up80.62点，gain1.17%，reported6974.08点",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "地缘链：德科斯（Pablo Hernández de... → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: 德科斯（Pablo Hernández de... → Asset price change' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
+    {
+      "title": "央行政策链：周三（12月16日）纽约尾盘，美国10年期国... → 富国银行：美联储未来的政策路径仍将是决定货币...能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 周三（12month16day）纽约尾盘，美国10year期国... → 富国silver行：the Fed未来的政策路径仍将是决定货币...' sustain?",
+      "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
+      "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
+      "vars": [
+        "10年期国债利差：若走阔至85bp+，市场开始定价财政失控风险",
+        "劳动力成本：工资上涨是核心通胀的最后一英里，若继续走高央行确实会加息",
+        "财政预算案进展：若无法通过可信的财政方案，利差危机风险上升",
+        "传导保护工具使用条件：若被触发，等同于危机信号"
+      ],
+      "vars_en": [
+        "10Y bond spread: widening to 85bp+ = market prices fiscal loss of control",
+        "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
+        "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
+        "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    },
+    {
+      "title": "中国市场链：纳斯达克金龙中国指数收跌0.55%，报538... → 相关资产变动能否持续？",
+      "title_en": "Can 'China Market Chain: 纳斯达克金龙中国indexclose down0.55%，reported538... → Asset price change' sustain?",
+      "layer1": "中国市场多空因素交织：财报分化、政策预期、资金流向如何演变？",
+      "layer1_en": "China market mixed signals: how will earnings divergence, policy expectations, and capital flows evolve?",
+      "vars": [
+        "北向资金流向：净流入=外资看好，净流出=外资谨慎",
+        "社零/工业增加值数据：若超预期=内需回暖，低于预期=经济承压",
+        "A股成交量：放量上涨=信心恢复，缩量=观望情绪浓",
+        "中概股盘前/盘后走势：财报后市场如何评价盈利质量"
+      ],
+      "vars_en": [
+        "Northbound capital: net inflow = foreign bullish, net outflow = cautious",
+        "Retail sales / industrial output: beat = domestic demand recovering, miss = economy pressured",
+        "A-share volume: high volume + up = confidence recovery, low volume = wait-and-see",
+        "China ADR pre/post-market: how market assesses earnings quality post-report"
+      ]
+    },
+    {
+      "title": "宏观链：美银零售客户仍未逢低买入：上周，随着标普50... → 标普500指数收涨80.62点，涨幅1.17%，报6974.08点能否持续？",
+      "title_en": "Can 'Macro Chain: 美silver零售客户仍未逢低买入：上周，随着S&P50... → S&P 500indexclose up80.62点，gain1.17%，reported6974.08点' sustain?",
+      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
+      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
+      "vars": [
+        "相关资产价格次日开盘方向",
+        "成交量是否异常放大（恐慌or追涨）",
+        "官方/央行是否有后续声明或澄清",
+        "关联资产是否同步反应（验证逻辑链）"
+      ],
+      "vars_en": [
+        "Related asset price direction at next open",
+        "Volume anomaly (panic or chasing)",
+        "Official/central bank follow-up statement",
+        "Correlated assets confirmation"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
+    },
+    {
+      "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
+      "event_en": "European Debt Crisis: Greece-Italy-Spain spread spiral (2011-2012)",
+      "lesson": "央行在通胀压力下过早加息、随后引爆债务螺旋的剧本高度相似。加息加上高债务等于火药桶。2011年欧央行加息后，意大利债务利差飙升，最终靠Draghi的whatever it takes才稳住。",
+      "lesson_en": "The script of a central bank raising rates prematurely under inflation pressure then triggering a debt spiral is highly similar. Rate hikes plus high debt equals powder keg. In 2011, the ECB hiked, Italian spreads surged, only stabilized by Draghi's whatever it takes.",
+      "diff": "2012年Draghi的承诺和OMT/PEPP/TPI等工具箱今天已存在。央行自己也在监控这条线。但工具存在不等于能无成本使用，政治博弈才是关键。",
+      "diff_en": "Draghi's 2012 pledge and tools like OMT/PEPP/TPI now exist. The central bank is monitoring this line. But tool existence does not equal cost-free usage; political gaming is the key."
+    },
+    {
+      "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
+      "event_en": "2018 US-China trade war chip panic (Q4 2018)",
+      "lesson": "2018年中美贸易战期间，芯片股集体暴跌后迎来2019-2021年超级周期。恐慌往往是长期机会的起点，但需区分恐慌性杀跌和基本面恶化。",
+      "lesson_en": "During the 2018 US-China trade war, chip stocks collectively plunged then entered the 2019-2021 super cycle. Panic often marks long-term opportunity, but distinguish panic selling from fundamental deterioration.",
+      "diff": "2018年的恐慌由关税驱动，今天如果是AI芯片分化，则需关注国产替代的真实进展和盈利能力，不仅仅是情绪。",
+      "diff_en": "2018's panic was tariff-driven; if today's AI chip divergence, watch domestic substitution progress and profitability, not just sentiment."
+    }
+  ]
+}
