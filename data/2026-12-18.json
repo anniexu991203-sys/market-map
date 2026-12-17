@@ -2,13 +2,29 @@
   "date": "2026-12-18",
   "weekday": "星期五",
   "weekday_en": "Friday",
-  "crawl_time": "约20:13（北京时间）",
+  "crawl_time": "约23:44（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
-  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "filter_result": "10条核心要闻 / 4条因果链 / 100条原始抓取",
   "stats": [
+    {
+      "label": "英伟达",
+      "label_en": "Nvidia",
+      "value": "12%",
+      "change": "纳指涨超4%，英伟达涨12%，AI领域的一系列利好消息推动科技股领涨；国际油价收涨4%；比特币强劲反弹、一度涨超6%。\n",
+      "change_en": "Nasdaqsurge past4%，Nvidia涨12%，AI领域的一系列利好消息推动科技股领涨；international油价close up4%；Bitcoin强劲反弹、一度surge past6%。\n",
+      "dir": "split"
+    },
+    {
+      "label": "美国12月首申失业救",
+      "label_en": "美国12month首申失业救",
+      "value": "new low",
+      "change": "纳指涨超4%，英伟达涨12%，AI领域的一系列利好消息推动科技股领涨；国际油价收涨4%；比特币强劲反弹、一度涨超6%。\n",
+      "change_en": "Nasdaqsurge past4%，Nvidia涨12%，AI领域的一系列利好消息推动科技股领涨；international油价close up4%；Bitcoin强劲反弹、一度surge past6%。\n",
+      "dir": "split"
+    },
     {
       "label": "布伦特原油期货上月暴",
       "label_en": "布伦特crude oilfutures上month暴",
@@ -18,19 +34,19 @@
       "dir": "split"
     },
     {
-      "label": "比特币盘中最高上",
-      "label_en": "Bitcoin盘中最高上",
-      "value": "4.5%",
-      "change": "加密货币相关公司股价上涨，跟随比特币在连续四天的抛售后出现的反弹走势。比特币盘中最高上涨4.5%，报45,883.31美",
-      "change_en": "加密货币相关公司股价rise，跟随Bitcoin在连续四天的抛售后出现的反弹走势。Bitcoin盘中最高rise4.5%，reported45,883.31美",
+      "label": "ETF收",
+      "label_en": "ETF收",
+      "value": "4.45%",
+      "change": "周四（12月17日），纳斯达克100 ETF收涨4.45%，标普500 ETF涨3.3%，美国布伦特油价基金涨3.05%",
+      "change_en": "周四（12month17day），纳斯达克100 ETFclose up4.45%，S&P 500 ETF涨3.3%，美国布伦特油价基金涨3.05%",
       "dir": "split"
     },
     {
-      "label": "进口价格指数环比上",
-      "label_en": "imports价格index环比上",
-      "value": "0.8%",
-      "change": "美国11月进口价格意外上涨，反映出资本品成本录得创纪录的月度涨幅，凸显了人工智能（AI）基础设施建设带来的通胀压力。\n\n",
-      "change_en": "美国11monthimports价格意外rise，反映出资本品成本录得hit纪录的month度gain，凸显了人工智能（AI）基础设施建设带来的inflation压力。\n\n",
+      "label": "欧元兑美元",
+      "label_en": "EUR兑USD",
+      "value": "0.57%",
+      "change": "周四（12月17日）纽约尾盘，欧元兑美元涨0.57%，刷新日高至1.0731，整体持续上扬，欧洲央行宣布年内第三次加息、",
+      "change_en": "周四（12month17day）纽约尾盘，EUR兑USD涨0.57%，刷新day高至1.0731，整体持续上扬，欧洲central bank宣布year内第三次rate hike、",
       "dir": "split"
     }
   ],
@@ -48,34 +64,49 @@
           "text_en": "Central Bank"
         },
         {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
       ],
-      "event": "①决议结果：欧洲央行加息25个基点，符合预期。",
-      "event_en": "①决议结果：欧洲central bankrate hike25个基点，符合expectation。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit"
+      "event": "纳指涨超4%，英伟达涨12%，AI领域的一系列利好消息推动科技股领涨；国际油价收涨4%；比特币强劲反弹、一度涨超6%。",
+      "event_en": "Nasdaqsurge past4%，Nvidia涨12%，AI领域的一系列利好消息推动科技股领涨；international油价close up4%；Bitcoin强劲反弹、一度surge past6%。",
+      "assets": "纳指 / 比特币 / 英伟达 / 阿里巴巴 / 芯片板块",
+      "assets_en": "Nasdaq / Bitcoin / Nvidia / Alibaba / Chips",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
     },
     {
       "tags": [
         {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
       ],
-      "event": "“新美联储通讯社”Nick Timiraos：昨天主持人与美联储负责监管事务的副主席米基·鲍曼有一段值得关注的对话。",
-      "event_en": "“新the Fed通讯社”Nick Timiraos：昨天主持人与the Fed负责监管事务的副主席米基·鲍曼有一段值得关注的dialogue。",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "① 07:30 日本11月CPI； ② 时间待定 第九届全球人工智能与机器人大会（GAIR）在深圳举行，全球人工智能开发与应用大会（AICon）北京站举行； ③ 时间待定 日本央行公布利率决议；...",
+      "event_en": "① 07:30 day本11monthCPI； ② 时间待定 第九届全球人工智能与机器人大会（GAIR）在Shenzhenheld，全球人工智能开发与应用大会（AICon）北京站held； ③ 时间待定 BOJ公布interest rate决议；...",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
       "dir": "neutral",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
     },
     {
       "tags": [
@@ -114,22 +145,6 @@
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
-        }
-      ],
-      "event": "加密货币相关公司股价上涨，跟随比特币在连续四天的抛售后出现的反弹走势。",
-      "event_en": "加密货币相关公司股价rise，跟随Bitcoin在连续四天的抛售后出现的反弹走势。",
-      "assets": "美元指数 / 比特币",
-      "assets_en": "USD Index / Bitcoin",
-      "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
-    },
-    {
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
         },
         {
           "type": "macro",
@@ -141,6 +156,48 @@
       "event_en": "周四（12month17day）欧市尾盘，德国10year期government bondsyield涨9.2个基点，reported3.195%，整体交投区间为3.128%-3.199%，欧洲central bank宣布rate hike之前涨势平缓、之后持续扩rally幅。",
       "assets": "详见原文",
       "assets_en": "See source",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周四（12月17日），纳斯达克100 ETF收涨4.45%，标普500 ETF涨3.3%，美国布伦特油价基金涨3.05%，新兴市场ETF涨3.01%，罗素2000指数ETF涨2.47%...",
+      "event_en": "周四（12month17day），纳斯达克100 ETFclose up4.45%，S&P 500 ETF涨3.3%，美国布伦特油价基金涨3.05%，新兴市场ETF涨3.01%，罗素2000indexETF涨2.47%...",
+      "assets": "标普500 / 道指 / 美元指数 / 日元 / 黄金",
+      "assets_en": "S&P 500 / Dow Jones / USD Index / JPY / Gold",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "周四（12月17日）纽约尾盘，欧元兑美元涨0.57%，刷新日高至1.0731，整体持续上扬，欧洲央行宣布年内第三次加息、行长拉加德举行任期内最后一次新闻发布会之际曾一度回吐涨幅。",
+      "event_en": "周四（12month17day）纽约尾盘，EUR兑USD涨0.57%，刷新day高至1.0731，整体持续上扬，欧洲central bank宣布year内第三次rate hike、行长拉加德held任期内最后一次新闻发布会之际曾一度回吐gain。",
+      "assets": "美元指数 / 欧元 / 英镑",
+      "assets_en": "USD Index / EUR / GBP",
       "dir": "split",
       "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
       "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
@@ -185,37 +242,6 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "美国11月进口价格意外上涨，反映出资本品成本录得创纪录的月度涨幅，凸显了人工智能（AI）基础设施建设带来的通胀压力。",
-      "event_en": "美国11monthimports价格意外rise，反映出资本品成本录得hit纪录的month度gain，凸显了人工智能（AI）基础设施建设带来的inflation压力。",
-      "assets": "半导体板块",
-      "assets_en": "Semiconductors",
-      "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
-    },
-    {
-      "tags": [
-        {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
@@ -245,15 +271,10 @@
           "type": "energy",
           "text": "能源",
           "text_en": "Energy"
-        },
-        {
-          "type": "geopolitics",
-          "text": "地缘",
-          "text_en": "Geopolitics"
         }
       ],
-      "event": "据知情人士透露，在最新预测指出伊朗战争带来的通胀影响将持续存在后，欧洲央行官员对进一步收紧货币政策持开放态度。",
-      "event_en": "据知情人士透露，在最新预测指出伊朗战争带来的inflation影响将持续存在后，欧洲central bank官员对进一步收紧货币政策持开放态度。",
+      "event": "英国央行货币政策委员会（MPC）成员Mann：担忧企业在2027年修复利润率及物价走高。",
+      "event_en": "英国central bank货币政策委员会（MPC）成员Mann：担忧企业在2027year修复profit率及物价走高。",
       "assets": "详见原文",
       "assets_en": "See source",
       "dir": "up",
@@ -263,13 +284,13 @@
   ],
   "four_column_table": [
     {
-      "event": "①决议结果：欧洲央行加息25个基点，符合预期。",
-      "event_en": "①决议结果：欧洲central bankrate hike25个基点，符合expectation。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit",
+      "event": "纳指涨超4%，英伟达涨12%，AI领域的一系列利好消息推动科技股领涨；国际油价收涨4%；比特币强劲反弹、一度涨超6%。",
+      "event_en": "Nasdaqsurge past4%，Nvidia涨12%，AI领域的一系列利好消息推动科技股领涨；international油价close up4%；Bitcoin强劲反弹、一度surge past6%。",
+      "assets": "纳指 / 比特币 / 英伟达 / 阿里巴巴 / 芯片板块",
+      "assets_en": "Nasdaq / Bitcoin / Nvidia / Alibaba / Chips",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
       "tags": [
         {
           "type": "ai",
@@ -282,25 +303,40 @@
           "text_en": "Central Bank"
         },
         {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
       ]
     },
     {
-      "event": "“新美联储通讯社”Nick Timiraos：昨天主持人与美联储负责监管事务的副主席米基·鲍曼有一段值得关注的对话。",
-      "event_en": "“新the Fed通讯社”Nick Timiraos：昨天主持人与the Fed负责监管事务的副主席米基·鲍曼有一段值得关注的dialogue。",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "① 07:30 日本11月CPI； ② 时间待定 第九届全球人工智能与机器人大会（GAIR）在深圳举行，全球人工智能开发与应用大会（AICon）北京站举行； ③ 时间待定 日本央行公布利率决议；...",
+      "event_en": "① 07:30 day本11monthCPI； ② 时间待定 第九届全球人工智能与机器人大会（GAIR）在Shenzhenheld，全球人工智能开发与应用大会（AICon）北京站held； ③ 时间待定 BOJ公布interest rate决议；...",
+      "assets": "芯片板块",
+      "assets_en": "Chips",
       "dir": "neutral",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
       "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
         {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
       ]
     },
@@ -336,22 +372,6 @@
       ]
     },
     {
-      "event": "加密货币相关公司股价上涨，跟随比特币在连续四天的抛售后出现的反弹走势。",
-      "event_en": "加密货币相关公司股价rise，跟随Bitcoin在连续四天的抛售后出现的反弹走势。",
-      "assets": "美元指数 / 比特币",
-      "assets_en": "USD Index / Bitcoin",
-      "dir": "split",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
       "event": "周四（12月17日）欧市尾盘，德国10年期国债收益率涨9.2个基点，报3.195%，整体交投区间为3.128%-3.199%，欧洲央行宣布加息之前涨势平缓、之后持续扩大涨幅。",
       "event_en": "周四（12month17day）欧市尾盘，德国10year期government bondsyield涨9.2个基点，reported3.195%，整体交投区间为3.128%-3.199%，欧洲central bank宣布rate hike之前涨势平缓、之后持续扩rally幅。",
       "assets": "详见原文",
@@ -369,6 +389,48 @@
           "type": "macro",
           "text": "宏观",
           "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周四（12月17日），纳斯达克100 ETF收涨4.45%，标普500 ETF涨3.3%，美国布伦特油价基金涨3.05%，新兴市场ETF涨3.01%，罗素2000指数ETF涨2.47%...",
+      "event_en": "周四（12month17day），纳斯达克100 ETFclose up4.45%，S&P 500 ETF涨3.3%，美国布伦特油价基金涨3.05%，新兴市场ETF涨3.01%，罗素2000indexETF涨2.47%...",
+      "assets": "标普500 / 道指 / 美元指数 / 日元 / 黄金",
+      "assets_en": "S&P 500 / Dow Jones / USD Index / JPY / Gold",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周四（12月17日）纽约尾盘，欧元兑美元涨0.57%，刷新日高至1.0731，整体持续上扬，欧洲央行宣布年内第三次加息、行长拉加德举行任期内最后一次新闻发布会之际曾一度回吐涨幅。",
+      "event_en": "周四（12month17day）纽约尾盘，EUR兑USD涨0.57%，刷新day高至1.0731，整体持续上扬，欧洲central bank宣布year内第三次rate hike、行长拉加德held任期内最后一次新闻发布会之际曾一度回吐gain。",
+      "assets": "美元指数 / 欧元 / 英镑",
+      "assets_en": "USD Index / EUR / GBP",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
         }
       ]
     },
@@ -410,37 +472,6 @@
       ]
     },
     {
-      "event": "美国11月进口价格意外上涨，反映出资本品成本录得创纪录的月度涨幅，凸显了人工智能（AI）基础设施建设带来的通胀压力。",
-      "event_en": "美国11monthimports价格意外rise，反映出资本品成本录得hit纪录的month度gain，凸显了人工智能（AI）基础设施建设带来的inflation压力。",
-      "assets": "半导体板块",
-      "assets_en": "Semiconductors",
-      "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
       "event": "巴西央行将明年的经济增长预期下调了一半，因为经济放缓幅度超出预期，这增强了下调两位数利率的理由，尽管持续的通胀使得降息空间微乎其微。",
       "event_en": "巴西central bank将明year的经济growthexpectation下调了一半，因为经济放缓幅度超出expectation，这增强了下调两位数interest rate的理由，尽管持续的inflation使得rate cut空间微乎其微。",
       "assets": "详见原文",
@@ -462,8 +493,8 @@
       ]
     },
     {
-      "event": "据知情人士透露，在最新预测指出伊朗战争带来的通胀影响将持续存在后，欧洲央行官员对进一步收紧货币政策持开放态度。",
-      "event_en": "据知情人士透露，在最新预测指出伊朗战争带来的inflation影响将持续存在后，欧洲central bank官员对进一步收紧货币政策持开放态度。",
+      "event": "英国央行货币政策委员会（MPC）成员Mann：担忧企业在2027年修复利润率及物价走高。",
+      "event_en": "英国central bank货币政策委员会（MPC）成员Mann：担忧企业在2027year修复profit率及物价走高。",
       "assets": "详见原文",
       "assets_en": "See source",
       "dir": "up",
@@ -479,29 +510,24 @@
           "type": "energy",
           "text": "能源",
           "text_en": "Energy"
-        },
-        {
-          "type": "geopolitics",
-          "text": "地缘",
-          "text_en": "Geopolitics"
         }
       ]
     }
   ],
   "chains": [
     {
-      "title": "地缘链：据知情人士透露，在最新预测指出伊朗战争带来的... → 根据两家行业领先的石油和航运分析公司的数据",
-      "title_en": "Geopolitical Chain: 据知情人士透露，在最新预测指出伊朗战争带来的... → 根据两家行业领先的石油和航运分析公司的数据",
+      "title": "地缘链：根据两家行业领先的石油和航运分析公司的数据 → 相关资产变动",
+      "title_en": "Geopolitical Chain: 根据两家行业领先的石油和航运分析公司的数据 → Asset price change",
       "status": "unverified",
       "nodes": [
         {
-          "text": "据知情人士透露，在最新预测指出伊朗战争带来的通胀影响将持续存在后，欧洲央行官员对进一步收紧货币政策持开放态度",
-          "text_en": "据知情人士透露，在最新预测指出伊朗战争带来的inflation影响将持续存在后，欧洲central bank官员对进一步收紧货币政策持开放态度",
+          "text": "根据两家行业领先的石油和航运分析公司的数据，随着中东地区的流量持续复苏",
+          "text_en": "根据两家行业领先的石油和航运分析公司的数据，随着中东地区的流量持续复苏",
           "type": "cause"
         },
         {
-          "text": "根据两家行业领先的石油和航运分析公司的数据，随着中东地区的流量持续复苏",
-          "text_en": "根据两家行业领先的石油和航运分析公司的数据，随着中东地区的流量持续复苏",
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
           "type": "effect"
         }
       ],
@@ -527,18 +553,18 @@
       ]
     },
     {
-      "title": "AI Capex链：①决议结果：欧洲央行加息25个基点，符合预期 → 美国11月进口价格意外上涨，反映出资本品成本...",
-      "title_en": "AI Capex Chain: ①决议结果：欧洲central bankrate hike25个基点，符合expectation → 美国11monthimports价格意外rise，反映出资本品成本...",
+      "title": "AI Capex链：① 07:30 日本11月CPI → 纳指涨超4%，英伟达涨12%，AI领域的一系列利好消息推动科技股领涨",
+      "title_en": "AI Capex Chain: ① 07:30 day本11monthCPI → Nasdaqsurge past4%，Nvidia涨12%，AI领域的一系列利好消息推动科技股领涨",
       "status": "unverified",
       "nodes": [
         {
-          "text": "①决议结果：欧洲央行加息25个基点，符合预期",
-          "text_en": "①决议结果：欧洲central bankrate hike25个基点，符合expectation",
+          "text": "① 07:30 日本11月CPI",
+          "text_en": "① 07:30 day本11monthCPI",
           "type": "cause"
         },
         {
-          "text": "美国11月进口价格意外上涨，反映出资本品成本录得创纪录的月度涨幅，凸显了人工智能（AI）基础设施建设带来的通胀压力",
-          "text_en": "美国11monthimports价格意外rise，反映出资本品成本录得hit纪录的month度gain，凸显了人工智能（AI）基础设施建设带来的inflation压力",
+          "text": "纳指涨超4%，英伟达涨12%，AI领域的一系列利好消息推动科技股领涨；国际油价收涨4%；比特币强劲反弹、一度涨超6%",
+          "text_en": "Nasdaqsurge past4%，Nvidia涨12%，AI领域的一系列利好消息推动科技股领涨；international油价close up4%；Bitcoin强劲反弹、一度surge past6%",
           "type": "effect"
         }
       ],
@@ -564,24 +590,14 @@
       ]
     },
     {
-      "title": "央行政策链：“新美联储通讯社”Nick Timiraos... → 巴西央行将明年的经济增长预期下调了一半，因为...",
-      "title_en": "Central Bank Policy Chain: “新the Fed通讯社”Nick Timiraos... → 巴西central bank将明year的经济growthexpectation下调了一半，因为...",
+      "title": "央行政策链：周四（12月17日）欧市尾盘，英国10年期国... → 英国央行货币政策委员会（MPC）成员Mann：担忧企业在2027年修复利润率及物价走高",
+      "title_en": "Central Bank Policy Chain: 周四（12month17day）欧市尾盘，英国10year期国... → 英国central bank货币政策委员会（MPC）成员Mann：担忧企业在2027year修复profit率及物价走高",
       "status": "unverified",
       "nodes": [
         {
-          "text": "“新美联储通讯社”Nick Timiraos：昨天主持人与美联储负责监管事务的副主席米基·鲍曼有一段值得关注的对话",
-          "text_en": "“新the Fed通讯社”Nick Timiraos：昨天主持人与the Fed负责监管事务的副主席米基·鲍曼有一段值得关注的dialogue",
-          "type": "cause"
-        },
-        {
-          "text": "加密货币相关公司股价上涨，跟随比特币在连续四天的抛售后出现的反弹走势",
-          "text_en": "加密货币相关公司股价rise，跟随Bitcoin在连续四天的抛售后出现的反弹走势",
-          "type": "intermediate"
-        },
-        {
           "text": "周四（12月17日）欧市尾盘，英国10年期国债收益率涨6.9个基点，报5.046%",
           "text_en": "周四（12month17day）欧市尾盘，英国10year期government bondsyield涨6.9个基点，reported5.046%",
-          "type": "intermediate"
+          "type": "cause"
         },
         {
           "text": "周四（12月17日）欧市尾盘，德国10年期国债收益率涨9.2个基点，报3.195%",
@@ -591,6 +607,16 @@
         {
           "text": "巴西央行将明年的经济增长预期下调了一半，因为经济放缓幅度超出预期，这增强了下调两位数利率的理由，尽管持续的通胀使得降息空间微乎其微",
           "text_en": "巴西central bank将明year的经济growthexpectation下调了一半，因为经济放缓幅度超出expectation，这增强了下调两位数interest rate的理由，尽管持续的inflation使得rate cut空间微乎其微",
+          "type": "intermediate"
+        },
+        {
+          "text": "美国总统特朗普重申美联储应降低利率：我们应该拥有最低的利率",
+          "text_en": "US President Trump重申the Fed应降低interest rate：我们应该拥有最低的interest rate",
+          "type": "intermediate"
+        },
+        {
+          "text": "英国央行货币政策委员会（MPC）成员Mann：担忧企业在2027年修复利润率及物价走高",
+          "text_en": "英国central bank货币政策委员会（MPC）成员Mann：担忧企业在2027year修复profit率及物价走高",
           "type": "effect"
         }
       ],
@@ -614,12 +640,49 @@
           "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
         }
       ]
+    },
+    {
+      "title": "能源链：周四（12月17日），纳斯达克100 ETF... → 相关资产变动",
+      "title_en": "Energy Chain: 周四（12month17day），纳斯达克100 ETF... → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "周四（12月17日），纳斯达克100 ETF收涨4.45%，标普500 ETF涨3.3%",
+          "text_en": "周四（12month17day），纳斯达克100 ETFclose up4.45%，S&P 500 ETF涨3.3%",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "霍尔木兹海峡",
+          "term_en": "Strait of Hormuz",
+          "explain": "全球约20%的石油运输必经之路。谁控制了这里，就掐住了全球能源的咽喉。",
+          "explain_en": "About 20% of global oil transport passes through here. Whoever controls it holds the world's energy throat."
+        },
+        {
+          "term": "超级油轮（VLCC）",
+          "term_en": "VLCC (Very Large Crude Carrier)",
+          "explain": "能装200万桶原油的巨型油轮。VLCC运费飙升=供应受阻的先行指标。",
+          "explain_en": "Giant tanker carrying 2M barrels. VLCC freight surge = leading indicator of supply disruption."
+        },
+        {
+          "term": "OPEC+",
+          "term_en": "OPEC+",
+          "explain": "石油输出国组织及其盟友，控制全球约40%原油产量。减产=涨价，增产=跌价。",
+          "explain_en": "Oil producers' alliance controlling ~40% of global supply. Cut = price up, increase = price down."
+        }
+      ]
     }
   ],
   "verifications": [
     {
-      "title": "地缘链：据知情人士透露，在最新预测指出伊朗战争带来的... → 根据两家行业领先的石油和航运分析公司的数据能否持续？",
-      "title_en": "Can 'Geopolitical Chain: 据知情人士透露，在最新预测指出伊朗战争带来的... → 根据两家行业领先的石油和航运分析公司的数据' sustain?",
+      "title": "地缘链：根据两家行业领先的石油和航运分析公司的数据 → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: 根据两家行业领先的石油和航运分析公司的数据 → Asset price change' sustain?",
       "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
       "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
       "vars": [
@@ -636,8 +699,8 @@
       ]
     },
     {
-      "title": "AI Capex链：①决议结果：欧洲央行加息25个基点，符合预期 → 美国11月进口价格意外上涨，反映出资本品成本...能否持续？",
-      "title_en": "Can 'AI Capex Chain: ①决议结果：欧洲central bankrate hike25个基点，符合expectation → 美国11monthimports价格意外rise，反映出资本品成本...' sustain?",
+      "title": "AI Capex链：① 07:30 日本11月CPI → 纳指涨超4%，英伟达涨12%，AI领域的一系列利好消息推动科技股领涨能否持续？",
+      "title_en": "Can 'AI Capex Chain: ① 07:30 day本11monthCPI → Nasdaqsurge past4%，Nvidia涨12%，AI领域的一系列利好消息推动科技股领涨' sustain?",
       "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
       "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
       "vars": [
@@ -654,8 +717,8 @@
       ]
     },
     {
-      "title": "央行政策链：“新美联储通讯社”Nick Timiraos... → 巴西央行将明年的经济增长预期下调了一半，因为...能否持续？",
-      "title_en": "Can 'Central Bank Policy Chain: “新the Fed通讯社”Nick Timiraos... → 巴西central bank将明year的经济growthexpectation下调了一半，因为...' sustain?",
+      "title": "央行政策链：周四（12月17日）欧市尾盘，英国10年期国... → 英国央行货币政策委员会（MPC）成员Mann：担忧企业在2027年修复利润率及物价走高能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 周四（12month17day）欧市尾盘，英国10year期国... → 英国central bank货币政策委员会（MPC）成员Mann：担忧企业在2027year修复profit率及物价走高' sustain?",
       "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
       "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
       "vars": [
@@ -669,6 +732,24 @@
         "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
         "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
         "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    },
+    {
+      "title": "能源链：周四（12月17日），纳斯达克100 ETF... → 相关资产变动能否持续？",
+      "title_en": "Can 'Energy Chain: 周四（12month17day），纳斯达克100 ETF... → Asset price change' sustain?",
+      "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
+      "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
+      "vars": [
+        "布伦特原油日内波动：单日涨幅超3%=市场开始定价封锁风险",
+        "VLCC运费指数（BDTI）：超级油轮运费飙升=船东要求额外风险补偿",
+        "后续军事行动：若出现第二次袭击，局势将质变",
+        "战略石油储备动向：若启动储备释放，说明官方认为风险可控度下降"
+      ],
+      "vars_en": [
+        "Brent intraday volatility: single-day move >3% = market pricing blockade risk",
+        "BDTI (VLCC freight index): surging rates = owners demanding risk premium",
+        "Follow-up military actions: second incident = qualitative escalation",
+        "SPR movements: if reserve release activated, officials see risk declining"
       ]
     }
   ],
