@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-20",
+  "weekday": "星期日",
+  "weekday_en": "Sunday",
+  "crawl_time": "约19:35（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "7条核心要闻 / 5条因果链 / 98条原始抓取",
+  "stats": [],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，著名经济学家付鹏认为，许多投资者既希望美联储降息、推高估值，又希望AI应用落地、带动盈利增长。",
+      "event_en": "12month19day，在华尔街见闻和中欧international商学院联合主办的「Alpha峰会」上，著名经济学家付鹏认为，许多投资者既希望the Fedrate cut、推高估值，又希望AI应用落地、带动盈利growth。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
+      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit"
+    },
+    {
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，广发证券首席策略分析师刘晨明表示，尽管市场已下跌五六个月，但他对未来一个季度内的短期行情偏乐观...",
+      "event_en": "12month19day，在华尔街见闻和中欧international商学院联合主办的「Alpha峰会」上，广发证券首席策略分析师刘晨明表示，尽管市场已fall五六个month，但他对未来一个quarter内的短期行情偏乐观...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ],
+      "event": "伊朗伊斯兰革命卫队海军19日发表声明说，两艘“违规”油轮当天在霍尔木兹海峡未经许可的航线上触雷并起火。",
+      "event_en": "伊朗伊斯兰革命卫队海军19day发表statement说，两艘“违规”油轮当天在Strait of Hormuz未经许可的航线上触雷并起火。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "当地时间12月18日，美国民主党籍参议员沙欣发布声明称，当天，美国政府批准向以色列出售价值约60亿美元的武器装备。",
+      "event_en": "当地时间12month18day，美国民主党籍参议员沙欣发布statement称，当天，美国政府批准向以色列出售价值约60亿USD的武器装备。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "美国国务院18日称，居住在美国但没有获得永久居民身份的索马里难民可能会被驱逐出境。",
+      "event_en": "美国国务院18day称，居住在美国但没有获得永久居民身份的索马里难民可能会被驱逐出境。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "Anthropic联合创始人萨姆·麦坎德利什在社交平台上发帖称：“我们正在扩大对使用 Claude 开展 AI 研究的安全保障措施。",
+      "event_en": "Anthropic联合hit始人萨姆·麦坎德利什在社交平台上发帖称：“我们正在expanded对使用 Claude 开展 AI 研究的安全保障措施。",
+      "assets": "Anthropic",
+      "assets_en": "Anthropic",
+      "dir": "neutral",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexC...",
+      "event_en": "纳斯达克公布纳斯达克100indexyear度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入index，Alnylam Pharmaceuticals、CoreWeave、DexC...",
+      "assets": "Anthropic",
+      "assets_en": "Anthropic",
+      "dir": "neutral",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，著名经济学家付鹏认为，许多投资者既希望美联储降息、推高估值，又希望AI应用落地、带动盈利增长。",
+      "event_en": "12month19day，在华尔街见闻和中欧international商学院联合主办的「Alpha峰会」上，著名经济学家付鹏认为，许多投资者既希望the Fedrate cut、推高估值，又希望AI应用落地、带动盈利growth。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "央行鸽派信号 → 降息预期升温 → 流动性预期改善 → 风险资产受益",
+      "logic_en": "Central bank dovish signal → rate cut expectations rise → liquidity expectations improve → risk assets benefit",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
+    },
+    {
+      "event": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，广发证券首席策略分析师刘晨明表示，尽管市场已下跌五六个月，但他对未来一个季度内的短期行情偏乐观...",
+      "event_en": "12month19day，在华尔街见闻和中欧international商学院联合主办的「Alpha峰会」上，广发证券首席策略分析师刘晨明表示，尽管市场已fall五六个month，但他对未来一个quarter内的短期行情偏乐观...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "伊朗伊斯兰革命卫队海军19日发表声明说，两艘“违规”油轮当天在霍尔木兹海峡未经许可的航线上触雷并起火。",
+      "event_en": "伊朗伊斯兰革命卫队海军19day发表statement说，两艘“违规”油轮当天在Strait of Hormuz未经许可的航线上触雷并起火。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "event": "当地时间12月18日，美国民主党籍参议员沙欣发布声明称，当天，美国政府批准向以色列出售价值约60亿美元的武器装备。",
+      "event_en": "当地时间12month18day，美国民主党籍参议员沙欣发布statement称，当天，美国政府批准向以色列出售价值约60亿USD的武器装备。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美国国务院18日称，居住在美国但没有获得永久居民身份的索马里难民可能会被驱逐出境。",
+      "event_en": "美国国务院18day称，居住在美国但没有获得永久居民身份的索马里难民可能会被驱逐出境。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "Anthropic联合创始人萨姆·麦坎德利什在社交平台上发帖称：“我们正在扩大对使用 Claude 开展 AI 研究的安全保障措施。",
+      "event_en": "Anthropic联合hit始人萨姆·麦坎德利什在社交平台上发帖称：“我们正在expanded对使用 Claude 开展 AI 研究的安全保障措施。",
+      "assets": "Anthropic",
+      "assets_en": "Anthropic",
+      "dir": "neutral",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexC...",
+      "event_en": "纳斯达克公布纳斯达克100indexyear度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入index，Alnylam Pharmaceuticals、CoreWeave、DexC...",
+      "assets": "Anthropic",
+      "assets_en": "Anthropic",
+      "dir": "neutral",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "地缘链：伊朗伊斯兰革命卫队海军19日发表声明说，两艘... → 相关资产变动",
+      "title_en": "Geopolitical Chain: 伊朗伊斯兰革命卫队海军19day发表statement说，两艘... → Asset price change",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "伊朗伊斯兰革命卫队海军19日发表声明说，两艘“违规”油轮当天在霍尔木兹海峡未经许可的航线上触雷并起火",
+          "text_en": "伊朗伊斯兰革命卫队海军19day发表statement说，两艘“违规”油轮当天在Strait of Hormuz未经许可的航线上触雷并起火",
+          "type": "cause"
+        },
+        {
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
+    {
+      "title": "AI Capex链：12月19日，在华尔街见闻和中欧国际商学院联... → Anthropic联合创始人萨姆·麦坎德利什...",
+      "title_en": "AI Capex Chain: 12month19day，在华尔街见闻和中欧international商学院联... → Anthropic联合hit始人萨姆·麦坎德利什...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上",
+          "text_en": "12month19day，在华尔街见闻和中欧international商学院联合主办的「Alpha峰会」上",
+          "type": "cause"
+        },
+        {
+          "text": "纳斯达克公布纳斯达克100指数年度重组结果",
+          "text_en": "纳斯达克公布纳斯达克100indexyear度重组结果",
+          "type": "intermediate"
+        },
+        {
+          "text": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，著名经济学家付鹏认为",
+          "text_en": "12month19day，在华尔街见闻和中欧international商学院联合主办的「Alpha峰会」上，著名经济学家付鹏认为",
+          "type": "intermediate"
+        },
+        {
+          "text": "Anthropic联合创始人萨姆·麦坎德利什在社交平台上发帖称：“我们正在扩大对使用 Claude 开展 AI 研究的安全保障措施",
+          "text_en": "Anthropic联合hit始人萨姆·麦坎德利什在社交平台上发帖称：“我们正在expanded对使用 Claude 开展 AI 研究的安全保障措施",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：12月19日，在华尔街见闻和中欧国际商学院联... → 相关资产变动",
+      "title_en": "Central Bank Policy Chain: 12month19day，在华尔街见闻和中欧international商学院联... → Asset price change",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上，著名经济学家付鹏把持续的高利率环境比作“蒸桑拿”",
+          "text_en": "12month19day，在华尔街见闻和中欧international商学院联合主办的「Alpha峰会」上，著名经济学家付鹏把持续的高interest rate环境比作“蒸桑拿”",
+          "type": "cause"
+        },
+        {
+          "text": "相关资产上涨",
+          "text_en": "Related assets rise",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "鹰派",
+          "term_en": "Hawkish",
+          "explain": "央行官员倾向于加息、收紧货币政策来压制通胀的态度。",
+          "explain_en": "Central bank officials' tendency to raise rates and tighten policy to suppress inflation."
+        },
+        {
+          "term": "终点利率",
+          "term_en": "Terminal Rate",
+          "explain": "市场预期央行加息到哪个水平就会停。终点利率上移=还要加，下移=快停了。",
+          "explain_en": "The rate level at which the market expects the central bank to stop hiking."
+        },
+        {
+          "term": "国债利差",
+          "term_en": "Bond Spread",
+          "explain": "两个国家国债收益率的差额。利差走阔=市场认为某国债务风险上升。",
+          "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
+        }
+      ]
+    },
+    {
+      "title": "中国市场链：12月19日，在华尔街见闻和中欧国际商学院联... → 相关资产变动",
+      "title_en": "China Market Chain: 12month19day，在华尔街见闻和中欧international商学院联... → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上",
+          "text_en": "12month19day，在华尔街见闻和中欧international商学院联合主办的「Alpha峰会」上",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "自由现金流（FCF）",
+          "term_en": "Free Cash Flow (FCF)",
+          "explain": "赚的钱减去必须花的钱后，真正落袋的现金。FCF为负=花得比赚得多。",
+          "explain_en": "Earnings minus mandatory spending, actual pocketed cash. Negative FCF = spending exceeds earnings."
+        },
+        {
+          "term": "社零（社会消费品零售总额）",
+          "term_en": "Retail Sales",
+          "explain": "老百姓花钱消费的总量，反映内需强弱。升=消费旺，降=消费弱。",
+          "explain_en": "Total consumer spending, reflecting domestic demand strength."
+        },
+        {
+          "term": "北向资金",
+          "term_en": "Northbound Capital",
+          "explain": "通过沪港通/深港通从香港流入A股的资金，被视为外资风向标。",
+          "explain_en": "Capital flowing from HK into A-shares via Stock Connect, seen as foreign capital barometer."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：12月19日，在华尔街见闻和中欧国际商学院联... → 美国国务院18日称，居住在美国但没有获得永久居民身份的索马里难民可能会被驱逐出境",
+      "title_en": "Macro Chain: 12month19day，在华尔街见闻和中欧international商学院联... → 美国国务院18day称，居住在美国但没有获得永久居民身份的索马里难民可能会被驱逐出境",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "12月19日，在华尔街见闻和中欧国际商学院联合主办的「Alpha峰会」上",
+          "text_en": "12month19day，在华尔街见闻和中欧international商学院联合主办的「Alpha峰会」上",
+          "type": "cause"
+        },
+        {
+          "text": "当地时间12月18日，美国民主党籍参议员沙欣发布声明称，当天，美国政府批准向以色列出售价值约60亿美元的武器装备",
+          "text_en": "当地时间12month18day，美国民主党籍参议员沙欣发布statement称，当天，美国政府批准向以色列出售价值约60亿USD的武器装备",
+          "type": "intermediate"
+        },
+        {
+          "text": "美国国务院18日称，居住在美国但没有获得永久居民身份的索马里难民可能会被驱逐出境",
+          "text_en": "美国国务院18day称，居住在美国但没有获得永久居民身份的索马里难民可能会被驱逐出境",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "地缘链：伊朗伊斯兰革命卫队海军19日发表声明说，两艘... → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: 伊朗伊斯兰革命卫队海军19day发表statement说，两艘... → Asset price change' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
+    {
+      "title": "AI Capex链：12月19日，在华尔街见闻和中欧国际商学院联... → Anthropic联合创始人萨姆·麦坎德利什...能否持续？",
+      "title_en": "Can 'AI Capex Chain: 12month19day，在华尔街见闻和中欧international商学院联... → Anthropic联合hit始人萨姆·麦坎德利什...' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "央行政策链：12月19日，在华尔街见闻和中欧国际商学院联... → 相关资产变动能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 12month19day，在华尔街见闻和中欧international商学院联... → Asset price change' sustain?",
+      "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
+      "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
+      "vars": [
+        "10年期国债利差：若走阔至85bp+，市场开始定价财政失控风险",
+        "劳动力成本：工资上涨是核心通胀的最后一英里，若继续走高央行确实会加息",
+        "财政预算案进展：若无法通过可信的财政方案，利差危机风险上升",
+        "传导保护工具使用条件：若被触发，等同于危机信号"
+      ],
+      "vars_en": [
+        "10Y bond spread: widening to 85bp+ = market prices fiscal loss of control",
+        "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
+        "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
+        "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    },
+    {
+      "title": "中国市场链：12月19日，在华尔街见闻和中欧国际商学院联... → 相关资产变动能否持续？",
+      "title_en": "Can 'China Market Chain: 12month19day，在华尔街见闻和中欧international商学院联... → Asset price change' sustain?",
+      "layer1": "中国市场多空因素交织：财报分化、政策预期、资金流向如何演变？",
+      "layer1_en": "China market mixed signals: how will earnings divergence, policy expectations, and capital flows evolve?",
+      "vars": [
+        "北向资金流向：净流入=外资看好，净流出=外资谨慎",
+        "社零/工业增加值数据：若超预期=内需回暖，低于预期=经济承压",
+        "A股成交量：放量上涨=信心恢复，缩量=观望情绪浓",
+        "中概股盘前/盘后走势：财报后市场如何评价盈利质量"
+      ],
+      "vars_en": [
+        "Northbound capital: net inflow = foreign bullish, net outflow = cautious",
+        "Retail sales / industrial output: beat = domestic demand recovering, miss = economy pressured",
+        "A-share volume: high volume + up = confidence recovery, low volume = wait-and-see",
+        "China ADR pre/post-market: how market assesses earnings quality post-report"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "2000年互联网泡沫：Capex暴增先于盈利崩塌（1999-2001年）",
+      "event_en": "Dot-com bubble: Capex surge preceded profit collapse (1999-2001)",
+      "lesson": "当市场为单一公司IPO狂欢时，不要忘记2000年电信公司疯狂铺设光缆、随后盈利无法覆盖投入的教训。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate a single company's IPO, remember the 2000 telecom companies frantically laying fiber, then profits failing to cover investment. Massive funding does not equal profitability validation.",
+      "diff": "2000年铺设的光缆后来确实被用了，只是用了5-10年才回本。AI基础设施的变现周期可能更短，且这次有真实的B端付费需求在支撑，不像当年很多流量是免费的。",
+      "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
+    },
+    {
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+    },
+    {
+      "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
+      "event_en": "2018 US-China trade war chip panic (Q4 2018)",
+      "lesson": "2018年中美贸易战期间，芯片股集体暴跌后迎来2019-2021年超级周期。恐慌往往是长期机会的起点，但需区分恐慌性杀跌和基本面恶化。",
+      "lesson_en": "During the 2018 US-China trade war, chip stocks collectively plunged then entered the 2019-2021 super cycle. Panic often marks long-term opportunity, but distinguish panic selling from fundamental deterioration.",
+      "diff": "2018年的恐慌由关税驱动，今天如果是AI芯片分化，则需关注国产替代的真实进展和盈利能力，不仅仅是情绪。",
+      "diff_en": "2018's panic was tariff-driven; if today's AI chip divergence, watch domestic substitution progress and profitability, not just sentiment."
+    }
+  ]
+}
