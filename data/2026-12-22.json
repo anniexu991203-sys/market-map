@@ -2,55 +2,63 @@
   "date": "2026-12-22",
   "weekday": "星期二",
   "weekday_en": "Tuesday",
-  "crawl_time": "约16:29（北京时间）",
+  "crawl_time": "约23:12（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
-  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "filter_result": "10条核心要闻 / 4条因果链 / 99条原始抓取",
   "stats": [
     {
-      "label": "英伟达",
-      "label_en": "Nvidia",
-      "value": "2.4%",
-      "change": "美股盘初，英伟达涨2.4%，谷歌A涨4.2%，SK海力士、阿斯麦ADR、Anthropic至多跌5.3%。\n\nAnthr",
-      "change_en": "美股盘初，Nvidia涨2.4%，GoogleA涨4.2%，SK海力士、阿斯麦ADR、Anthropic至多跌5.3%。\n\nAnthr",
+      "label": "30指数收",
+      "label_en": "30index收",
+      "value": "1.26%",
+      "change": "德国DAX 30指数收涨1.26%，报25786.97点。\n\n法国CAC 40指数收涨0.82%，报8221.56点。\n",
+      "change_en": "德国DAX 30indexclose up1.26%，reported25786.97点。\n\n法国CAC 40indexclose up0.82%，reported8221.56点。\n",
       "dir": "split"
     },
     {
-      "label": "日经225指数收",
-      "label_en": "day经225index收",
-      "value": "1.7%",
-      "change": "韩国2008年来首次启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF。\n\n报道：三星将投资至少20万亿韩元建设HBM",
-      "change_en": "韩国2008year来first time启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF。\n\nreported道：三星将投资至少20trillionKRW建设HBM",
-      "dir": "up"
-    },
-    {
-      "label": "半导体指数",
-      "label_en": "semiconductorsindex",
-      "value": "2.5%",
-      "change": "Anthropic跌幅扩大至10%，结束之前连续六个交易日上涨的趋势，创11月24日以来最大盘中跌幅，该公司股票开始被纳",
-      "change_en": "Anthropiclossexpanded至10%，结束之前连续六个交易dayrise的趋势，hit11month24day以来最大盘中loss，该公司股票开始被纳",
-      "dir": "split"
-    },
-    {
-      "label": "LPG",
-      "label_en": "LPG",
-      "value": "1.67%",
-      "change": "内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。\n\n玉米淀粉夜盘收平，",
-      "change_en": "内盘futures夜市多数close down，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。\n\n玉米淀粉夜盘收平，",
-      "dir": "split"
-    },
-    {
-      "label": "网络股指数ETF",
-      "label_en": "网络股indexETF",
-      "value": "1.4%",
-      "change": "网络股指数ETF涨1.4%，在美股盘初领跑行业ETF，全球科技股指数ETF、可选消费ETF、科技行业ETF至多涨0.8%",
-      "change_en": "网络股indexETF涨1.4%，在美股盘初领跑行业ETF，全球科技股indexETF、可选消费ETF、科技行业ETF至多涨0.8%",
+      "label": "现货黄金",
+      "label_en": "现货gold",
+      "value": "1.06%",
+      "change": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3",
+      "change_en": "周一（12month21day）纽约尾盘，现货gold跌1.06%，reported3619.04USD/盎司，整体持续走低、北京时间09:00曾涨至3",
       "dir": "split"
     }
   ],
   "events": [
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "摩根士丹利的迈克·威尔逊（Mike Wilson）表示，他对美股非常看涨，认为近期的暴跌为2027年的强劲反弹扫清了障碍。",
+      "event_en": "摩根士丹利的迈克·威尔逊（Mike Wilson）表示，他对美股非常看涨，认为近期的plunge为2027year的强劲反弹扫清了障碍。",
+      "assets": "标普500 / 半导体板块",
+      "assets_en": "S&P 500 / Semiconductors",
+      "dir": "split",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "美国现货交易所交易基金(ETF)推出近三年后，比特币正迈向近20年交易历史上首次连续两年下跌。",
+      "event_en": "美国现货交易所交易基金(ETF)推出近三year后，Bitcoin正迈向近20year交易历史上first time连续两yearfall。",
+      "assets": "比特币",
+      "assets_en": "Bitcoin",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
     {
       "tags": [
         {
@@ -80,28 +88,23 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
         },
         {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ],
-      "event": "美股盘初，英伟达涨2.4%，谷歌A涨4.2%，SK海力士、阿斯麦ADR、Anthropic至多跌5.3%。",
-      "event_en": "美股盘初，Nvidia涨2.4%，GoogleA涨4.2%，SK海力士、阿斯麦ADR、Anthropic至多跌5.3%。",
-      "assets": "美元指数 / 英伟达 / 阿里巴巴 / Anthropic",
-      "assets_en": "USD Index / Nvidia / Alibaba / Anthropic",
+      "event": "周一（12月21日）纽约尾盘，美国10年期国债收益率涨3.83个基点，报5.0135%。",
+      "event_en": "周一（12month21day）纽约尾盘，美国10year期government bondsyield涨3.83个基点，reported5.0135%。",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
       "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
     },
     {
       "tags": [
@@ -114,27 +117,6 @@
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
-        }
-      ],
-      "event": "欧洲车企斯泰兰蒂斯Stellantis NV集团正式宣布退出2027年国际消费类电子产品展览会（CES），此举是首席执行官安东尼奥·菲洛萨（Antonio Filosa）为遏制成本飙升而采取的激...",
-      "event_en": "欧洲车企斯泰兰蒂斯Stellantis NV集团正式宣布退出2027yearinternational消费类电子产品展览会（CES），此举是首席执行官安东尼奥·菲洛萨（Antonio Filosa）为遏制成本surge而采取的激...",
-      "assets": "芯片板块",
-      "assets_en": "Chips",
-      "dir": "up",
-      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
-      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges"
-    },
-    {
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
         },
         {
           "type": "china",
@@ -142,10 +124,10 @@
           "text_en": "China"
         }
       ],
-      "event": "韩国2008年来首次启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF。",
-      "event_en": "韩国2008year来first time启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF。",
-      "assets": "A股/沪指 / 美元指数 / 英伟达 / OpenAI / 韩元",
-      "assets_en": "A-shares/Shanghai Composite / USD Index / Nvidia / OpenAI / KRW",
+      "event": "美国银行表示，与往年不同，2027年可能预示着一个“广泛不确定且由宏观数据驱动的市场”，因此“不确定的氛围”很可能会弥漫在即将于1月举行的商业地产融资协会（CREFC）大会上。",
+      "event_en": "美国silver行表示，与往year不同，2027year可能预示着一个“广泛不确定且由宏观数据驱动的市场”，因此“不确定的氛围”很可能会弥漫在即将于1monthheld的商业地产funding协会（CREFC）大会上。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "up",
       "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
       "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
@@ -153,39 +135,18 @@
     {
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        }
-      ],
-      "event": "Anthropic跌幅扩大至10%，结束之前连续六个交易日上涨的趋势，创11月24日以来最大盘中跌幅，该公司股票开始被纳入纳斯达克100指数。",
-      "event_en": "Anthropiclossexpanded至10%，结束之前连续六个交易dayrise的趋势，hit11month24day以来最大盘中loss，该公司股票开始被纳入纳斯达克100index。",
-      "assets": "标普500 / 半导体板块 / Anthropic",
-      "assets_en": "S&P 500 / Semiconductors / Anthropic",
-      "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
-    },
-    {
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
         }
       ],
-      "event": "花旗集团策略师Scott Chronert表示，他已将科技股评级上调至“超配”，这是六个月来的首次，并特别强调了半导体板块的“估值压缩”现象。",
-      "event_en": "花旗集团策略师Scott Chronert表示，他已将科技股评级上调至“超配”，这是六个month来的first time，并特别强调了semiconductorssector的“估值compression”现象。",
-      "assets": "半导体板块",
-      "assets_en": "Semiconductors",
-      "dir": "neutral",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+      "event": "新西兰联储主席布雷曼（Anna Breman）表示，上周跌至十七年新低的纽元，正让央行对抗通胀的工作变得复杂。",
+      "event_en": "新西兰联储主席布雷曼（Anna Breman）表示，上周跌至十七yearnew low的纽yuan，正让central bank对抗inflation的工作变得复杂。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
     },
     {
       "tags": [
@@ -195,13 +156,13 @@
           "text_en": "Macro"
         }
       ],
-      "event": "内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，PVC、铁矿石至多收涨0.16%，燃油涨0.41%，豆二涨1%，豆粕涨1.23%。",
-      "event_en": "内盘futures夜市多数close down，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，PVC、铁矿石至多close up0.16%，燃油涨0.41%，豆二涨1%，豆粕涨1.23%。",
-      "assets": "铁矿石",
-      "assets_en": "Iron Ore",
+      "event": "德国DAX 30指数收涨1.26%，报25786.97点。",
+      "event_en": "德国DAX 30indexclose up1.26%，reported25786.97点。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+      "logic": "IPO事件 → 市场资金流向/行业估值锚定 → 相关板块联动",
+      "logic_en": "IPO event → capital flows / sector valuation anchoring → related sectors correlate"
     },
     {
       "tags": [
@@ -209,55 +170,92 @@
           "type": "ai",
           "text": "AI",
           "text_en": "AI"
-        }
-      ],
-      "event": "网络股指数ETF涨1.4%，在美股盘初领跑行业ETF，全球科技股指数ETF、可选消费ETF、科技行业ETF至多涨0.8%，半导体ETF跌0.5%。",
-      "event_en": "网络股indexETF涨1.4%，在美股盘初领跑行业ETF，全球科技股indexETF、可选消费ETF、科技行业ETF至多涨0.8%，semiconductorsETF跌0.5%。",
-      "assets": "标普500 / 半导体板块",
-      "assets_en": "S&P 500 / Semiconductors",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
-    },
-    {
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        }
-      ],
-      "event": "Strategy Inc.披露进一步买入比特币，此前一天，执行董事长Michael Saylor称，强制要求比特币的持有者采用新的安全措施来防范量子计算的威胁，将弊大于利。",
-      "event_en": "Strategy Inc.披露进一步买入Bitcoin，此前一天，执行董事长Michael Saylor称，强制要求Bitcoin的持有者采用新的安全措施来防范量子计算的威胁，将弊大于利。",
-      "assets": "美元指数 / 比特币",
-      "assets_en": "USD Index / Bitcoin",
-      "dir": "down",
-      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
-      "logic_en": "Negative event → market expectations worsen → asset prices fall"
-    },
-    {
-      "tags": [
+        },
         {
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
         },
         {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ],
-      "event": "欧洲央行决策官员佩雷拉周一表示，尽管能源价格上涨导致通胀升幅超过预期，但尚未出现显著的第二轮效应，相关影响仍处于可控范围。",
-      "event_en": "欧洲central bank决策官员佩雷拉周一表示，尽管energy价格rise导致inflation升幅超过expectation，但尚未出现显著的第二轮效应，相关影响仍处于可控范围。",
-      "assets": "欧元",
-      "assets_en": "EUR",
+      "event": "① 08:30 澳洲联储发布12月货币政策会议的纪要文件；",
+      "event_en": "① 08:30 澳洲联储发布12month货币政策会议的纪要文件；",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周一（12月21日）欧市尾盘，德国10年期国债收益率涨2.6个基点，报3.201%，日内交投于3.173%-3.216%区间。",
+      "event_en": "周一（12month21day）欧市尾盘，德国10year期government bondsyield涨2.6个基点，reported3.201%，day内交投于3.173%-3.216%区间。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3690.15美元刷新日高。",
+      "event_en": "周一（12month21day）纽约尾盘，现货gold跌1.06%，reported3619.04USD/盎司，整体持续走低、北京时间09:00曾涨至3690.15USD刷新day高。",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
     }
   ],
   "four_column_table": [
+    {
+      "event": "摩根士丹利的迈克·威尔逊（Mike Wilson）表示，他对美股非常看涨，认为近期的暴跌为2027年的强劲反弹扫清了障碍。",
+      "event_en": "摩根士丹利的迈克·威尔逊（Mike Wilson）表示，他对美股非常看涨，认为近期的plunge为2027year的强劲反弹扫清了障碍。",
+      "assets": "标普500 / 半导体板块",
+      "assets_en": "S&P 500 / Semiconductors",
+      "dir": "split",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "美国现货交易所交易基金(ETF)推出近三年后，比特币正迈向近20年交易历史上首次连续两年下跌。",
+      "event_en": "美国现货交易所交易基金(ETF)推出近三year后，Bitcoin正迈向近20year交易历史上first time连续两yearfall。",
+      "assets": "比特币",
+      "assets_en": "Bitcoin",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
     {
       "event": "摩根士丹利在一份研究报告中表示，随着人工智能（AI）主导的投资扩大了全球需求，美联储将继续其加息周期，这打破了当前与2018年宏观经济放缓的相似性预期。",
       "event_en": "摩根士丹利在一份研究reported告中表示，随着人工智能（AI）主导的投资expanded了全球需求，the Fed将继续其rate hike周期，这打破了当前与2018year宏观经济放缓的相似性expectation。",
@@ -285,39 +283,34 @@
       ]
     },
     {
-      "event": "美股盘初，英伟达涨2.4%，谷歌A涨4.2%，SK海力士、阿斯麦ADR、Anthropic至多跌5.3%。",
-      "event_en": "美股盘初，Nvidia涨2.4%，GoogleA涨4.2%，SK海力士、阿斯麦ADR、Anthropic至多跌5.3%。",
-      "assets": "美元指数 / 英伟达 / 阿里巴巴 / Anthropic",
-      "assets_en": "USD Index / Nvidia / Alibaba / Anthropic",
+      "event": "周一（12月21日）纽约尾盘，美国10年期国债收益率涨3.83个基点，报5.0135%。",
+      "event_en": "周一（12month21day）纽约尾盘，美国10year期government bondsyield涨3.83个基点，reported5.0135%。",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
       "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
         },
         {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     },
     {
-      "event": "欧洲车企斯泰兰蒂斯Stellantis NV集团正式宣布退出2027年国际消费类电子产品展览会（CES），此举是首席执行官安东尼奥·菲洛萨（Antonio Filosa）为遏制成本飙升而采取的激...",
-      "event_en": "欧洲车企斯泰兰蒂斯Stellantis NV集团正式宣布退出2027yearinternational消费类电子产品展览会（CES），此举是首席执行官安东尼奥·菲洛萨（Antonio Filosa）为遏制成本surge而采取的激...",
-      "assets": "芯片板块",
-      "assets_en": "Chips",
+      "event": "美国银行表示，与往年不同，2027年可能预示着一个“广泛不确定且由宏观数据驱动的市场”，因此“不确定的氛围”很可能会弥漫在即将于1月举行的商业地产融资协会（CREFC）大会上。",
+      "event_en": "美国silver行表示，与往year不同，2027year可能预示着一个“广泛不确定且由宏观数据驱动的市场”，因此“不确定的氛围”很可能会弥漫在即将于1monthheld的商业地产funding协会（CREFC）大会上。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "up",
-      "logic": "AI公司财报 → Capex/收入验证 → 盈利可持续性评估 → 股价分化",
-      "logic_en": "AI company earnings → Capex/revenue validation → profitability sustainability assessment → stock price diverges",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
       "tags": [
         {
           "type": "ai",
@@ -328,27 +321,6 @@
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "韩国2008年来首次启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF。",
-      "event_en": "韩国2008year来first time启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF。",
-      "assets": "A股/沪指 / 美元指数 / 英伟达 / OpenAI / 韩元",
-      "assets_en": "A-shares/Shanghai Composite / USD Index / Nvidia / OpenAI / KRW",
-      "dir": "up",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        },
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
         },
         {
           "type": "china",
@@ -358,29 +330,45 @@
       ]
     },
     {
-      "event": "Anthropic跌幅扩大至10%，结束之前连续六个交易日上涨的趋势，创11月24日以来最大盘中跌幅，该公司股票开始被纳入纳斯达克100指数。",
-      "event_en": "Anthropiclossexpanded至10%，结束之前连续六个交易dayrise的趋势，hit11month24day以来最大盘中loss，该公司股票开始被纳入纳斯达克100index。",
-      "assets": "标普500 / 半导体板块 / Anthropic",
-      "assets_en": "S&P 500 / Semiconductors / Anthropic",
+      "event": "新西兰联储主席布雷曼（Anna Breman）表示，上周跌至十七年新低的纽元，正让央行对抗通胀的工作变得复杂。",
+      "event_en": "新西兰联储主席布雷曼（Anna Breman）表示，上周跌至十七yearnew low的纽yuan，正让central bank对抗inflation的工作变得复杂。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
         }
       ]
     },
     {
-      "event": "花旗集团策略师Scott Chronert表示，他已将科技股评级上调至“超配”，这是六个月来的首次，并特别强调了半导体板块的“估值压缩”现象。",
-      "event_en": "花旗集团策略师Scott Chronert表示，他已将科技股评级上调至“超配”，这是六个month来的first time，并特别强调了semiconductorssector的“估值compression”现象。",
-      "assets": "半导体板块",
-      "assets_en": "Semiconductors",
+      "event": "德国DAX 30指数收涨1.26%，报25786.97点。",
+      "event_en": "德国DAX 30indexclose up1.26%，reported25786.97点。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "IPO事件 → 市场资金流向/行业估值锚定 → 相关板块联动",
+      "logic_en": "IPO event → capital flows / sector valuation anchoring → related sectors correlate",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "① 08:30 澳洲联储发布12月货币政策会议的纪要文件；",
+      "event_en": "① 08:30 澳洲联储发布12month货币政策会议的纪要文件；",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "neutral",
-      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
       "tags": [
         {
           "type": "ai",
@@ -391,14 +379,35 @@
           "type": "central-bank",
           "text": "央行",
           "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     },
     {
-      "event": "内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，PVC、铁矿石至多收涨0.16%，燃油涨0.41%，豆二涨1%，豆粕涨1.23%。",
-      "event_en": "内盘futures夜市多数close down，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%。 玉米淀粉夜盘收平，PVC、铁矿石至多close up0.16%，燃油涨0.41%，豆二涨1%，豆粕涨1.23%。",
-      "assets": "铁矿石",
-      "assets_en": "Iron Ore",
+      "event": "周一（12月21日）欧市尾盘，德国10年期国债收益率涨2.6个基点，报3.201%，日内交投于3.173%-3.216%区间。",
+      "event_en": "周一（12month21day）欧市尾盘，德国10year期government bondsyield涨2.6个基点，reported3.201%，day内交投于3.173%-3.216%区间。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎司，整体持续走低、北京时间09:00曾涨至3690.15美元刷新日高。",
+      "event_en": "周一（12month21day）纽约尾盘，现货gold跌1.06%，reported3619.04USD/盎司，整体持续走低、北京时间09:00曾涨至3690.15USD刷新day高。",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
@@ -409,90 +418,64 @@
           "text_en": "Macro"
         }
       ]
-    },
-    {
-      "event": "网络股指数ETF涨1.4%，在美股盘初领跑行业ETF，全球科技股指数ETF、可选消费ETF、科技行业ETF至多涨0.8%，半导体ETF跌0.5%。",
-      "event_en": "网络股indexETF涨1.4%，在美股盘初领跑行业ETF，全球科技股indexETF、可选消费ETF、科技行业ETF至多涨0.8%，semiconductorsETF跌0.5%。",
-      "assets": "标普500 / 半导体板块",
-      "assets_en": "S&P 500 / Semiconductors",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        }
-      ]
-    },
-    {
-      "event": "Strategy Inc.披露进一步买入比特币，此前一天，执行董事长Michael Saylor称，强制要求比特币的持有者采用新的安全措施来防范量子计算的威胁，将弊大于利。",
-      "event_en": "Strategy Inc.披露进一步买入Bitcoin，此前一天，执行董事长Michael Saylor称，强制要求Bitcoin的持有者采用新的安全措施来防范量子计算的威胁，将弊大于利。",
-      "assets": "美元指数 / 比特币",
-      "assets_en": "USD Index / Bitcoin",
-      "dir": "down",
-      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
-      "logic_en": "Negative event → market expectations worsen → asset prices fall",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        }
-      ]
-    },
-    {
-      "event": "欧洲央行决策官员佩雷拉周一表示，尽管能源价格上涨导致通胀升幅超过预期，但尚未出现显著的第二轮效应，相关影响仍处于可控范围。",
-      "event_en": "欧洲central bank决策官员佩雷拉周一表示，尽管energy价格rise导致inflation升幅超过expectation，但尚未出现显著的第二轮效应，相关影响仍处于可控范围。",
-      "assets": "欧元",
-      "assets_en": "EUR",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        },
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        }
-      ]
     }
   ],
   "chains": [
     {
-      "title": "AI Capex链：韩国2008年来首次启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF → 花旗集团策略师Scott Chronert表示",
-      "title_en": "AI Capex Chain: 韩国2008year来first time启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF → 花旗集团策略师Scott Chronert表示",
+      "title": "地缘链：① 08:30 澳洲联储发布12月货币政策会议的纪要文件 → 相关资产变动",
+      "title_en": "Geopolitical Chain: ① 08:30 澳洲联储发布12month货币政策会议的纪要文件 → Asset price change",
       "status": "unverified",
       "nodes": [
         {
-          "text": "韩国2008年来首次启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF",
-          "text_en": "韩国2008year来first time启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF",
+          "text": "① 08:30 澳洲联储发布12月货币政策会议的纪要文件",
+          "text_en": "① 08:30 澳洲联储发布12month货币政策会议的纪要文件",
           "type": "cause"
         },
         {
-          "text": "美股盘初，英伟达涨2.4%，谷歌A涨4.2%，SK海力士、阿斯麦ADR、Anthropic至多跌5.3%",
-          "text_en": "美股盘初，Nvidia涨2.4%，GoogleA涨4.2%，SK海力士、阿斯麦ADR、Anthropic至多跌5.3%",
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
+    {
+      "title": "AI Capex链：摩根士丹利在一份研究报告中表示，随着人工智能... → 美国银行表示，与往年不同，2027年可能预示...",
+      "title_en": "AI Capex Chain: 摩根士丹利在一份研究reported告中表示，随着人工智能... → 美国silver行表示，与往year不同，2027year可能预示...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "摩根士丹利在一份研究报告中表示，随着人工智能（AI）主导的投资扩大了全球需求",
+          "text_en": "摩根士丹利在一份研究reported告中表示，随着人工智能（AI）主导的投资expanded了全球需求",
+          "type": "cause"
+        },
+        {
+          "text": "摩根士丹利的迈克·威尔逊（Mike Wilson）表示，他对美股非常看涨，认为近期的暴跌为2027年的强劲反弹扫清了障碍",
+          "text_en": "摩根士丹利的迈克·威尔逊（Mike Wilson）表示，他对美股非常看涨，认为近期的plunge为2027year的强劲反弹扫清了障碍",
           "type": "intermediate"
         },
         {
-          "text": "欧洲车企斯泰兰蒂斯Stellantis NV集团正式宣布退出2027年国际消费类电子产品展览会...",
-          "text_en": "欧洲车企斯泰兰蒂斯Stellantis NV集团正式宣布退出2027yearinternational消费类电子产品展览会...",
-          "type": "intermediate"
-        },
-        {
-          "text": "Anthropic跌幅扩大至10%，结束之前连续六个交易日上涨的趋势",
-          "text_en": "Anthropiclossexpanded至10%，结束之前连续六个交易dayrise的趋势",
-          "type": "intermediate"
-        },
-        {
-          "text": "花旗集团策略师Scott Chronert表示，他已将科技股评级上调至“超配”，这是六个月来的首次",
-          "text_en": "花旗集团策略师Scott Chronert表示，他已将科技股评级上调至“超配”，这是六个month来的first time",
+          "text": "美国银行表示，与往年不同，2027年可能预示着一个“广泛不确定且由宏观数据驱动的市场”",
+          "text_en": "美国silver行表示，与往year不同，2027year可能预示着一个“广泛不确定且由宏观数据驱动的市场”",
           "type": "effect"
         }
       ],
@@ -518,18 +501,18 @@
       ]
     },
     {
-      "title": "央行政策链：欧洲央行决策官员佩雷拉周一表示，尽管能源价格... → 相关资产变动",
-      "title_en": "Central Bank Policy Chain: 欧洲central bank决策官员佩雷拉周一表示，尽管energy价格... → Asset price change",
-      "status": "consensus",
+      "title": "央行政策链：周一（12月21日）纽约尾盘，美国10年期国债收益率涨3.83个基点，报5.0135% → 新西兰联储主席布雷曼（Anna Breman...",
+      "title_en": "Central Bank Policy Chain: 周一（12month21day）纽约尾盘，美国10year期government bondsyield涨3.83个基点，reported5.0135% → 新西兰联储主席布雷曼（Anna Breman...",
+      "status": "unverified",
       "nodes": [
         {
-          "text": "欧洲央行决策官员佩雷拉周一表示，尽管能源价格上涨导致通胀升幅超过预期，但尚未出现显著的第二轮效应，相关影响仍处于可控范围",
-          "text_en": "欧洲central bank决策官员佩雷拉周一表示，尽管energy价格rise导致inflation升幅超过expectation，但尚未出现显著的第二轮效应，相关影响仍处于可控范围",
+          "text": "周一（12月21日）纽约尾盘，美国10年期国债收益率涨3.83个基点，报5.0135%",
+          "text_en": "周一（12month21day）纽约尾盘，美国10year期government bondsyield涨3.83个基点，reported5.0135%",
           "type": "cause"
         },
         {
-          "text": "资产价格分化",
-          "text_en": "Asset prices diverge",
+          "text": "新西兰联储主席布雷曼（Anna Breman）表示，上周跌至十七年新低的纽元，正让央行对抗通胀的工作变得复杂",
+          "text_en": "新西兰联储主席布雷曼（Anna Breman）表示，上周跌至十七yearnew low的纽yuan，正让central bank对抗inflation的工作变得复杂",
           "type": "effect"
         }
       ],
@@ -555,23 +538,28 @@
       ]
     },
     {
-      "title": "宏观链：Strategy Inc.披露进一步买入比特币 → 内盘期货夜市多数收跌，LPG跌1.67%",
-      "title_en": "Macro Chain: Strategy Inc.披露进一步买入Bitcoin → 内盘futures夜市多数close down，LPG跌1.67%",
-      "status": "consensus",
+      "title": "宏观链：德国DAX 30指数收涨1.26%，报25786.97点 → 周一（12月21日）纽约尾盘，现货黄金跌1....",
+      "title_en": "Macro Chain: 德国DAX 30indexclose up1.26%，reported25786.97点 → 周一（12month21day）纽约尾盘，现货gold跌1....",
+      "status": "unverified",
       "nodes": [
         {
-          "text": "Strategy Inc.披露进一步买入比特币，此前一天，执行董事长Michael Saylor称",
-          "text_en": "Strategy Inc.披露进一步买入Bitcoin，此前一天，执行董事长Michael Saylor称",
+          "text": "德国DAX 30指数收涨1.26%，报25786.97点",
+          "text_en": "德国DAX 30indexclose up1.26%，reported25786.97点",
           "type": "cause"
         },
         {
-          "text": "网络股指数ETF涨1.4%，在美股盘初领跑行业ETF",
-          "text_en": "网络股indexETF涨1.4%，在美股盘初领跑行业ETF",
+          "text": "美国现货交易所交易基金(ETF)推出近三年后，比特币正迈向近20年交易历史上首次连续两年下跌",
+          "text_en": "美国现货交易所交易基金(ETF)推出近三year后，Bitcoin正迈向近20year交易历史上first time连续两yearfall",
           "type": "intermediate"
         },
         {
-          "text": "内盘期货夜市多数收跌，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%",
-          "text_en": "内盘futures夜市多数close down，LPG跌1.67%，焦炭跌1.09%，焦煤跌0.58%，螺纹钢跌0.44%",
+          "text": "周一（12月21日）欧市尾盘，德国10年期国债收益率涨2.6个基点，报3.201%，日内交投于3.173%-3.216%区间",
+          "text_en": "周一（12month21day）欧市尾盘，德国10year期government bondsyield涨2.6个基点，reported3.201%，day内交投于3.173%-3.216%区间",
+          "type": "intermediate"
+        },
+        {
+          "text": "周一（12月21日）纽约尾盘，现货黄金跌1.06%，报3619.04美元/盎司",
+          "text_en": "周一（12month21day）纽约尾盘，现货gold跌1.06%，reported3619.04USD/盎司",
           "type": "effect"
         }
       ],
@@ -599,8 +587,26 @@
   ],
   "verifications": [
     {
-      "title": "AI Capex链：韩国2008年来首次启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF → 花旗集团策略师Scott Chronert表示能否持续？",
-      "title_en": "Can 'AI Capex Chain: 韩国2008year来first time启动稳市基金，酝酿扩容、并考虑清退单一股票杠杆ETF → 花旗集团策略师Scott Chronert表示' sustain?",
+      "title": "地缘链：① 08:30 澳洲联储发布12月货币政策会议的纪要文件 → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: ① 08:30 澳洲联储发布12month货币政策会议的纪要文件 → Asset price change' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
+    {
+      "title": "AI Capex链：摩根士丹利在一份研究报告中表示，随着人工智能... → 美国银行表示，与往年不同，2027年可能预示...能否持续？",
+      "title_en": "Can 'AI Capex Chain: 摩根士丹利在一份研究reported告中表示，随着人工智能... → 美国silver行表示，与往year不同，2027year可能预示...' sustain?",
       "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
       "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
       "vars": [
@@ -617,8 +623,8 @@
       ]
     },
     {
-      "title": "央行政策链：欧洲央行决策官员佩雷拉周一表示，尽管能源价格... → 相关资产变动能否持续？",
-      "title_en": "Can 'Central Bank Policy Chain: 欧洲central bank决策官员佩雷拉周一表示，尽管energy价格... → Asset price change' sustain?",
+      "title": "央行政策链：周一（12月21日）纽约尾盘，美国10年期国债收益率涨3.83个基点，报5.0135% → 新西兰联储主席布雷曼（Anna Breman...能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 周一（12month21day）纽约尾盘，美国10year期government bondsyield涨3.83个基点，reported5.0135% → 新西兰联储主席布雷曼（Anna Breman...' sustain?",
       "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
       "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
       "vars": [
@@ -635,8 +641,8 @@
       ]
     },
     {
-      "title": "宏观链：Strategy Inc.披露进一步买入比特币 → 内盘期货夜市多数收跌，LPG跌1.67%能否持续？",
-      "title_en": "Can 'Macro Chain: Strategy Inc.披露进一步买入Bitcoin → 内盘futures夜市多数close down，LPG跌1.67%' sustain?",
+      "title": "宏观链：德国DAX 30指数收涨1.26%，报25786.97点 → 周一（12月21日）纽约尾盘，现货黄金跌1....能否持续？",
+      "title_en": "Can 'Macro Chain: 德国DAX 30indexclose up1.26%，reported25786.97点 → 周一（12month21day）纽约尾盘，现货gold跌1....' sustain?",
       "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
       "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
       "vars": [
