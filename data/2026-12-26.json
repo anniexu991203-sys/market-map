@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-26",
+  "weekday": "星期六",
+  "weekday_en": "Saturday",
+  "crawl_time": "约16:57（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "stats": [
+    {
+      "label": "合成橡胶",
+      "label_en": "合成橡胶",
+      "value": "3.89%",
+      "change": "内盘期货夜市多数收涨，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，丙烯涨2.32%，低硫燃油、PVC、菜油",
+      "change_en": "内盘futures夜市多数close up，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，propylene涨2.32%，低硫燃油、PVC、菜油",
+      "dir": "split"
+    },
+    {
+      "label": "较当前季度下",
+      "label_en": "较当前quarter下",
+      "value": "51%",
+      "change": "据知情人士透露，部分日本铝买家已同意就1月至3月的船货向一家全球生产商支付每吨125美元的升水（较基准价格上涨），较当前",
+      "change_en": "据知情人士透露，部分day本铝买家已同意就1month至3month的船货向一家全球生产商支付每吨125USD的升水（较基准价格rise），较当前",
+      "dir": "split"
+    }
+  ],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "内盘期货夜市多数收涨，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，丙烯涨2.32%，低硫燃油、PVC、菜油、橡胶、LPG等至多涨1.55%，铁矿石涨1.13%，焦煤涨0.51%...",
+      "event_en": "内盘futures夜市多数close up，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，propylene涨2.32%，低硫燃油、PVC、菜油、橡胶、LPG等至多涨1.55%，铁矿石涨1.13%，焦煤涨0.51%...",
+      "assets": "铁矿石",
+      "assets_en": "Iron Ore",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料供应。",
+      "event_en": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料supply。",
+      "assets": "原油",
+      "assets_en": "Crude Oil",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "夜盘期货开盘，棉花跌超2%，棉纱、烧碱、低硫燃油、沪镍、沪银跌超1%；合成橡胶、沪铜涨超1%。",
+      "event_en": "夜盘futuresopen，棉花drop below2%，棉纱、烧碱、低硫燃油、SHFE Nickel、SHFE Silverdrop below1%；合成橡胶、SHFE Coppersurge past1%。",
+      "assets": "铜",
+      "assets_en": "Copper",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "近日，中国证监会主席吴清带队分别赴中国人民银行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求...",
+      "event_en": "近day，中国证监会主席吴清带队分别赴中国PBOC、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值。",
+      "event_en": "day本国内市场黄瓜价格近期持续走高，hit下有统计以来最高值。",
+      "assets": "日元 / 人民币",
+      "assets_en": "JPY / CNY",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "据知情人士透露，部分日本铝买家已同意就1月至3月的船货向一家全球生产商支付每吨125美元的升水（较基准价格上涨），较当前季度下降51%。",
+      "event_en": "据知情人士透露，部分day本铝买家已同意就1month至3month的船货向一家全球生产商支付每吨125USD的升水（较基准价格rise），较当前quarterdecline51%。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "求是网发文称，近日，美国国会通过《2026年出口管制现代化法案》，以立法形式将近年来持续收紧的芯片出口限制固定下来，并待总统签署后正式生效。",
+      "event_en": "求是网发文称，近day，美国国会通过《2026yearexports管制现代化法案》，以立法形式将近year来持续收紧的chipsexports限制固定下来，并待总统签署后正式生效。",
+      "assets": "半导体板块 / 芯片板块",
+      "assets_en": "Semiconductors / Chips",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "2026年12月25日，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申报发行中的堵点卡点问题和优化措施。",
+      "event_en": "2026year12month25day，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申reported发行中的堵点卡点问题和优化措施。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "12月25日，河南省委经济工作会议召开。会议强调抓好明年经济工作八个方面重点任务，将“聚焦培育和激发内需潜力，大力提振消费、扩大有效投资”放在首位，释放出鲜明的政策信号。会议强调...",
+      "event_en": "12month25day，河南省委经济工作会议召开。会议强调抓好明year经济工作八个方面重点任务，将“聚焦培育和激发domestic demand潜力，大力提振消费、expanded有效投资”放在首位，释放出鲜明的政策信号。会议强调...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月韩国出生人口为24.3万人，同比增加13.9%，规模创2019年以来同期最高，同比增幅为1981年有相关统计以来最高；",
+      "event_en": "韩国国家数据处23day发布的“2026year10month人口动向”资料显示，今year前10个month韩国出生人口为24.3万人，同比增加13.9%，scalehit2019year以来同期最高，同比增幅为1981year有相关统计以来最高；",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "内盘期货夜市多数收涨，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，丙烯涨2.32%，低硫燃油、PVC、菜油、橡胶、LPG等至多涨1.55%，铁矿石涨1.13%，焦煤涨0.51%...",
+      "event_en": "内盘futures夜市多数close up，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，propylene涨2.32%，低硫燃油、PVC、菜油、橡胶、LPG等至多涨1.55%，铁矿石涨1.13%，焦煤涨0.51%...",
+      "assets": "铁矿石",
+      "assets_en": "Iron Ore",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料供应。",
+      "event_en": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料supply。",
+      "assets": "原油",
+      "assets_en": "Crude Oil",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    },
+    {
+      "event": "夜盘期货开盘，棉花跌超2%，棉纱、烧碱、低硫燃油、沪镍、沪银跌超1%；合成橡胶、沪铜涨超1%。",
+      "event_en": "夜盘futuresopen，棉花drop below2%，棉纱、烧碱、低硫燃油、SHFE Nickel、SHFE Silverdrop below1%；合成橡胶、SHFE Coppersurge past1%。",
+      "assets": "铜",
+      "assets_en": "Copper",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "近日，中国证监会主席吴清带队分别赴中国人民银行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求...",
+      "event_en": "近day，中国证监会主席吴清带队分别赴中国PBOC、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值。",
+      "event_en": "day本国内市场黄瓜价格近期持续走高，hit下有统计以来最高值。",
+      "assets": "日元 / 人民币",
+      "assets_en": "JPY / CNY",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "据知情人士透露，部分日本铝买家已同意就1月至3月的船货向一家全球生产商支付每吨125美元的升水（较基准价格上涨），较当前季度下降51%。",
+      "event_en": "据知情人士透露，部分day本铝买家已同意就1month至3month的船货向一家全球生产商支付每吨125USD的升水（较基准价格rise），较当前quarterdecline51%。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "求是网发文称，近日，美国国会通过《2026年出口管制现代化法案》，以立法形式将近年来持续收紧的芯片出口限制固定下来，并待总统签署后正式生效。",
+      "event_en": "求是网发文称，近day，美国国会通过《2026yearexports管制现代化法案》，以立法形式将近year来持续收紧的chipsexports限制固定下来，并待总统签署后正式生效。",
+      "assets": "半导体板块 / 芯片板块",
+      "assets_en": "Semiconductors / Chips",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "2026年12月25日，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申报发行中的堵点卡点问题和优化措施。",
+      "event_en": "2026year12month25day，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申reported发行中的堵点卡点问题和优化措施。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise",
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "12月25日，河南省委经济工作会议召开。会议强调抓好明年经济工作八个方面重点任务，将“聚焦培育和激发内需潜力，大力提振消费、扩大有效投资”放在首位，释放出鲜明的政策信号。会议强调...",
+      "event_en": "12month25day，河南省委经济工作会议召开。会议强调抓好明year经济工作八个方面重点任务，将“聚焦培育和激发domestic demand潜力，大力提振消费、expanded有效投资”放在首位，释放出鲜明的政策信号。会议强调...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月韩国出生人口为24.3万人，同比增加13.9%，规模创2019年以来同期最高，同比增幅为1981年有相关统计以来最高；",
+      "event_en": "韩国国家数据处23day发布的“2026year10month人口动向”资料显示，今year前10个month韩国出生人口为24.3万人，同比增加13.9%，scalehit2019year以来同期最高，同比增幅为1981year有相关统计以来最高；",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "能源链：俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后 → 相关资产变动",
+      "title_en": "Energy Chain: 俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后 → Asset price change",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料供应",
+          "text_en": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料supply",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "霍尔木兹海峡",
+          "term_en": "Strait of Hormuz",
+          "explain": "全球约20%的石油运输必经之路。谁控制了这里，就掐住了全球能源的咽喉。",
+          "explain_en": "About 20% of global oil transport passes through here. Whoever controls it holds the world's energy throat."
+        },
+        {
+          "term": "超级油轮（VLCC）",
+          "term_en": "VLCC (Very Large Crude Carrier)",
+          "explain": "能装200万桶原油的巨型油轮。VLCC运费飙升=供应受阻的先行指标。",
+          "explain_en": "Giant tanker carrying 2M barrels. VLCC freight surge = leading indicator of supply disruption."
+        },
+        {
+          "term": "OPEC+",
+          "term_en": "OPEC+",
+          "explain": "石油输出国组织及其盟友，控制全球约40%原油产量。减产=涨价，增产=跌价。",
+          "explain_en": "Oil producers' alliance controlling ~40% of global supply. Cut = price up, increase = price down."
+        }
+      ]
+    },
+    {
+      "title": "中国市场链：2026年12月25日，国家发展改革委党组成... → 求是网发文称，近日，美国国会通过《2026年...",
+      "title_en": "China Market Chain: 2026year12month25day，国家发展改革委党组成... → 求是网发文称，近day，美国国会通过《2026year...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "2026年12月25日，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作...",
+          "text_en": "2026year12month25day，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作...",
+          "type": "cause"
+        },
+        {
+          "text": "近日，中国证监会主席吴清带队分别赴中国人民银行、国务院国资委、金融监管总局",
+          "text_en": "近day，中国证监会主席吴清带队分别赴中国PBOC、国务院国资委、金融监管总局",
+          "type": "intermediate"
+        },
+        {
+          "text": "求是网发文称，近日，美国国会通过《2026年出口管制现代化法案》，以立法形式将近年来持续收紧的芯片出口限制固定下来，并待总统签署后正式生效",
+          "text_en": "求是网发文称，近day，美国国会通过《2026yearexports管制现代化法案》，以立法形式将近year来持续收紧的chipsexports限制固定下来，并待总统签署后正式生效",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "自由现金流（FCF）",
+          "term_en": "Free Cash Flow (FCF)",
+          "explain": "赚的钱减去必须花的钱后，真正落袋的现金。FCF为负=花得比赚得多。",
+          "explain_en": "Earnings minus mandatory spending, actual pocketed cash. Negative FCF = spending exceeds earnings."
+        },
+        {
+          "term": "社零（社会消费品零售总额）",
+          "term_en": "Retail Sales",
+          "explain": "老百姓花钱消费的总量，反映内需强弱。升=消费旺，降=消费弱。",
+          "explain_en": "Total consumer spending, reflecting domestic demand strength."
+        },
+        {
+          "term": "北向资金",
+          "term_en": "Northbound Capital",
+          "explain": "通过沪港通/深港通从香港流入A股的资金，被视为外资风向标。",
+          "explain_en": "Capital flowing from HK into A-shares via Stock Connect, seen as foreign capital barometer."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值 → 韩国国家数据处23日发布的“2026年10月...",
+      "title_en": "Macro Chain: day本国内市场黄瓜价格近期持续走高，hit下有统计以来最高值 → 韩国国家数据处23day发布的“2026year10month...",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值",
+          "text_en": "day本国内市场黄瓜价格近期持续走高，hit下有统计以来最高值",
+          "type": "cause"
+        },
+        {
+          "text": "夜盘期货开盘，棉花跌超2%，棉纱、烧碱、低硫燃油、沪镍、沪银跌超1%；合成橡胶、沪铜涨超1%",
+          "text_en": "夜盘futuresopen，棉花drop below2%，棉纱、烧碱、低硫燃油、SHFE Nickel、SHFE Silverdrop below1%；合成橡胶、SHFE Coppersurge past1%",
+          "type": "intermediate"
+        },
+        {
+          "text": "据知情人士透露，部分日本铝买家已同意就1月至3月的船货向一家全球生产商支付每吨125美元的升水（较基准价格上涨），较当前季度下降51%",
+          "text_en": "据知情人士透露，部分day本铝买家已同意就1month至3month的船货向一家全球生产商支付每吨125USD的升水（较基准价格rise），较当前quarterdecline51%",
+          "type": "intermediate"
+        },
+        {
+          "text": "内盘期货夜市多数收涨，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，丙烯涨2.32%",
+          "text_en": "内盘futures夜市多数close up，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，propylene涨2.32%",
+          "type": "intermediate"
+        },
+        {
+          "text": "韩国国家数据处23日发布的“2026年10月人口动向”资料显示",
+          "text_en": "韩国国家数据处23day发布的“2026year10month人口动向”资料显示",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "能源链：俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后 → 相关资产变动能否持续？",
+      "title_en": "Can 'Energy Chain: 俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后 → Asset price change' sustain?",
+      "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
+      "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
+      "vars": [
+        "布伦特原油日内波动：单日涨幅超3%=市场开始定价封锁风险",
+        "VLCC运费指数（BDTI）：超级油轮运费飙升=船东要求额外风险补偿",
+        "后续军事行动：若出现第二次袭击，局势将质变",
+        "战略石油储备动向：若启动储备释放，说明官方认为风险可控度下降"
+      ],
+      "vars_en": [
+        "Brent intraday volatility: single-day move >3% = market pricing blockade risk",
+        "BDTI (VLCC freight index): surging rates = owners demanding risk premium",
+        "Follow-up military actions: second incident = qualitative escalation",
+        "SPR movements: if reserve release activated, officials see risk declining"
+      ]
+    },
+    {
+      "title": "中国市场链：2026年12月25日，国家发展改革委党组成... → 求是网发文称，近日，美国国会通过《2026年...能否持续？",
+      "title_en": "Can 'China Market Chain: 2026year12month25day，国家发展改革委党组成... → 求是网发文称，近day，美国国会通过《2026year...' sustain?",
+      "layer1": "中国市场多空因素交织：财报分化、政策预期、资金流向如何演变？",
+      "layer1_en": "China market mixed signals: how will earnings divergence, policy expectations, and capital flows evolve?",
+      "vars": [
+        "北向资金流向：净流入=外资看好，净流出=外资谨慎",
+        "社零/工业增加值数据：若超预期=内需回暖，低于预期=经济承压",
+        "A股成交量：放量上涨=信心恢复，缩量=观望情绪浓",
+        "中概股盘前/盘后走势：财报后市场如何评价盈利质量"
+      ],
+      "vars_en": [
+        "Northbound capital: net inflow = foreign bullish, net outflow = cautious",
+        "Retail sales / industrial output: beat = domestic demand recovering, miss = economy pressured",
+        "A-share volume: high volume + up = confidence recovery, low volume = wait-and-see",
+        "China ADR pre/post-market: how market assesses earnings quality post-report"
+      ]
+    },
+    {
+      "title": "宏观链：日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值 → 韩国国家数据处23日发布的“2026年10月...能否持续？",
+      "title_en": "Can 'Macro Chain: day本国内市场黄瓜价格近期持续走高，hit下有统计以来最高值 → 韩国国家数据处23day发布的“2026year10month...' sustain?",
+      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
+      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
+      "vars": [
+        "相关资产价格次日开盘方向",
+        "成交量是否异常放大（恐慌or追涨）",
+        "官方/央行是否有后续声明或澄清",
+        "关联资产是否同步反应（验证逻辑链）"
+      ],
+      "vars_en": [
+        "Related asset price direction at next open",
+        "Volume anomaly (panic or chasing)",
+        "Official/central bank follow-up statement",
+        "Correlated assets confirmation"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
+      "event_en": "2018 US-China trade war chip panic (Q4 2018)",
+      "lesson": "2018年中美贸易战期间，芯片股集体暴跌后迎来2019-2021年超级周期。恐慌往往是长期机会的起点，但需区分恐慌性杀跌和基本面恶化。",
+      "lesson_en": "During the 2018 US-China trade war, chip stocks collectively plunged then entered the 2019-2021 super cycle. Panic often marks long-term opportunity, but distinguish panic selling from fundamental deterioration.",
+      "diff": "2018年的恐慌由关税驱动，今天如果是AI芯片分化，则需关注国产替代的真实进展和盈利能力，不仅仅是情绪。",
+      "diff_en": "2018's panic was tariff-driven; if today's AI chip divergence, watch domestic substitution progress and profitability, not just sentiment."
+    },
+    {
+      "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
+      "event_en": "2014-2015 Strong Dollar Cycle: Broad commodity collapse",
+      "lesson": "2014-2015年美元指数从80涨至100，黄金从1300跌至1050，原油从100跌至30。美元走强周期中大宗商品无一幸免。",
+      "lesson_en": "2014-2015: DXY 80 to 100, gold $1300 to $1050, oil $100 to $30. Strong dollar cycle spares no commodity.",
+      "diff": "需关注美联储实际加息路径是否如预期，以及通胀是否支撑继续加息。当前美元周期位置与2014年不同。",
+      "diff_en": "Watch whether the Fed actually hikes as expected and whether inflation supports further hikes. Current dollar cycle position differs from 2014."
+    }
+  ]
+}
