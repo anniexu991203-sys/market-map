@@ -2,13 +2,29 @@
   "date": "2026-12-26",
   "weekday": "星期六",
   "weekday_en": "Saturday",
-  "crawl_time": "约16:57（北京时间）",
+  "crawl_time": "约21:49（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
-  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "filter_result": "10条核心要闻 / 5条因果链 / 100条原始抓取",
   "stats": [
+    {
+      "label": "的价格在过去一年里暴",
+      "label_en": "的价格在过去一year里暴",
+      "value": "30%",
+      "change": "随着三克拉培育钻石（实验室合成钻石）的价格在过去一年里暴跌30%，准新娘们正把目光投向如今5000美元以内就能拿下的五克",
+      "change_en": "随着三克拉培育钻石（实验室合成钻石）的价格在过去一year里plunge30%，准新娘们正把目光投向如今5000USD以内就能拿下的五克",
+      "dir": "split"
+    },
+    {
+      "label": "国际铜夜盘收",
+      "label_en": "internationalcopper夜盘收",
+      "value": "2.2%",
+      "change": "国际铜夜盘收涨2.2%，沪铜收涨1.68%，沪铝收跌0.55%，沪锌收跌0.21%，沪铅收跌0.39%，沪镍收跌0.96",
+      "change_en": "internationalcopper夜盘close up2.2%，SHFE Copperclose up1.68%，沪铝close down0.55%，沪锌close down0.21%，沪铅close down0.39%，SHFE Nickelclose down0.96",
+      "dir": "split"
+    },
     {
       "label": "合成橡胶",
       "label_en": "合成橡胶",
@@ -18,15 +34,47 @@
       "dir": "split"
     },
     {
-      "label": "较当前季度下",
-      "label_en": "较当前quarter下",
-      "value": "51%",
-      "change": "据知情人士透露，部分日本铝买家已同意就1月至3月的船货向一家全球生产商支付每吨125美元的升水（较基准价格上涨），较当前",
-      "change_en": "据知情人士透露，部分day本铝买家已同意就1month至3month的船货向一家全球生产商支付每吨125USD的升水（较基准价格rise），较当前",
-      "dir": "split"
+      "label": "货2702合约夜盘收",
+      "label_en": "货2702contract夜盘收",
+      "value": "1.06%",
+      "change": "上期所原油期货2702合约夜盘收涨1.06%，报573.10元人民币/桶。\n\n沪金夜盘收涨0.45%，沪银收涨1.42%",
+      "change_en": "上期所crude oilfutures2702contract夜盘close up1.06%，reported573.10yuanCNY/桶。\n\n沪金夜盘close up0.45%，SHFE Silverclose up1.42%",
+      "dir": "up"
     }
   ],
   "events": [
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "随着三克拉培育钻石（实验室合成钻石）的价格在过去一年里暴跌30%，准新娘们正把目光投向如今5000美元以内就能拿下的五克拉大钻戒。",
+      "event_en": "随着三克拉培育钻石（实验室合成钻石）的价格在过去一year里plunge30%，准新娘们正把目光投向如今5000USD以内就能拿下的五克拉大钻戒。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "国际铜夜盘收涨2.2%，沪铜收涨1.68%，沪铝收跌0.55%，沪锌收跌0.21%，沪铅收跌0.39%，沪镍收跌0.96%，沪锡收跌1.03%。",
+      "event_en": "internationalcopper夜盘close up2.2%，SHFE Copperclose up1.68%，沪铝close down0.55%，沪锌close down0.21%，沪铅close down0.39%，SHFE Nickelclose down0.96%，SHFE Tinclose down1.03%。",
+      "assets": "铜",
+      "assets_en": "Copper",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
     {
       "tags": [
         {
@@ -42,22 +90,6 @@
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
-    },
-    {
-      "tags": [
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
-        }
-      ],
-      "event": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料供应。",
-      "event_en": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料supply。",
-      "assets": "原油",
-      "assets_en": "Crude Oil",
-      "dir": "split",
-      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
-      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
     },
     {
       "tags": [
@@ -110,18 +142,34 @@
     {
       "tags": [
         {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
       ],
-      "event": "据知情人士透露，部分日本铝买家已同意就1月至3月的船货向一家全球生产商支付每吨125美元的升水（较基准价格上涨），较当前季度下降51%。",
-      "event_en": "据知情人士透露，部分day本铝买家已同意就1month至3month的船货向一家全球生产商支付每吨125USD的升水（较基准价格rise），较当前quarterdecline51%。",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
+      "event": "中指研究院监测数据显示，截至12月25日，上海招拍挂涉宅用地年内共成交54宗，总成交建面263.02万平方米，成交总价1344.32亿元，多个热门地块以较高溢价率出让。",
+      "event_en": "中指研究院监测数据显示，截至12month25day，上海招拍挂涉宅用地year内共turnover54宗，总turnover建面263.02万平方米，turnover总价1344.32亿yuan，多个热门地块以较高premium率出让。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ],
+      "event": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800多圈——与此同时，全行业的年度燃油账单暴涨了1200亿美元。",
+      "event_en": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800多圈——与此同时，全行业的year度燃油账单暴涨了1200亿USD。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
     },
     {
       "tags": [
@@ -129,81 +177,66 @@
           "type": "ai",
           "text": "AI",
           "text_en": "AI"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
         }
       ],
-      "event": "求是网发文称，近日，美国国会通过《2026年出口管制现代化法案》，以立法形式将近年来持续收紧的芯片出口限制固定下来，并待总统签署后正式生效。",
-      "event_en": "求是网发文称，近day，美国国会通过《2026yearexports管制现代化法案》，以立法形式将近year来持续收紧的chipsexports限制固定下来，并待总统签署后正式生效。",
-      "assets": "半导体板块 / 芯片板块",
-      "assets_en": "Semiconductors / Chips",
-      "dir": "up",
+      "event": "马斯克回应对其人工智能（AI）研发能力的质疑：如果让现有超级智能（SI）公司从零开始创建SpaceX和特斯拉，它们是否有能力做到？我当初创立OpenAI...",
+      "event_en": "马斯克回应对其人工智能（AI）研发能力的质疑：如果让现有超级智能（SI）公司从零开始hit建SpaceX和Tesla，它们是否有能力做到？我当初hit立OpenAI...",
+      "assets": "特斯拉 / Anthropic / OpenAI",
+      "assets_en": "Tesla / Anthropic / OpenAI",
+      "dir": "neutral",
       "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
       "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
     },
     {
       "tags": [
         {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
         }
       ],
-      "event": "2026年12月25日，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申报发行中的堵点卡点问题和优化措施。",
-      "event_en": "2026year12month25day，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申reported发行中的堵点卡点问题和优化措施。",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "上期所原油期货2702合约夜盘收涨1.06%，报573.10元人民币/桶。 沪金夜盘收涨0.45%，沪银收涨1.42%。",
+      "event_en": "上期所crude oilfutures2702contract夜盘close up1.06%，reported573.10yuanCNY/桶。 沪金夜盘close up0.45%，SHFE Silverclose up1.42%。",
+      "assets": "人民币 / 原油",
+      "assets_en": "CNY / Crude Oil",
       "dir": "up",
-      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
-      "logic_en": "Positive event → market expectations improve → asset prices rise"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "12月25日，河南省委经济工作会议召开。会议强调抓好明年经济工作八个方面重点任务，将“聚焦培育和激发内需潜力，大力提振消费、扩大有效投资”放在首位，释放出鲜明的政策信号。会议强调...",
-      "event_en": "12month25day，河南省委经济工作会议召开。会议强调抓好明year经济工作八个方面重点任务，将“聚焦培育和激发domestic demand潜力，大力提振消费、expanded有效投资”放在首位，释放出鲜明的政策信号。会议强调...",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
-    },
-    {
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ],
-      "event": "韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月韩国出生人口为24.3万人，同比增加13.9%，规模创2019年以来同期最高，同比增幅为1981年有相关统计以来最高；",
-      "event_en": "韩国国家数据处23day发布的“2026year10month人口动向”资料显示，今year前10个month韩国出生人口为24.3万人，同比增加13.9%，scalehit2019year以来同期最高，同比增幅为1981year有相关统计以来最高；",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
     }
   ],
   "four_column_table": [
+    {
+      "event": "随着三克拉培育钻石（实验室合成钻石）的价格在过去一年里暴跌30%，准新娘们正把目光投向如今5000美元以内就能拿下的五克拉大钻戒。",
+      "event_en": "随着三克拉培育钻石（实验室合成钻石）的价格在过去一year里plunge30%，准新娘们正把目光投向如今5000USD以内就能拿下的五克拉大钻戒。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "国际铜夜盘收涨2.2%，沪铜收涨1.68%，沪铝收跌0.55%，沪锌收跌0.21%，沪铅收跌0.39%，沪镍收跌0.96%，沪锡收跌1.03%。",
+      "event_en": "internationalcopper夜盘close up2.2%，SHFE Copperclose up1.68%，沪铝close down0.55%，沪锌close down0.21%，沪铅close down0.39%，SHFE Nickelclose down0.96%，SHFE Tinclose down1.03%。",
+      "assets": "铜",
+      "assets_en": "Copper",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
     {
       "event": "内盘期货夜市多数收涨，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，丙烯涨2.32%，低硫燃油、PVC、菜油、橡胶、LPG等至多涨1.55%，铁矿石涨1.13%，焦煤涨0.51%...",
       "event_en": "内盘futures夜市多数close up，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，propylene涨2.32%，低硫燃油、PVC、菜油、橡胶、LPG等至多涨1.55%，铁矿石涨1.13%，焦煤涨0.51%...",
@@ -217,22 +250,6 @@
           "type": "macro",
           "text": "宏观",
           "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料供应。",
-      "event_en": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料supply。",
-      "assets": "原油",
-      "assets_en": "Crude Oil",
-      "dir": "split",
-      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
-      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
-      "tags": [
-        {
-          "type": "energy",
-          "text": "能源",
-          "text_en": "Energy"
         }
       ]
     },
@@ -285,27 +302,43 @@
       ]
     },
     {
-      "event": "据知情人士透露，部分日本铝买家已同意就1月至3月的船货向一家全球生产商支付每吨125美元的升水（较基准价格上涨），较当前季度下降51%。",
-      "event_en": "据知情人士透露，部分day本铝买家已同意就1month至3month的船货向一家全球生产商支付每吨125USD的升水（较基准价格rise），较当前quarterdecline51%。",
-      "assets": "美元指数",
-      "assets_en": "USD Index",
+      "event": "中指研究院监测数据显示，截至12月25日，上海招拍挂涉宅用地年内共成交54宗，总成交建面263.02万平方米，成交总价1344.32亿元，多个热门地块以较高溢价率出让。",
+      "event_en": "中指研究院监测数据显示，截至12month25day，上海招拍挂涉宅用地year内共turnover54宗，总turnover建面263.02万平方米，turnover总价1344.32亿yuan，多个热门地块以较高premium率出让。",
+      "assets": "详见原文",
+      "assets_en": "See source",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         }
       ]
     },
     {
-      "event": "求是网发文称，近日，美国国会通过《2026年出口管制现代化法案》，以立法形式将近年来持续收紧的芯片出口限制固定下来，并待总统签署后正式生效。",
-      "event_en": "求是网发文称，近day，美国国会通过《2026yearexports管制现代化法案》，以立法形式将近year来持续收紧的chipsexports限制固定下来，并待总统签署后正式生效。",
-      "assets": "半导体板块 / 芯片板块",
-      "assets_en": "Semiconductors / Chips",
+      "event": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800多圈——与此同时，全行业的年度燃油账单暴涨了1200亿美元。",
+      "event_en": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800多圈——与此同时，全行业的year度燃油账单暴涨了1200亿USD。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
       "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "event": "马斯克回应对其人工智能（AI）研发能力的质疑：如果让现有超级智能（SI）公司从零开始创建SpaceX和特斯拉，它们是否有能力做到？我当初创立OpenAI...",
+      "event_en": "马斯克回应对其人工智能（AI）研发能力的质疑：如果让现有超级智能（SI）公司从零开始hit建SpaceX和Tesla，它们是否有能力做到？我当初hit立OpenAI...",
+      "assets": "特斯拉 / Anthropic / OpenAI",
+      "assets_en": "Tesla / Anthropic / OpenAI",
+      "dir": "neutral",
       "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
       "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
       "tags": [
@@ -313,87 +346,114 @@
           "type": "ai",
           "text": "AI",
           "text_en": "AI"
-        },
-        {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
         }
       ]
     },
     {
-      "event": "2026年12月25日，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申报发行中的堵点卡点问题和优化措施。",
-      "event_en": "2026year12month25day，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申reported发行中的堵点卡点问题和优化措施。",
-      "assets": "详见原文",
-      "assets_en": "See source",
+      "event": "上期所原油期货2702合约夜盘收涨1.06%，报573.10元人民币/桶。 沪金夜盘收涨0.45%，沪银收涨1.42%。",
+      "event_en": "上期所crude oilfutures2702contract夜盘close up1.06%，reported573.10yuanCNY/桶。 沪金夜盘close up0.45%，SHFE Silverclose up1.42%。",
+      "assets": "人民币 / 原油",
+      "assets_en": "CNY / Crude Oil",
       "dir": "up",
-      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
-      "logic_en": "Positive event → market expectations improve → asset prices rise",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
       "tags": [
         {
-          "type": "china",
-          "text": "中国",
-          "text_en": "China"
-        },
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "12月25日，河南省委经济工作会议召开。会议强调抓好明年经济工作八个方面重点任务，将“聚焦培育和激发内需潜力，大力提振消费、扩大有效投资”放在首位，释放出鲜明的政策信号。会议强调...",
-      "event_en": "12month25day，河南省委经济工作会议召开。会议强调抓好明year经济工作八个方面重点任务，将“聚焦培育和激发domestic demand潜力，大力提振消费、expanded有效投资”放在首位，释放出鲜明的政策信号。会议强调...",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月韩国出生人口为24.3万人，同比增加13.9%，规模创2019年以来同期最高，同比增幅为1981年有相关统计以来最高；",
-      "event_en": "韩国国家数据处23day发布的“2026year10month人口动向”资料显示，今year前10个month韩国出生人口为24.3万人，同比增加13.9%，scalehit2019year以来同期最高，同比增幅为1981year有相关统计以来最高；",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
         }
       ]
     }
   ],
   "chains": [
     {
-      "title": "能源链：俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后 → 相关资产变动",
-      "title_en": "Energy Chain: 俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后 → Asset price change",
-      "status": "unverified",
+      "title": "地缘链：伊朗战事迫使航空公司多飞了4600万英里的额... → 相关资产变动",
+      "title_en": "Geopolitical Chain: 伊朗战事迫使航空公司多飞了4600万英里的额... → Asset price change",
+      "status": "consensus",
       "nodes": [
         {
-          "text": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料供应",
-          "text_en": "俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后，部分俄罗斯炼油厂已安装新的生产装置，这将有助于改善燃料supply",
+          "text": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800...",
+          "text_en": "伊朗战事迫使航空公司多飞了4600万英里的额外航程以绕开冲突区域——这相当于绕地球飞行1800...",
           "type": "cause"
         },
         {
-          "text": "资产价格分化",
-          "text_en": "Asset prices diverge",
+          "text": "相关资产上涨",
+          "text_en": "Related assets rise",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
+    {
+      "title": "AI Capex链：马斯克回应对其人工智能（AI）研发能力的质疑... → 相关资产变动",
+      "title_en": "AI Capex Chain: 马斯克回应对其人工智能（AI）研发能力的质疑... → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "马斯克回应对其人工智能（AI）研发能力的质疑：如果让现有超级智能（SI）公司从零开始创建Spa...",
+          "text_en": "马斯克回应对其人工智能（AI）研发能力的质疑：如果让现有超级智能（SI）公司从零开始hit建Spa...",
+          "type": "cause"
+        },
+        {
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "能源链：上期所原油期货2702合约夜盘收涨1.06%，报573.10元人民币/桶 → 相关资产变动",
+      "title_en": "Energy Chain: 上期所crude oilfutures2702contract夜盘close up1.06%，reported573.10yuanCNY/桶 → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "上期所原油期货2702合约夜盘收涨1.06%，报573.10元人民币/桶",
+          "text_en": "上期所crude oilfutures2702contract夜盘close up1.06%，reported573.10yuanCNY/桶",
+          "type": "cause"
+        },
+        {
+          "text": "相关资产上涨",
+          "text_en": "Related assets rise",
           "type": "effect"
         }
       ],
@@ -419,23 +479,18 @@
       ]
     },
     {
-      "title": "中国市场链：2026年12月25日，国家发展改革委党组成... → 求是网发文称，近日，美国国会通过《2026年...",
-      "title_en": "China Market Chain: 2026year12month25day，国家发展改革委党组成... → 求是网发文称，近day，美国国会通过《2026year...",
+      "title": "中国市场链：近日，中国证监会主席吴清带队分别赴中国人民银... → 中指研究院监测数据显示，截至12月25日",
+      "title_en": "China Market Chain: 近day，中国证监会主席吴清带队分别赴中国人民silver... → 中指研究院监测数据显示，截至12month25day",
       "status": "unverified",
       "nodes": [
         {
-          "text": "2026年12月25日，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作...",
-          "text_en": "2026year12month25day，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作...",
+          "text": "近日，中国证监会主席吴清带队分别赴中国人民银行、国务院国资委、金融监管总局",
+          "text_en": "近day，中国证监会主席吴清带队分别赴中国PBOC、国务院国资委、金融监管总局",
           "type": "cause"
         },
         {
-          "text": "近日，中国证监会主席吴清带队分别赴中国人民银行、国务院国资委、金融监管总局",
-          "text_en": "近day，中国证监会主席吴清带队分别赴中国PBOC、国务院国资委、金融监管总局",
-          "type": "intermediate"
-        },
-        {
-          "text": "求是网发文称，近日，美国国会通过《2026年出口管制现代化法案》，以立法形式将近年来持续收紧的芯片出口限制固定下来，并待总统签署后正式生效",
-          "text_en": "求是网发文称，近day，美国国会通过《2026yearexports管制现代化法案》，以立法形式将近year来持续收紧的chipsexports限制固定下来，并待总统签署后正式生效",
+          "text": "中指研究院监测数据显示，截至12月25日，上海招拍挂涉宅用地年内共成交54宗",
+          "text_en": "中指研究院监测数据显示，截至12month25day，上海招拍挂涉宅用地year内共turnover54宗",
           "type": "effect"
         }
       ],
@@ -461,9 +516,9 @@
       ]
     },
     {
-      "title": "宏观链：日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值 → 韩国国家数据处23日发布的“2026年10月...",
-      "title_en": "Macro Chain: day本国内市场黄瓜价格近期持续走高，hit下有统计以来最高值 → 韩国国家数据处23day发布的“2026year10month...",
-      "status": "consensus",
+      "title": "宏观链：日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值 → 随着三克拉培育钻石（实验室合成钻石）的价格在...",
+      "title_en": "Macro Chain: day本国内市场黄瓜价格近期持续走高，hit下有统计以来最高值 → 随着三克拉培育钻石（实验室合成钻石）的价格在...",
+      "status": "unverified",
       "nodes": [
         {
           "text": "日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值",
@@ -476,18 +531,18 @@
           "type": "intermediate"
         },
         {
-          "text": "据知情人士透露，部分日本铝买家已同意就1月至3月的船货向一家全球生产商支付每吨125美元的升水（较基准价格上涨），较当前季度下降51%",
-          "text_en": "据知情人士透露，部分day本铝买家已同意就1month至3month的船货向一家全球生产商支付每吨125USD的升水（较基准价格rise），较当前quarterdecline51%",
-          "type": "intermediate"
-        },
-        {
           "text": "内盘期货夜市多数收涨，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，丙烯涨2.32%",
           "text_en": "内盘futures夜市多数close up，合成橡胶涨3.89%，沥青涨3.07%，燃油涨2.72%，propylene涨2.32%",
           "type": "intermediate"
         },
         {
-          "text": "韩国国家数据处23日发布的“2026年10月人口动向”资料显示",
-          "text_en": "韩国国家数据处23day发布的“2026year10month人口动向”资料显示",
+          "text": "国际铜夜盘收涨2.2%，沪铜收涨1.68%，沪铝收跌0.55%，沪锌收跌0.21%",
+          "text_en": "internationalcopper夜盘close up2.2%，SHFE Copperclose up1.68%，沪铝close down0.55%，沪锌close down0.21%",
+          "type": "intermediate"
+        },
+        {
+          "text": "随着三克拉培育钻石（实验室合成钻石）的价格在过去一年里暴跌30%，准新娘们正把目光投向如今5000美元以内就能拿下的五克拉大钻戒",
+          "text_en": "随着三克拉培育钻石（实验室合成钻石）的价格在过去一year里plunge30%，准新娘们正把目光投向如今5000USD以内就能拿下的五克拉大钻戒",
           "type": "effect"
         }
       ],
@@ -515,8 +570,44 @@
   ],
   "verifications": [
     {
-      "title": "能源链：俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后 → 相关资产变动能否持续？",
-      "title_en": "Can 'Energy Chain: 俄罗斯政府表示，在副总理诺瓦克主持的一次会议之后 → Asset price change' sustain?",
+      "title": "地缘链：伊朗战事迫使航空公司多飞了4600万英里的额... → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: 伊朗战事迫使航空公司多飞了4600万英里的额... → Asset price change' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
+    {
+      "title": "AI Capex链：马斯克回应对其人工智能（AI）研发能力的质疑... → 相关资产变动能否持续？",
+      "title_en": "Can 'AI Capex Chain: 马斯克回应对其人工智能（AI）研发能力的质疑... → Asset price change' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "能源链：上期所原油期货2702合约夜盘收涨1.06%，报573.10元人民币/桶 → 相关资产变动能否持续？",
+      "title_en": "Can 'Energy Chain: 上期所crude oilfutures2702contract夜盘close up1.06%，reported573.10yuanCNY/桶 → Asset price change' sustain?",
       "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
       "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
       "vars": [
@@ -533,8 +624,8 @@
       ]
     },
     {
-      "title": "中国市场链：2026年12月25日，国家发展改革委党组成... → 求是网发文称，近日，美国国会通过《2026年...能否持续？",
-      "title_en": "Can 'China Market Chain: 2026year12month25day，国家发展改革委党组成... → 求是网发文称，近day，美国国会通过《2026year...' sustain?",
+      "title": "中国市场链：近日，中国证监会主席吴清带队分别赴中国人民银... → 中指研究院监测数据显示，截至12月25日能否持续？",
+      "title_en": "Can 'China Market Chain: 近day，中国证监会主席吴清带队分别赴中国人民silver... → 中指研究院监测数据显示，截至12month25day' sustain?",
       "layer1": "中国市场多空因素交织：财报分化、政策预期、资金流向如何演变？",
       "layer1_en": "China market mixed signals: how will earnings divergence, policy expectations, and capital flows evolve?",
       "vars": [
@@ -549,34 +640,32 @@
         "A-share volume: high volume + up = confidence recovery, low volume = wait-and-see",
         "China ADR pre/post-market: how market assesses earnings quality post-report"
       ]
-    },
-    {
-      "title": "宏观链：日本国内市场黄瓜价格近期持续走高，创下有统计以来最高值 → 韩国国家数据处23日发布的“2026年10月...能否持续？",
-      "title_en": "Can 'Macro Chain: day本国内市场黄瓜价格近期持续走高，hit下有统计以来最高值 → 韩国国家数据处23day发布的“2026year10month...' sustain?",
-      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
-      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
-      "vars": [
-        "相关资产价格次日开盘方向",
-        "成交量是否异常放大（恐慌or追涨）",
-        "官方/央行是否有后续声明或澄清",
-        "关联资产是否同步反应（验证逻辑链）"
-      ],
-      "vars_en": [
-        "Related asset price direction at next open",
-        "Volume anomaly (panic or chasing)",
-        "Official/central bank follow-up statement",
-        "Correlated assets confirmation"
-      ]
     }
   ],
   "historical_analogies": [
     {
-      "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
-      "event_en": "2018 US-China trade war chip panic (Q4 2018)",
-      "lesson": "2018年中美贸易战期间，芯片股集体暴跌后迎来2019-2021年超级周期。恐慌往往是长期机会的起点，但需区分恐慌性杀跌和基本面恶化。",
-      "lesson_en": "During the 2018 US-China trade war, chip stocks collectively plunged then entered the 2019-2021 super cycle. Panic often marks long-term opportunity, but distinguish panic selling from fundamental deterioration.",
-      "diff": "2018年的恐慌由关税驱动，今天如果是AI芯片分化，则需关注国产替代的真实进展和盈利能力，不仅仅是情绪。",
-      "diff_en": "2018's panic was tariff-driven; if today's AI chip divergence, watch domestic substitution progress and profitability, not just sentiment."
+      "event": "2000年互联网泡沫：Capex暴增先于盈利崩塌（1999-2001年）",
+      "event_en": "Dot-com bubble: Capex surge preceded profit collapse (1999-2001)",
+      "lesson": "当市场为单一公司IPO狂欢时，不要忘记2000年电信公司疯狂铺设光缆、随后盈利无法覆盖投入的教训。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate a single company's IPO, remember the 2000 telecom companies frantically laying fiber, then profits failing to cover investment. Massive funding does not equal profitability validation.",
+      "diff": "2000年铺设的光缆后来确实被用了，只是用了5-10年才回本。AI基础设施的变现周期可能更短，且这次有真实的B端付费需求在支撑，不像当年很多流量是免费的。",
+      "diff_en": "The fiber laid in 2000 was eventually used, just took 5-10 years to break even. AI infrastructure monetization may be faster, with real B-side paid demand unlike free dot-com traffic."
+    },
+    {
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
     },
     {
       "event": "2014-2015年美元走强周期：大宗商品全面崩塌",
