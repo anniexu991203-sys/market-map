@@ -1,0 +1,773 @@
+{
+  "date": "2026-12-29",
+  "weekday": "星期二",
+  "weekday_en": "Tuesday",
+  "crawl_time": "约19:38（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 5条因果链 / 100条原始抓取",
+  "stats": [
+    {
+      "label": "智利比索也",
+      "label_en": "智利比索也",
+      "value": "0.5%",
+      "change": "在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票下跌。\n\n墨西哥比索兑美元贬值0.4%，",
+      "change_en": "在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票fall。\n\n墨西哥比索兑USD贬值0.4%，",
+      "dir": "split"
+    },
+    {
+      "label": "英伟达",
+      "label_en": "Nvidia",
+      "value": "2.1%",
+      "change": "美股盘初，英伟达跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%，Ceberas系统、CoreWeav",
+      "change_en": "美股盘初，Nvidia跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%，Ceberas系统、CoreWeav",
+      "dir": "split"
+    },
+    {
+      "label": "半导体ETF",
+      "label_en": "semiconductorsETF",
+      "value": "1.18%",
+      "change": "半导体ETF跌1.18%，在美股盘初领跌行业ETF，科技行业ETF、全球科技股指数ETF、网络股指数ETF等也至多跌约1",
+      "change_en": "semiconductorsETF跌1.18%，在美股盘初领跌行业ETF，科技行业ETF、全球科技股indexETF、网络股indexETF等也至多跌约1",
+      "dir": "split"
+    },
+    {
+      "label": "F基准荷兰天然气期货",
+      "label_en": "F基准荷兰天然气futures",
+      "value": "2.79%",
+      "change": "周一（12月28日）欧市尾盘，TTF基准荷兰天然气期货涨2.79%，报66.590欧元/兆瓦时，亚太尾盘出现一波V形走势",
+      "change_en": "周一（12month28day）欧市尾盘，TTF基准荷兰天然气futures涨2.79%，reported66.590EUR/兆瓦时，亚太尾盘出现一波V形走势",
+      "dir": "split"
+    },
+    {
+      "label": "600指数收",
+      "label_en": "600index收",
+      "value": "0.44%",
+      "change": "欧洲STOXX 600指数收涨0.44%，报661.52点，早盘维持微幅上涨状态——持稳于659点附近，美股开盘后显著扩",
+      "change_en": "欧洲STOXX 600indexclose up0.44%，reported661.52点，早盘维持微幅rise状态——持稳于659点附近，美股open后显著扩",
+      "dir": "up"
+    },
+    {
+      "label": "小鹏目前",
+      "label_en": "小鹏目前",
+      "value": "5.3%",
+      "change": "纳斯达克金龙中国指数跌超2.6%。\n\n中概股里，小米、小鹏目前跌5.3%，蔚来跌4.5%，比亚迪跌4%，百度跌3.9%，",
+      "change_en": "纳斯达克金龙中国indexdrop below2.6%。\n\n中概股里，小米、小鹏目前跌5.3%，蔚来跌4.5%，比亚迪跌4%，百度跌3.9%，",
+      "dir": "split"
+    },
+    {
+      "label": "国际铜夜盘收",
+      "label_en": "internationalcopper夜盘收",
+      "value": "0.35%",
+      "change": "国际铜夜盘收跌0.35%，沪铜收跌1.15%，沪铝收跌0.19%，沪锌收跌0.37%，沪铅收跌0.13%，沪镍收涨0.3",
+      "change_en": "internationalcopper夜盘close down0.35%，SHFE Copperclose down1.15%，沪铝close down0.19%，沪锌close down0.37%，沪铅close down0.13%，SHFE Nickelclose up0.3",
+      "dir": "split"
+    }
+  ],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票下跌。",
+      "event_en": "在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票fall。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "美国人口普查局数据显示，由于狂热的人工智能（AI）投资再次推高了数据中心建设所用高科技材料和设备的进口，美国11月商品贸易逆差扩大8.7%，至1627亿美元...",
+      "event_en": "美国人口普查局数据显示，由于狂热的人工智能（AI）投资再次推高了数据中心建设所用高科技材料和设备的imports，美国11month商品trade逆差expanded8.7%，至1627亿USD...",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "巴西财政部上调该国债务水平的预测，根据其半年度财政预测报告的预估，广义公共债务将呈上升轨迹，直至2031年达到GDP的92.1%。",
+      "event_en": "巴西fiscal部上调该government bonds务水平的预测，根据其半year度fiscal预测reported告的estimate，广义公共debt将呈上升轨迹，直至2031year达到GDP的92.1%。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "美股盘初，英伟达跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%，Ceberas系统、CoreWeave、Nebius集团、Lumentum等至多跌4%，阿斯麦ADR涨0.9%。",
+      "event_en": "美股盘初，Nvidia跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%，Ceberas系统、CoreWeave、Nebius集团、Lumentum等至多跌4%，阿斯麦ADR涨0.9%。",
+      "assets": "英伟达 / 芯片板块",
+      "assets_en": "Nvidia / Chips",
+      "dir": "split",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "半导体ETF跌1.18%，在美股盘初领跌行业ETF，科技行业ETF、全球科技股指数ETF、网络股指数ETF等也至多跌约1%，能源业ETF涨超0.4%。",
+      "event_en": "semiconductorsETF跌1.18%，在美股盘初领跌行业ETF，科技行业ETF、全球科技股indexETF、网络股indexETF等也至多跌约1%，energy业ETFsurge past0.4%。",
+      "assets": "标普500 / 半导体板块",
+      "assets_en": "S&P 500 / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周一（12月28日，小长假归来）欧市尾盘，德国10年期国债收益率跌0.7个基点，报3.255%，日内交投于3.284%-3.262%区间，早盘低开高走、北京时间18:29刷新日高。",
+      "event_en": "周一（12month28day，小长假归来）欧市尾盘，德国10year期government bondsyield跌0.7个基点，reported3.255%，day内交投于3.284%-3.262%区间，早盘低开高走、北京时间18:29刷新day高。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周一（12月28日）欧市尾盘，TTF基准荷兰天然气期货涨2.79%，报66.590欧元/兆瓦时，亚太尾盘出现一波V形走势、北京时间14:24跌至63.223欧元刷新日低，随后快速反弹并持续扩大涨幅。",
+      "event_en": "周一（12month28day）欧市尾盘，TTF基准荷兰天然气futures涨2.79%，reported66.590EUR/兆瓦时，亚太尾盘出现一波V形走势、北京时间14:24跌至63.223EUR刷新day低，随后快速反弹并持续扩rally幅。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "欧洲STOXX 600指数收涨0.44%，报661.52点，早盘维持微幅上涨状态——持稳于659点附近，美股开盘后显著扩大涨幅，连续七个交易日脱离12月16日收盘位——这七天累计上涨5.17%。",
+      "event_en": "欧洲STOXX 600indexclose up0.44%，reported661.52点，早盘维持微幅rise状态——持稳于659点附近，美股open后显著扩rally幅，连续七个交易day脱离12month16dayclose位——这七天累计rise5.17%。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "纳斯达克金龙中国指数跌超2.6%。 中概股里，小米、小鹏目前跌5.3%，蔚来跌4.5%，比亚迪跌4%，百度跌3.9%，联想跌3.6%，理想跌3.4%，阿里巴巴跌2.6%，美团跌1.7%...",
+      "event_en": "纳斯达克金龙中国indexdrop below2.6%。 中概股里，小米、小鹏目前跌5.3%，蔚来跌4.5%，比亚迪跌4%，百度跌3.9%，联想跌3.6%，理想跌3.4%，阿里巴巴跌2.6%，美团跌1.7%...",
+      "assets": "阿里巴巴 / 半导体板块",
+      "assets_en": "Alibaba / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "国际铜夜盘收跌0.35%，沪铜收跌1.15%，沪铝收跌0.19%，沪锌收跌0.37%，沪铅收跌0.13%，沪镍收涨0.39%，沪锡收跌5.89%。",
+      "event_en": "internationalcopper夜盘close down0.35%，SHFE Copperclose down1.15%，沪铝close down0.19%，沪锌close down0.37%，沪铅close down0.13%，SHFE Nickelclose up0.39%，SHFE Tinclose down5.89%。",
+      "assets": "铜",
+      "assets_en": "Copper",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票下跌。",
+      "event_en": "在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票fall。",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "split",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美国人口普查局数据显示，由于狂热的人工智能（AI）投资再次推高了数据中心建设所用高科技材料和设备的进口，美国11月商品贸易逆差扩大8.7%，至1627亿美元...",
+      "event_en": "美国人口普查局数据显示，由于狂热的人工智能（AI）投资再次推高了数据中心建设所用高科技材料和设备的imports，美国11month商品trade逆差expanded8.7%，至1627亿USD...",
+      "assets": "美元指数",
+      "assets_en": "USD Index",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "巴西财政部上调该国债务水平的预测，根据其半年度财政预测报告的预估，广义公共债务将呈上升轨迹，直至2031年达到GDP的92.1%。",
+      "event_en": "巴西fiscal部上调该government bonds务水平的预测，根据其半year度fiscal预测reported告的estimate，广义公共debt将呈上升轨迹，直至2031year达到GDP的92.1%。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "美股盘初，英伟达跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%，Ceberas系统、CoreWeave、Nebius集团、Lumentum等至多跌4%，阿斯麦ADR涨0.9%。",
+      "event_en": "美股盘初，Nvidia跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%，Ceberas系统、CoreWeave、Nebius集团、Lumentum等至多跌4%，阿斯麦ADR涨0.9%。",
+      "assets": "英伟达 / 芯片板块",
+      "assets_en": "Nvidia / Chips",
+      "dir": "split",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "半导体ETF跌1.18%，在美股盘初领跌行业ETF，科技行业ETF、全球科技股指数ETF、网络股指数ETF等也至多跌约1%，能源业ETF涨超0.4%。",
+      "event_en": "semiconductorsETF跌1.18%，在美股盘初领跌行业ETF，科技行业ETF、全球科技股indexETF、网络股indexETF等也至多跌约1%，energy业ETFsurge past0.4%。",
+      "assets": "标普500 / 半导体板块",
+      "assets_en": "S&P 500 / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    },
+    {
+      "event": "周一（12月28日，小长假归来）欧市尾盘，德国10年期国债收益率跌0.7个基点，报3.255%，日内交投于3.284%-3.262%区间，早盘低开高走、北京时间18:29刷新日高。",
+      "event_en": "周一（12month28day，小长假归来）欧市尾盘，德国10year期government bondsyield跌0.7个基点，reported3.255%，day内交投于3.284%-3.262%区间，早盘低开高走、北京时间18:29刷新day高。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
+      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "周一（12月28日）欧市尾盘，TTF基准荷兰天然气期货涨2.79%，报66.590欧元/兆瓦时，亚太尾盘出现一波V形走势、北京时间14:24跌至63.223欧元刷新日低，随后快速反弹并持续扩大涨幅。",
+      "event_en": "周一（12month28day）欧市尾盘，TTF基准荷兰天然气futures涨2.79%，reported66.590EUR/兆瓦时，亚太尾盘出现一波V形走势、北京时间14:24跌至63.223EUR刷新day低，随后快速反弹并持续扩rally幅。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "欧洲STOXX 600指数收涨0.44%，报661.52点，早盘维持微幅上涨状态——持稳于659点附近，美股开盘后显著扩大涨幅，连续七个交易日脱离12月16日收盘位——这七天累计上涨5.17%。",
+      "event_en": "欧洲STOXX 600indexclose up0.44%，reported661.52点，早盘维持微幅rise状态——持稳于659点附近，美股open后显著扩rally幅，连续七个交易day脱离12month16dayclose位——这七天累计rise5.17%。",
+      "assets": "欧元",
+      "assets_en": "EUR",
+      "dir": "up",
+      "logic": "利好事件 → 市场预期改善 → 资产价格上涨",
+      "logic_en": "Positive event → market expectations improve → asset prices rise",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "纳斯达克金龙中国指数跌超2.6%。 中概股里，小米、小鹏目前跌5.3%，蔚来跌4.5%，比亚迪跌4%，百度跌3.9%，联想跌3.6%，理想跌3.4%，阿里巴巴跌2.6%，美团跌1.7%...",
+      "event_en": "纳斯达克金龙中国indexdrop below2.6%。 中概股里，小米、小鹏目前跌5.3%，蔚来跌4.5%，比亚迪跌4%，百度跌3.9%，联想跌3.6%，理想跌3.4%，阿里巴巴跌2.6%，美团跌1.7%...",
+      "assets": "阿里巴巴 / 半导体板块",
+      "assets_en": "Alibaba / Semiconductors",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "国际铜夜盘收跌0.35%，沪铜收跌1.15%，沪铝收跌0.19%，沪锌收跌0.37%，沪铅收跌0.13%，沪镍收涨0.39%，沪锡收跌5.89%。",
+      "event_en": "internationalcopper夜盘close down0.35%，SHFE Copperclose down1.15%，沪铝close down0.19%，沪锌close down0.37%，沪铅close down0.13%，SHFE Nickelclose up0.39%，SHFE Tinclose down5.89%。",
+      "assets": "铜",
+      "assets_en": "Copper",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "地缘链：在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票下跌 → 相关资产变动",
+      "title_en": "Geopolitical Chain: 在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票fall → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票下跌",
+          "text_en": "在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票fall",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
+    {
+      "title": "AI Capex链：美股盘初，英伟达跌2.1%，SK海力士ADR... → 美国人口普查局数据显示，由于狂热的人工智能（...",
+      "title_en": "AI Capex Chain: 美股盘初，Nvidia跌2.1%，SK海力士ADR... → 美国人口普查局数据显示，由于狂热的人工智能（...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "美股盘初，英伟达跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%",
+          "text_en": "美股盘初，Nvidia跌2.1%，SK海力士ADR跌4.3%，闪迪跌4%，美光跌4.5%",
+          "type": "cause"
+        },
+        {
+          "text": "美国人口普查局数据显示，由于狂热的人工智能（AI）投资再次推高了数据中心建设所用高科技材料和设...",
+          "text_en": "美国人口普查局数据显示，由于狂热的人工智能（AI）投资再次推高了数据中心建设所用高科技材料和设...",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "央行政策链：巴西财政部上调该国债务水平的预测，根据其半年... → 相关资产变动",
+      "title_en": "Central Bank Policy Chain: 巴西fiscal部上调该government bonds务水平的预测，根据其半year... → Asset price change",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "巴西财政部上调该国债务水平的预测，根据其半年度财政预测报告的预估，广义公共债务将呈上升轨迹，直至2031年达到GDP的92.1%",
+          "text_en": "巴西fiscal部上调该government bonds务水平的预测，根据其半year度fiscal预测reported告的estimate，广义公共debt将呈上升轨迹，直至2031year达到GDP的92.1%",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "鹰派",
+          "term_en": "Hawkish",
+          "explain": "央行官员倾向于加息、收紧货币政策来压制通胀的态度。",
+          "explain_en": "Central bank officials' tendency to raise rates and tighten policy to suppress inflation."
+        },
+        {
+          "term": "终点利率",
+          "term_en": "Terminal Rate",
+          "explain": "市场预期央行加息到哪个水平就会停。终点利率上移=还要加，下移=快停了。",
+          "explain_en": "The rate level at which the market expects the central bank to stop hiking."
+        },
+        {
+          "term": "国债利差",
+          "term_en": "Bond Spread",
+          "explain": "两个国家国债收益率的差额。利差走阔=市场认为某国债务风险上升。",
+          "explain_en": "Yield difference between two countries' government bonds. Widening spread = market sees rising debt risk."
+        }
+      ]
+    },
+    {
+      "title": "中国市场链：纳斯达克金龙中国指数跌超2.6% → 相关资产变动",
+      "title_en": "China Market Chain: 纳斯达克金龙中国indexdrop below2.6% → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "纳斯达克金龙中国指数跌超2.6%",
+          "text_en": "纳斯达克金龙中国indexdrop below2.6%",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "自由现金流（FCF）",
+          "term_en": "Free Cash Flow (FCF)",
+          "explain": "赚的钱减去必须花的钱后，真正落袋的现金。FCF为负=花得比赚得多。",
+          "explain_en": "Earnings minus mandatory spending, actual pocketed cash. Negative FCF = spending exceeds earnings."
+        },
+        {
+          "term": "社零（社会消费品零售总额）",
+          "term_en": "Retail Sales",
+          "explain": "老百姓花钱消费的总量，反映内需强弱。升=消费旺，降=消费弱。",
+          "explain_en": "Total consumer spending, reflecting domestic demand strength."
+        },
+        {
+          "term": "北向资金",
+          "term_en": "Northbound Capital",
+          "explain": "通过沪港通/深港通从香港流入A股的资金，被视为外资风向标。",
+          "explain_en": "Capital flowing from HK into A-shares via Stock Connect, seen as foreign capital barometer."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：半导体ETF跌1.18%，在美股盘初领跌行业... → 周一（12月28日，小长假归来）欧市尾盘",
+      "title_en": "Macro Chain: semiconductorsETF跌1.18%，在美股盘初领跌行业... → 周一（12month28day，小长假归来）欧市尾盘",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "半导体ETF跌1.18%，在美股盘初领跌行业ETF",
+          "text_en": "semiconductorsETF跌1.18%，在美股盘初领跌行业ETF",
+          "type": "cause"
+        },
+        {
+          "text": "欧洲STOXX 600指数收涨0.44%，报661.52点",
+          "text_en": "欧洲STOXX 600indexclose up0.44%，reported661.52点",
+          "type": "intermediate"
+        },
+        {
+          "text": "周一（12月28日）欧市尾盘，TTF基准荷兰天然气期货涨2.79%，报66.590欧元/兆瓦时",
+          "text_en": "周一（12month28day）欧市尾盘，TTF基准荷兰天然气futures涨2.79%，reported66.590EUR/兆瓦时",
+          "type": "intermediate"
+        },
+        {
+          "text": "国际铜夜盘收跌0.35%，沪铜收跌1.15%，沪铝收跌0.19%，沪锌收跌0.37%",
+          "text_en": "internationalcopper夜盘close down0.35%，SHFE Copperclose down1.15%，沪铝close down0.19%，沪锌close down0.37%",
+          "type": "intermediate"
+        },
+        {
+          "text": "周一（12月28日，小长假归来）欧市尾盘，德国10年期国债收益率跌0.7个基点，报3.255%",
+          "text_en": "周一（12month28day，小长假归来）欧市尾盘，德国10year期government bondsyield跌0.7个基点，reported3.255%",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "地缘链：在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票下跌 → 相关资产变动能否持续？",
+      "title_en": "Can 'Geopolitical Chain: 在美国对古巴军事目标发动袭击导致地缘政治紧张局势升级后，大多数拉丁美洲货币和股票fall → Asset price change' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
+    {
+      "title": "AI Capex链：美股盘初，英伟达跌2.1%，SK海力士ADR... → 美国人口普查局数据显示，由于狂热的人工智能（...能否持续？",
+      "title_en": "Can 'AI Capex Chain: 美股盘初，Nvidia跌2.1%，SK海力士ADR... → 美国人口普查局数据显示，由于狂热的人工智能（...' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "央行政策链：巴西财政部上调该国债务水平的预测，根据其半年... → 相关资产变动能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: 巴西fiscal部上调该government bonds务水平的预测，根据其半year... → Asset price change' sustain?",
+      "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
+      "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
+      "vars": [
+        "10年期国债利差：若走阔至85bp+，市场开始定价财政失控风险",
+        "劳动力成本：工资上涨是核心通胀的最后一英里，若继续走高央行确实会加息",
+        "财政预算案进展：若无法通过可信的财政方案，利差危机风险上升",
+        "传导保护工具使用条件：若被触发，等同于危机信号"
+      ],
+      "vars_en": [
+        "10Y bond spread: widening to 85bp+ = market prices fiscal loss of control",
+        "Labor costs: rising wages are core inflation's last mile, if continues CB will hike",
+        "Fiscal budget progress: if no credible fiscal plan, spread crisis risk rises",
+        "Transmission protection tool conditions: if triggered, equals crisis signal"
+      ]
+    },
+    {
+      "title": "中国市场链：纳斯达克金龙中国指数跌超2.6% → 相关资产变动能否持续？",
+      "title_en": "Can 'China Market Chain: 纳斯达克金龙中国indexdrop below2.6% → Asset price change' sustain?",
+      "layer1": "中国市场多空因素交织：财报分化、政策预期、资金流向如何演变？",
+      "layer1_en": "China market mixed signals: how will earnings divergence, policy expectations, and capital flows evolve?",
+      "vars": [
+        "北向资金流向：净流入=外资看好，净流出=外资谨慎",
+        "社零/工业增加值数据：若超预期=内需回暖，低于预期=经济承压",
+        "A股成交量：放量上涨=信心恢复，缩量=观望情绪浓",
+        "中概股盘前/盘后走势：财报后市场如何评价盈利质量"
+      ],
+      "vars_en": [
+        "Northbound capital: net inflow = foreign bullish, net outflow = cautious",
+        "Retail sales / industrial output: beat = domestic demand recovering, miss = economy pressured",
+        "A-share volume: high volume + up = confidence recovery, low volume = wait-and-see",
+        "China ADR pre/post-market: how market assesses earnings quality post-report"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
+    },
+    {
+      "event": "欧债危机：希腊-意大利-西班牙利差螺旋（2011-2012年）",
+      "event_en": "European Debt Crisis: Greece-Italy-Spain spread spiral (2011-2012)",
+      "lesson": "央行在通胀压力下过早加息、随后引爆债务螺旋的剧本高度相似。加息加上高债务等于火药桶。2011年欧央行加息后，意大利债务利差飙升，最终靠Draghi的whatever it takes才稳住。",
+      "lesson_en": "The script of a central bank raising rates prematurely under inflation pressure then triggering a debt spiral is highly similar. Rate hikes plus high debt equals powder keg. In 2011, the ECB hiked, Italian spreads surged, only stabilized by Draghi's whatever it takes.",
+      "diff": "2012年Draghi的承诺和OMT/PEPP/TPI等工具箱今天已存在。央行自己也在监控这条线。但工具存在不等于能无成本使用，政治博弈才是关键。",
+      "diff_en": "Draghi's 2012 pledge and tools like OMT/PEPP/TPI now exist. The central bank is monitoring this line. But tool existence does not equal cost-free usage; political gaming is the key."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+    },
+    {
+      "event": "2018年中美贸易战芯片股恐慌（2018年Q4）",
+      "event_en": "2018 US-China trade war chip panic (Q4 2018)",
+      "lesson": "2018年中美贸易战期间，芯片股集体暴跌后迎来2019-2021年超级周期。恐慌往往是长期机会的起点，但需区分恐慌性杀跌和基本面恶化。",
+      "lesson_en": "During the 2018 US-China trade war, chip stocks collectively plunged then entered the 2019-2021 super cycle. Panic often marks long-term opportunity, but distinguish panic selling from fundamental deterioration.",
+      "diff": "2018年的恐慌由关税驱动，今天如果是AI芯片分化，则需关注国产替代的真实进展和盈利能力，不仅仅是情绪。",
+      "diff_en": "2018's panic was tariff-driven; if today's AI chip divergence, watch domestic substitution progress and profitability, not just sentiment."
+    }
+  ]
+}
