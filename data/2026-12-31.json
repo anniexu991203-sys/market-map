@@ -2,12 +2,12 @@
   "date": "2026-12-31",
   "weekday": "星期四",
   "weekday_en": "Thursday",
-  "crawl_time": "约19:48（北京时间）",
+  "crawl_time": "约00:46（北京时间）",
   "source": "华尔街见闻",
   "sources_detail": [
     "华尔街见闻"
   ],
-  "filter_result": "10条核心要闻 / 3条因果链 / 100条原始抓取",
+  "filter_result": "10条核心要闻 / 5条因果链 / 100条原始抓取",
   "stats": [
     {
       "label": "半导体指数",
@@ -18,23 +18,91 @@
       "dir": "split"
     },
     {
-      "label": "英伟达",
-      "label_en": "Nvidia",
-      "value": "0.1%",
-      "change": "美股盘初，英伟达跌0.1%，Anthropic、台积电、闪迪、SK海力士ADR、Nebius集团、CoreWeave、C",
-      "change_en": "美股盘初，Nvidia跌0.1%，Anthropic、台积电、闪迪、SK海力士ADR、Nebius集团、CoreWeave、C",
+      "label": "美国布伦特油价基金收",
+      "label_en": "美国布伦特油价基金收",
+      "value": "2.14%",
+      "change": "周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%，美国房地产ETF跌1.38%",
+      "change_en": "周三（12month30day），美国布伦特油价基金close down2.14%，罗素2000indexETF跌1.56%，美国房地产ETF跌1.38%",
       "dir": "split"
     },
     {
-      "label": "30指数提前收盘",
-      "label_en": "30index提前close",
-      "value": "0.35%",
-      "change": "德国DAX 30指数提前收盘，涨0.35%，收报26585.06点，四季度累计上涨5.43%，2026年累涨超8.55%",
-      "change_en": "德国DAX 30index提前close，涨0.35%，closed at26585.06点，四quarter累计rise5.43%，2026year累surge past8.55%",
+      "label": "现货黄金",
+      "label_en": "现货gold",
+      "value": "0.66%",
+      "change": "周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。\n\n现货白银跌1.72%，报40.480",
+      "change_en": "周三（12month30day）纽约尾盘，现货gold跌0.66%，reported3525.20USD/盎司。\n\n现货白silver跌1.72%，reported40.480",
+      "dir": "split"
+    },
+    {
+      "label": "电动汽车价格回报指数",
+      "label_en": "电动汽车价格回reportedindex",
+      "value": "0.84%",
+      "change": "周三（12月30日）纽约尾盘，彭博电动汽车价格回报指数涨0.84%，报2745.12点，日内大部分时间高位震荡，亚太早盘",
+      "change_en": "周三（12month30day）纽约尾盘，彭博电动汽车价格回reportedindex涨0.84%，reported2745.12点，day内大部分时间高位volatile，亚太早盘",
+      "dir": "split"
+    },
+    {
+      "label": "斯达克金龙中国指数收",
+      "label_en": "斯达克金龙中国index收",
+      "value": "0.89%",
+      "change": "纳斯达克金龙中国指数收跌0.89%，报5194.63点，整体持续走低，临近结束交易时一度迅速收复失地。日线图上，中概指数",
+      "change_en": "纳斯达克金龙中国indexclose down0.89%，reported5194.63点，整体持续走低，临近结束交易时一度迅速收复失地。day线图上，中概index",
       "dir": "split"
     }
   ],
   "events": [
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元指数涨破107，美油五连跌。",
+      "event_en": "AI模型争端与the Fedhawkish信号共振，美股三连跌，美光八连跌，Dollar Index涨破107，美油五连跌。",
+      "assets": "美元指数 / 苹果 / 特斯拉 / 芯片板块 / Anthropic",
+      "assets_en": "USD Index / Apple / Tesla / Chips / Anthropic",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
+    {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周三（12月30日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.0561%，北京时间21:34涨至5.0907%刷新日高，之后持续下挫...",
+      "event_en": "周三（12month30day）纽约尾盘，美国10year期government bondsyield跌0.81个基点，reported5.0561%，北京时间21:34涨至5.0907%刷新day高，之后持续下挫...",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure"
+    },
     {
       "tags": [
         {
@@ -64,9 +132,14 @@
     {
       "tags": [
         {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         },
         {
           "type": "macro",
@@ -74,45 +147,29 @@
           "text_en": "Macro"
         }
       ],
-      "event": "洲际交易所（ICE）旗下欧洲期货交易所发布公告称，在完成相关监管程序后，将于2027年1月18日正式推出六类宏观经济期货合约...",
-      "event_en": "洲际交易所（ICE）旗下欧洲futures交易所发布公告称，在完成相关监管程序后，将于2027year1month18day正式推出六类宏观经济futurescontract...",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "neutral",
-      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
-      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
-    },
-    {
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ],
-      "event": "即将公布的12月联邦公开市场委员会（FOMC）会议纪要预计将释放鹰派信息，这对债券市场而言将是利空。",
-      "event_en": "即将公布的12month联邦公开市场委员会（FOMC）会议纪要预计将释放hawkish信息，这对债券市场而言将是利空。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit"
-    },
-    {
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        }
-      ],
-      "event": "美股盘初，英伟达跌0.1%，Anthropic、台积电、闪迪、SK海力士ADR、Nebius集团、CoreWeave、Cerebras系统、高通、博通、美光科技、特斯拉、甲骨文等至多涨2.8%。",
-      "event_en": "美股盘初，Nvidia跌0.1%，Anthropic、台积电、闪迪、SK海力士ADR、Nebius集团、CoreWeave、Cerebras系统、高通、博通、美光科技、Tesla、甲骨文等至多涨2.8%。",
-      "assets": "标普500 / 英伟达 / 特斯拉 / Anthropic",
-      "assets_en": "S&P 500 / Nvidia / Tesla / Anthropic",
+      "event": "周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%，美国房地产ETF跌1.38%，道指ETF跌0.99%，标普500 ETF跌0.89%...",
+      "event_en": "周三（12month30day），美国布伦特油价基金close down2.14%，罗素2000indexETF跌1.56%，美国房地产ETF跌1.38%，Dow JonesETF跌0.99%，S&P 500 ETF跌0.89%...",
+      "assets": "标普500 / 道指 / 美元指数 / 日元 / 黄金",
+      "assets_en": "S&P 500 / Dow Jones / USD Index / JPY / Gold",
       "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。",
+      "event_en": "周三（12month30day）纽约尾盘，现货gold跌0.66%，reported3525.20USD/盎司。",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
     },
     {
       "tags": [
@@ -138,13 +195,29 @@
           "text_en": "Macro"
         }
       ],
-      "event": "周三（12月30日）欧市尾盘，德国10年期国债收益率涨0.2个基点，报3.287%，12月份（迄今）累计下跌3.5个基点——整体呈现出V形反转（2-16日从3.358%平缓地持续下跌至3.080%）...",
-      "event_en": "周三（12month30day）欧市尾盘，德国10year期government bondsyield涨0.2个基点，reported3.287%，12month份（迄今）累计fall3.5个基点——整体呈现出V形反转（2-16day从3.358%平缓地持续fall至3.080%）...",
+      "event": "周三（12月30日）纽约尾盘，彭博电动汽车价格回报指数涨0.84%，报2745.12点，日内大部分时间高位震荡，亚太早盘持续上涨、北京时间13:30刷新日高至2762.38点...",
+      "event_en": "周三（12month30day）纽约尾盘，彭博电动汽车价格回reportedindex涨0.84%，reported2745.12点，day内大部分时间高位volatile，亚太早盘持续rise、北京时间13:30刷新day高至2762.38点...",
       "assets": "详见原文",
       "assets_en": "See source",
       "dir": "split",
-      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
-      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
+    },
+    {
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ],
+      "event": "纳斯达克金龙中国指数收跌0.89%，报5194.63点，整体持续走低，临近结束交易时一度迅速收复失地。",
+      "event_en": "纳斯达克金龙中国indexclose down0.89%，reported5194.63点，整体持续走低，临近结束交易时一度迅速收复失地。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
     },
     {
       "tags": [
@@ -154,64 +227,84 @@
           "text_en": "Macro"
         }
       ],
-      "event": "周三（12月30日）欧市尾盘，英国10年期国债收益率跌0.5个基点，报5.070%，12月份累计下跌9.8个基点（12月2日微涨至5.274%刷新月内最高位、随后持续下挫并在12月16日跌至4....",
-      "event_en": "周三（12month30day）欧市尾盘，英国10year期government bondsyield跌0.5个基点，reported5.070%，12month份累计fall9.8个基点（12month2day微涨至5.274%刷新month内最高位、随后持续下挫并在12month16day跌至4....",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
-      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure"
+      "event": "标普500指数收跌61.96点，跌幅0.84%，报7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持续下跌并刷新日低。",
+      "event_en": "S&P 500indexclose down61.96点，loss0.84%，reported7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持续fall并刷新day低。",
+      "assets": "纳指 / 标普500",
+      "assets_en": "Nasdaq / S&P 500",
+      "dir": "down",
+      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
+      "logic_en": "Negative event → market expectations worsen → asset prices fall"
     },
     {
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ],
+      "event": "“新美联储通讯社”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出，“几位与会者讨论了如何最好地传达委员会从会议间期收到的数据中获得的认识...",
+      "event_en": "“新the Fed通讯社”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出，“几位与会者讨论了如何最好地传达委员会从会议间期收到的数据中获得的认识...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元指数涨破107，美油五连跌。",
+      "event_en": "AI模型争端与the Fedhawkish信号共振，美股三连跌，美光八连跌，Dollar Index涨破107，美油五连跌。",
+      "assets": "美元指数 / 苹果 / 特斯拉 / 芯片板块 / Anthropic",
+      "assets_en": "USD Index / Apple / Tesla / Chips / Anthropic",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
       "tags": [
         {
           "type": "ai",
           "text": "AI",
           "text_en": "AI"
-        }
-      ],
-      "event": "据纽约时报，SpaceX和特斯拉被切断了对Anthropic人工智能模型的访问，9月份就已经阻止Spacex和特斯拉使用其模型。",
-      "event_en": "据纽约时reported，SpaceX和Tesla被切断了对Anthropic人工智能模型的访问，9month份就已经阻止Spacex和Tesla使用其模型。",
-      "assets": "特斯拉 / Anthropic / OpenAI",
-      "assets_en": "Tesla / Anthropic / OpenAI",
-      "dir": "down",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
-    },
-    {
-      "tags": [
+        },
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        },
         {
           "type": "macro",
           "text": "宏观",
           "text_en": "Macro"
         }
-      ],
-      "event": "德国DAX 30指数提前收盘，涨0.35%，收报26585.06点，四季度累计上涨5.43%，2026年累涨超8.55%。",
-      "event_en": "德国DAX 30index提前close，涨0.35%，closed at26585.06点，四quarter累计rise5.43%，2026year累surge past8.55%。",
-      "assets": "欧元",
-      "assets_en": "EUR",
-      "dir": "split",
-      "logic": "IPO事件 → 市场资金流向/行业估值锚定 → 相关板块联动",
-      "logic_en": "IPO event → capital flows / sector valuation anchoring → related sectors correlate"
+      ]
     },
     {
+      "event": "周三（12月30日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.0561%，北京时间21:34涨至5.0907%刷新日高，之后持续下挫...",
+      "event_en": "周三（12month30day）纽约尾盘，美国10year期government bondsyield跌0.81个基点，reported5.0561%，北京时间21:34涨至5.0907%刷新day高，之后持续下挫...",
+      "assets": "美债",
+      "assets_en": "US Treasuries",
+      "dir": "split",
+      "logic": "央行鹰派信号 → 加息预期升温 → 利率上行 → 风险资产承压",
+      "logic_en": "Central bank hawkish signal → rate hike expectations rise → yields rise → risk assets under pressure",
       "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        },
         {
           "type": "macro",
           "text": "宏观",
           "text_en": "Macro"
         }
-      ],
-      "event": "LME期铜收涨86美元，报12005美元/吨。",
-      "event_en": "LME期copperclose up86USD，reported12005USD/吨。",
-      "assets": "美元指数 / 铜",
-      "assets_en": "USD Index / Copper",
-      "dir": "split",
-      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
-      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst"
-    }
-  ],
-  "four_column_table": [
+      ]
+    },
     {
       "event": "美联储即将发布会议纪要，美国三大股指、纳斯达克100指数指数跌幅扩大至1%，半导体指数跌1.6%。",
       "event_en": "the Fed即将发布会议纪要，美国三大股指、纳斯达克100indexindexlossexpanded至1%，semiconductorsindex跌1.6%。",
@@ -239,18 +332,23 @@
       ]
     },
     {
-      "event": "洲际交易所（ICE）旗下欧洲期货交易所发布公告称，在完成相关监管程序后，将于2027年1月18日正式推出六类宏观经济期货合约...",
-      "event_en": "洲际交易所（ICE）旗下欧洲futures交易所发布公告称，在完成相关监管程序后，将于2027year1month18day正式推出六类宏观经济futurescontract...",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "neutral",
-      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
-      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
+      "event": "周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%，美国房地产ETF跌1.38%，道指ETF跌0.99%，标普500 ETF跌0.89%...",
+      "event_en": "周三（12month30day），美国布伦特油价基金close down2.14%，罗素2000indexETF跌1.56%，美国房地产ETF跌1.38%，Dow JonesETF跌0.99%，S&P 500 ETF跌0.89%...",
+      "assets": "标普500 / 道指 / 美元指数 / 日元 / 黄金",
+      "assets_en": "S&P 500 / Dow Jones / USD Index / JPY / Gold",
+      "dir": "split",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
       "tags": [
         {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        },
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
         },
         {
           "type": "macro",
@@ -260,34 +358,18 @@
       ]
     },
     {
-      "event": "即将公布的12月联邦公开市场委员会（FOMC）会议纪要预计将释放鹰派信息，这对债券市场而言将是利空。",
-      "event_en": "即将公布的12month联邦公开市场委员会（FOMC）会议纪要预计将释放hawkish信息，这对债券市场而言将是利空。",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "up",
-      "logic": "央行鹰派信号 → 加息预期升温 → 资金回流本币 → 相关资产受益",
-      "logic_en": "Central bank hawkish signal → rate hike expectations rise → capital flows back to local currency → related assets benefit",
-      "tags": [
-        {
-          "type": "central-bank",
-          "text": "央行",
-          "text_en": "Central Bank"
-        }
-      ]
-    },
-    {
-      "event": "美股盘初，英伟达跌0.1%，Anthropic、台积电、闪迪、SK海力士ADR、Nebius集团、CoreWeave、Cerebras系统、高通、博通、美光科技、特斯拉、甲骨文等至多涨2.8%。",
-      "event_en": "美股盘初，Nvidia跌0.1%，Anthropic、台积电、闪迪、SK海力士ADR、Nebius集团、CoreWeave、Cerebras系统、高通、博通、美光科技、Tesla、甲骨文等至多涨2.8%。",
-      "assets": "标普500 / 英伟达 / 特斯拉 / Anthropic",
-      "assets_en": "S&P 500 / Nvidia / Tesla / Anthropic",
+      "event": "周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司。",
+      "event_en": "周三（12month30day）纽约尾盘，现货gold跌0.66%，reported3525.20USD/盎司。",
+      "assets": "美元指数 / 黄金 / 白银 / 铜",
+      "assets_en": "USD Index / Gold / Silver / Copper",
       "dir": "split",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
       "tags": [
         {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
         }
       ]
     },
@@ -308,74 +390,10 @@
       ]
     },
     {
-      "event": "周三（12月30日）欧市尾盘，德国10年期国债收益率涨0.2个基点，报3.287%，12月份（迄今）累计下跌3.5个基点——整体呈现出V形反转（2-16日从3.358%平缓地持续下跌至3.080%）...",
-      "event_en": "周三（12month30day）欧市尾盘，德国10year期government bondsyield涨0.2个基点，reported3.287%，12month份（迄今）累计fall3.5个基点——整体呈现出V形反转（2-16day从3.358%平缓地持续fall至3.080%）...",
+      "event": "周三（12月30日）纽约尾盘，彭博电动汽车价格回报指数涨0.84%，报2745.12点，日内大部分时间高位震荡，亚太早盘持续上涨、北京时间13:30刷新日高至2762.38点...",
+      "event_en": "周三（12month30day）纽约尾盘，彭博电动汽车价格回reportedindex涨0.84%，reported2745.12点，day内大部分时间高位volatile，亚太早盘持续rise、北京时间13:30刷新day高至2762.38点...",
       "assets": "详见原文",
       "assets_en": "See source",
-      "dir": "split",
-      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
-      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "周三（12月30日）欧市尾盘，英国10年期国债收益率跌0.5个基点，报5.070%，12月份累计下跌9.8个基点（12月2日微涨至5.274%刷新月内最高位、随后持续下挫并在12月16日跌至4....",
-      "event_en": "周三（12month30day）欧市尾盘，英国10year期government bondsyield跌0.5个基点，reported5.070%，12month份累计fall9.8个基点（12month2day微涨至5.274%刷新month内最高位、随后持续下挫并在12month16day跌至4....",
-      "assets": "详见原文",
-      "assets_en": "See source",
-      "dir": "split",
-      "logic": "债务风险信号 → 国债利差走阔 → 相关国家资产承压",
-      "logic_en": "Debt risk signal → bond spread widens → related country assets under pressure",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "据纽约时报，SpaceX和特斯拉被切断了对Anthropic人工智能模型的访问，9月份就已经阻止Spacex和特斯拉使用其模型。",
-      "event_en": "据纽约时reported，SpaceX和Tesla被切断了对Anthropic人工智能模型的访问，9month份就已经阻止Spacex和Tesla使用其模型。",
-      "assets": "特斯拉 / Anthropic / OpenAI",
-      "assets_en": "Tesla / Anthropic / OpenAI",
-      "dir": "down",
-      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
-      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
-      "tags": [
-        {
-          "type": "ai",
-          "text": "AI",
-          "text_en": "AI"
-        }
-      ]
-    },
-    {
-      "event": "德国DAX 30指数提前收盘，涨0.35%，收报26585.06点，四季度累计上涨5.43%，2026年累涨超8.55%。",
-      "event_en": "德国DAX 30index提前close，涨0.35%，closed at26585.06点，四quarter累计rise5.43%，2026year累surge past8.55%。",
-      "assets": "欧元",
-      "assets_en": "EUR",
-      "dir": "split",
-      "logic": "IPO事件 → 市场资金流向/行业估值锚定 → 相关板块联动",
-      "logic_en": "IPO event → capital flows / sector valuation anchoring → related sectors correlate",
-      "tags": [
-        {
-          "type": "macro",
-          "text": "宏观",
-          "text_en": "Macro"
-        }
-      ]
-    },
-    {
-      "event": "LME期铜收涨86美元，报12005美元/吨。",
-      "event_en": "LME期copperclose up86USD，reported12005USD/吨。",
-      "assets": "美元指数 / 铜",
-      "assets_en": "USD Index / Copper",
       "dir": "split",
       "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
       "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
@@ -386,27 +404,70 @@
           "text_en": "Macro"
         }
       ]
+    },
+    {
+      "event": "纳斯达克金龙中国指数收跌0.89%，报5194.63点，整体持续走低，临近结束交易时一度迅速收复失地。",
+      "event_en": "纳斯达克金龙中国indexclose down0.89%，reported5194.63点，整体持续走低，临近结束交易时一度迅速收复失地。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "split",
+      "logic": "多空因素交织 → 板块/资产分化 → 需关注后续催化",
+      "logic_en": "Mixed bullish/bearish factors → sector / asset divergence → watch for next catalyst",
+      "tags": [
+        {
+          "type": "china",
+          "text": "中国",
+          "text_en": "China"
+        }
+      ]
+    },
+    {
+      "event": "标普500指数收跌61.96点，跌幅0.84%，报7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持续下跌并刷新日低。",
+      "event_en": "S&P 500indexclose down61.96点，loss0.84%，reported7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持续fall并刷新day低。",
+      "assets": "纳指 / 标普500",
+      "assets_en": "Nasdaq / S&P 500",
+      "dir": "down",
+      "logic": "利空事件 → 市场预期恶化 → 资产价格下跌",
+      "logic_en": "Negative event → market expectations worsen → asset prices fall",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "“新美联储通讯社”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出，“几位与会者讨论了如何最好地传达委员会从会议间期收到的数据中获得的认识...",
+      "event_en": "“新the Fed通讯社”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出，“几位与会者讨论了如何最好地传达委员会从会议间期收到的数据中获得的认识...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "central-bank",
+          "text": "央行",
+          "text_en": "Central Bank"
+        }
+      ]
     }
   ],
   "chains": [
     {
-      "title": "AI Capex链：美股盘初，英伟达跌0.1%，Anthropi... → 美联储即将发布会议纪要，美国三大股指、纳斯达...",
-      "title_en": "AI Capex Chain: 美股盘初，Nvidia跌0.1%，Anthropi... → the Fed即将发布会议纪要，美国三大股指、纳斯达...",
+      "title": "AI Capex链：美联储即将发布会议纪要，美国三大股指、纳斯达... → AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元指数涨破107，美油五连跌",
+      "title_en": "AI Capex Chain: the Fed即将发布会议纪要，美国三大股指、纳斯达... → AI模型争端与the Fedhawkish信号共振，美股三连跌，美光八连跌，Dollar Index涨破107，美油五连跌",
       "status": "unverified",
       "nodes": [
         {
-          "text": "美股盘初，英伟达跌0.1%，Anthropic、台积电、闪迪、SK海力士ADR、Nebius集...",
-          "text_en": "美股盘初，Nvidia跌0.1%，Anthropic、台积电、闪迪、SK海力士ADR、Nebius集...",
+          "text": "美联储即将发布会议纪要，美国三大股指、纳斯达克100指数指数跌幅扩大至1%，半导体指数跌1.6%",
+          "text_en": "the Fed即将发布会议纪要，美国三大股指、纳斯达克100indexindexlossexpanded至1%，semiconductorsindex跌1.6%",
           "type": "cause"
         },
         {
-          "text": "据纽约时报，SpaceX和特斯拉被切断了对Anthropic人工智能模型的访问，9月份就已经阻止Spacex和特斯拉使用其模型",
-          "text_en": "据纽约时reported，SpaceX和Tesla被切断了对Anthropic人工智能模型的访问，9month份就已经阻止Spacex和Tesla使用其模型",
-          "type": "intermediate"
-        },
-        {
-          "text": "美联储即将发布会议纪要，美国三大股指、纳斯达克100指数指数跌幅扩大至1%，半导体指数跌1.6%",
-          "text_en": "the Fed即将发布会议纪要，美国三大股指、纳斯达克100indexindexlossexpanded至1%，semiconductorsindex跌1.6%",
+          "text": "AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元指数涨破107，美油五连跌",
+          "text_en": "AI模型争端与the Fedhawkish信号共振，美股三连跌，美光八连跌，Dollar Index涨破107，美油五连跌",
           "type": "effect"
         }
       ],
@@ -432,23 +493,23 @@
       ]
     },
     {
-      "title": "央行政策链：洲际交易所（ICE）旗下欧洲期货交易所发布公告称 → 美联储会议纪要发布后，10年期美债收益率维持大约0.6个基点的跌幅",
-      "title_en": "Central Bank Policy Chain: 洲际交易所（ICE）旗下欧洲futures交易所发布公告称 → the Fed会议纪要发布后，10year期US Treasuriesyield维持大约0.6个基点的loss",
+      "title": "央行政策链：美联储会议纪要发布后，10年期美债收益率维持大约0.6个基点的跌幅 → 周三（12月30日）纽约尾盘，美国10年期国...",
+      "title_en": "Central Bank Policy Chain: the Fed会议纪要发布后，10year期US Treasuriesyield维持大约0.6个基点的loss → 周三（12month30day）纽约尾盘，美国10year期国...",
       "status": "unverified",
       "nodes": [
         {
-          "text": "洲际交易所（ICE）旗下欧洲期货交易所发布公告称，在完成相关监管程序后",
-          "text_en": "洲际交易所（ICE）旗下欧洲futures交易所发布公告称，在完成相关监管程序后",
+          "text": "美联储会议纪要发布后，10年期美债收益率维持大约0.6个基点的跌幅",
+          "text_en": "the Fed会议纪要发布后，10year期US Treasuriesyield维持大约0.6个基点的loss",
           "type": "cause"
         },
         {
-          "text": "即将公布的12月联邦公开市场委员会（FOMC）会议纪要预计将释放鹰派信息，这对债券市场而言将是利空",
-          "text_en": "即将公布的12month联邦公开市场委员会（FOMC）会议纪要预计将释放hawkish信息，这对债券市场而言将是利空",
+          "text": "“新美联储通讯社”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出",
+          "text_en": "“新the Fed通讯社”Nick Timiraos：联邦公开市场委员会（FOMC）会议纪要指出",
           "type": "intermediate"
         },
         {
-          "text": "美联储会议纪要发布后，10年期美债收益率维持大约0.6个基点的跌幅",
-          "text_en": "the Fed会议纪要发布后，10year期US Treasuriesyield维持大约0.6个基点的loss",
+          "text": "周三（12月30日）纽约尾盘，美国10年期国债收益率跌0.81个基点，报5.0561%",
+          "text_en": "周三（12month30day）纽约尾盘，美国10year期government bondsyield跌0.81个基点，reported5.0561%",
           "type": "effect"
         }
       ],
@@ -474,28 +535,97 @@
       ]
     },
     {
-      "title": "宏观链：德国DAX 30指数提前收盘，涨0.35% → LME期铜收涨86美元，报12005美元/吨",
-      "title_en": "Macro Chain: 德国DAX 30index提前close，涨0.35% → LME期copperclose up86USD，reported12005USD/吨",
+      "title": "能源链：周三（12月30日），美国布伦特油价基金收跌... → 相关资产变动",
+      "title_en": "Energy Chain: 周三（12month30day），美国布伦特油价基金close down... → Asset price change",
       "status": "consensus",
       "nodes": [
         {
-          "text": "德国DAX 30指数提前收盘，涨0.35%，收报26585.06点，四季度累计上涨5.43%，2026年累涨超8.55%",
-          "text_en": "德国DAX 30index提前close，涨0.35%，closed at26585.06点，四quarter累计rise5.43%，2026year累surge past8.55%",
+          "text": "周三（12月30日），美国布伦特油价基金收跌2.14%，罗素2000指数ETF跌1.56%",
+          "text_en": "周三（12month30day），美国布伦特油价基金close down2.14%，罗素2000indexETF跌1.56%",
           "type": "cause"
         },
         {
-          "text": "周三（12月30日）欧市尾盘，英国10年期国债收益率跌0.5个基点，报5.070%",
-          "text_en": "周三（12month30day）欧市尾盘，英国10year期government bondsyield跌0.5个基点，reported5.070%",
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "霍尔木兹海峡",
+          "term_en": "Strait of Hormuz",
+          "explain": "全球约20%的石油运输必经之路。谁控制了这里，就掐住了全球能源的咽喉。",
+          "explain_en": "About 20% of global oil transport passes through here. Whoever controls it holds the world's energy throat."
+        },
+        {
+          "term": "超级油轮（VLCC）",
+          "term_en": "VLCC (Very Large Crude Carrier)",
+          "explain": "能装200万桶原油的巨型油轮。VLCC运费飙升=供应受阻的先行指标。",
+          "explain_en": "Giant tanker carrying 2M barrels. VLCC freight surge = leading indicator of supply disruption."
+        },
+        {
+          "term": "OPEC+",
+          "term_en": "OPEC+",
+          "explain": "石油输出国组织及其盟友，控制全球约40%原油产量。减产=涨价，增产=跌价。",
+          "explain_en": "Oil producers' alliance controlling ~40% of global supply. Cut = price up, increase = price down."
+        }
+      ]
+    },
+    {
+      "title": "中国市场链：纳斯达克金龙中国指数收跌0.89%，报519... → 相关资产变动",
+      "title_en": "China Market Chain: 纳斯达克金龙中国indexclose down0.89%，reported519... → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "纳斯达克金龙中国指数收跌0.89%，报5194.63点，整体持续走低，临近结束交易时一度迅速收复失地",
+          "text_en": "纳斯达克金龙中国indexclose down0.89%，reported5194.63点，整体持续走低，临近结束交易时一度迅速收复失地",
+          "type": "cause"
+        },
+        {
+          "text": "资产价格分化",
+          "text_en": "Asset prices diverge",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "自由现金流（FCF）",
+          "term_en": "Free Cash Flow (FCF)",
+          "explain": "赚的钱减去必须花的钱后，真正落袋的现金。FCF为负=花得比赚得多。",
+          "explain_en": "Earnings minus mandatory spending, actual pocketed cash. Negative FCF = spending exceeds earnings."
+        },
+        {
+          "term": "社零（社会消费品零售总额）",
+          "term_en": "Retail Sales",
+          "explain": "老百姓花钱消费的总量，反映内需强弱。升=消费旺，降=消费弱。",
+          "explain_en": "Total consumer spending, reflecting domestic demand strength."
+        },
+        {
+          "term": "北向资金",
+          "term_en": "Northbound Capital",
+          "explain": "通过沪港通/深港通从香港流入A股的资金，被视为外资风向标。",
+          "explain_en": "Capital flowing from HK into A-shares via Stock Connect, seen as foreign capital barometer."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：周三（12月30日）纽约尾盘，彭博电动汽车价... → 周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司",
+      "title_en": "Macro Chain: 周三（12month30day）纽约尾盘，彭博电动汽车价... → 周三（12month30day）纽约尾盘，现货gold跌0.66%，reported3525.20USD/盎司",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "周三（12月30日）纽约尾盘，彭博电动汽车价格回报指数涨0.84%，报2745.12点",
+          "text_en": "周三（12month30day）纽约尾盘，彭博电动汽车价格回reportedindex涨0.84%，reported2745.12点",
+          "type": "cause"
+        },
+        {
+          "text": "标普500指数收跌61.96点，跌幅0.84%，报7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持续下跌并刷新日低",
+          "text_en": "S&P 500indexclose down61.96点，loss0.84%，reported7331.44点，美股盘初短暂地持平，北京时间23:25-03:42持续fall并刷新day低",
           "type": "intermediate"
         },
         {
-          "text": "周三（12月30日）欧市尾盘，德国10年期国债收益率涨0.2个基点，报3.287%",
-          "text_en": "周三（12month30day）欧市尾盘，德国10year期government bondsyield涨0.2个基点，reported3.287%",
-          "type": "intermediate"
-        },
-        {
-          "text": "LME期铜收涨86美元，报12005美元/吨",
-          "text_en": "LME期copperclose up86USD，reported12005USD/吨",
+          "text": "周三（12月30日）纽约尾盘，现货黄金跌0.66%，报3525.20美元/盎司",
+          "text_en": "周三（12month30day）纽约尾盘，现货gold跌0.66%，reported3525.20USD/盎司",
           "type": "effect"
         }
       ],
@@ -523,8 +653,8 @@
   ],
   "verifications": [
     {
-      "title": "AI Capex链：美股盘初，英伟达跌0.1%，Anthropi... → 美联储即将发布会议纪要，美国三大股指、纳斯达...能否持续？",
-      "title_en": "Can 'AI Capex Chain: 美股盘初，Nvidia跌0.1%，Anthropi... → the Fed即将发布会议纪要，美国三大股指、纳斯达...' sustain?",
+      "title": "AI Capex链：美联储即将发布会议纪要，美国三大股指、纳斯达... → AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元指数涨破107，美油五连跌能否持续？",
+      "title_en": "Can 'AI Capex Chain: the Fed即将发布会议纪要，美国三大股指、纳斯达... → AI模型争端与the Fedhawkish信号共振，美股三连跌，美光八连跌，Dollar Index涨破107，美油五连跌' sustain?",
       "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
       "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
       "vars": [
@@ -541,8 +671,8 @@
       ]
     },
     {
-      "title": "央行政策链：洲际交易所（ICE）旗下欧洲期货交易所发布公告称 → 美联储会议纪要发布后，10年期美债收益率维持大约0.6个基点的跌幅能否持续？",
-      "title_en": "Can 'Central Bank Policy Chain: 洲际交易所（ICE）旗下欧洲futures交易所发布公告称 → the Fed会议纪要发布后，10year期US Treasuriesyield维持大约0.6个基点的loss' sustain?",
+      "title": "央行政策链：美联储会议纪要发布后，10年期美债收益率维持大约0.6个基点的跌幅 → 周三（12月30日）纽约尾盘，美国10年期国...能否持续？",
+      "title_en": "Can 'Central Bank Policy Chain: the Fed会议纪要发布后，10year期US Treasuriesyield维持大约0.6个基点的loss → 周三（12month30day）纽约尾盘，美国10year期国...' sustain?",
       "layer1": "央行鹰派信号与债务风险的博弈，会否触发利差危机？加息+高债务=火药桶。",
       "layer1_en": "Will the central bank hawkish signal vs debt risk game trigger a spread crisis? Rate hikes + high debt = powder keg.",
       "vars": [
@@ -559,21 +689,39 @@
       ]
     },
     {
-      "title": "宏观链：德国DAX 30指数提前收盘，涨0.35% → LME期铜收涨86美元，报12005美元/吨能否持续？",
-      "title_en": "Can 'Macro Chain: 德国DAX 30index提前close，涨0.35% → LME期copperclose up86USD，reported12005USD/吨' sustain?",
-      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
-      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
+      "title": "能源链：周三（12月30日），美国布伦特油价基金收跌... → 相关资产变动能否持续？",
+      "title_en": "Can 'Energy Chain: 周三（12month30day），美国布伦特油价基金close down... → Asset price change' sustain?",
+      "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
+      "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
       "vars": [
-        "相关资产价格次日开盘方向",
-        "成交量是否异常放大（恐慌or追涨）",
-        "官方/央行是否有后续声明或澄清",
-        "关联资产是否同步反应（验证逻辑链）"
+        "布伦特原油日内波动：单日涨幅超3%=市场开始定价封锁风险",
+        "VLCC运费指数（BDTI）：超级油轮运费飙升=船东要求额外风险补偿",
+        "后续军事行动：若出现第二次袭击，局势将质变",
+        "战略石油储备动向：若启动储备释放，说明官方认为风险可控度下降"
       ],
       "vars_en": [
-        "Related asset price direction at next open",
-        "Volume anomaly (panic or chasing)",
-        "Official/central bank follow-up statement",
-        "Correlated assets confirmation"
+        "Brent intraday volatility: single-day move >3% = market pricing blockade risk",
+        "BDTI (VLCC freight index): surging rates = owners demanding risk premium",
+        "Follow-up military actions: second incident = qualitative escalation",
+        "SPR movements: if reserve release activated, officials see risk declining"
+      ]
+    },
+    {
+      "title": "中国市场链：纳斯达克金龙中国指数收跌0.89%，报519... → 相关资产变动能否持续？",
+      "title_en": "Can 'China Market Chain: 纳斯达克金龙中国indexclose down0.89%，reported519... → Asset price change' sustain?",
+      "layer1": "中国市场多空因素交织：财报分化、政策预期、资金流向如何演变？",
+      "layer1_en": "China market mixed signals: how will earnings divergence, policy expectations, and capital flows evolve?",
+      "vars": [
+        "北向资金流向：净流入=外资看好，净流出=外资谨慎",
+        "社零/工业增加值数据：若超预期=内需回暖，低于预期=经济承压",
+        "A股成交量：放量上涨=信心恢复，缩量=观望情绪浓",
+        "中概股盘前/盘后走势：财报后市场如何评价盈利质量"
+      ],
+      "vars_en": [
+        "Northbound capital: net inflow = foreign bullish, net outflow = cautious",
+        "Retail sales / industrial output: beat = domestic demand recovering, miss = economy pressured",
+        "A-share volume: high volume + up = confidence recovery, low volume = wait-and-see",
+        "China ADR pre/post-market: how market assesses earnings quality post-report"
       ]
     }
   ],
