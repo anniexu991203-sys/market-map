@@ -1,0 +1,602 @@
+{
+  "date": "2027-01-03",
+  "weekday": "星期日",
+  "weekday_en": "Sunday",
+  "crawl_time": "约17:17（北京时间）",
+  "source": "华尔街见闻",
+  "sources_detail": [
+    "华尔街见闻"
+  ],
+  "filter_result": "10条核心要闻 / 4条因果链 / 100条原始抓取",
+  "stats": [
+    {
+      "label": "希尔B类股第四季度大",
+      "label_en": "希尔B类股第四quarter大",
+      "value": "17.9%",
+      "change": "在阿贝尔（Greg Abel）接任CEO的首个完整年度（2026年），伯克希尔·哈撒韦A类股跑赢标普500指数（含股息）",
+      "change_en": "在阿贝尔（Greg Abel）接任CEO的首个完整year度（2026year），伯克希尔·哈撒韦A类股跑赢S&P 500index（含股息）",
+      "dir": "up"
+    }
+  ],
+  "events": [
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "国际油价暗盘持续飙升，截至发稿，布伦特原油暗盘涨近10%，纽约原油暗盘涨超11%。",
+      "event_en": "international油价暗盘持续surge，截至发稿，布伦特crude oil暗盘涨近10%，纽约crude oil暗盘surge past11%。",
+      "assets": "原油",
+      "assets_en": "Crude Oil",
+      "dir": "up",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ],
+      "event": "1月2日，美国总统特朗普在佛罗里达州海湖庄园举行新闻发布会，介绍对伊朗军事打击的有关情况。",
+      "event_en": "1month2day，US President Trump在佛罗里达州海湖庄园held新闻发布会，介绍对伊朗军事打击的有关情况。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "伊朗伊斯兰革命卫队海军2日发表声明说，8艘无视伊方警告的“违规”船只在波斯湾和阿曼湾遭到打击。",
+      "event_en": "伊朗伊斯兰革命卫队海军2day发表statement说，8艘无视伊方警告的“违规”船只在波斯湾和阿曼湾遭到打击。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "在阿贝尔（Greg Abel）接任CEO的首个完整年度（2026年），伯克希尔·哈撒韦A类股跑赢标普500指数（含股息）9.1个百分点，创四年来最大优势。",
+      "event_en": "在阿贝尔（Greg Abel）接任CEO的首个完整year度（2026year），伯克希尔·哈撒韦A类股跑赢S&P 500index（含股息）9.1个百分点，hit四year来最大优势。",
+      "assets": "标普500",
+      "assets_en": "S&P 500",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ],
+      "event": "伊拉克武装部队总司令办公室2日发表声明说，根据伊拉克卫生部最新统计数据，当天伊拉克全国多地发生的系列袭击事件已造成至少42人死亡、165人受伤。死伤者中包括安全人员和平民。（央视）",
+      "event_en": "伊拉克武装部队总司令办公室2day发表statement说，根据伊拉克卫生部最新统计数据，当天伊拉克全国多地发生的系列袭击事件已造成至少42人死亡、165人受伤。死伤者中包括安全人员peace民。（央视）",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ],
+      "event": "伊朗伊斯兰革命卫队发表声明称，“敌人无力在军事上与伊朗武装部队抗衡，转而袭击伊朗石油设施、多家石化厂，由此开启了战争的新篇章，而敌人必将无力承受由此产生的后果。",
+      "event_en": "伊朗伊斯兰革命卫队发表statement称，“敌人无力在军事上与伊朗武装部队抗衡，转而袭击伊朗石油设施、多家石化厂，由此开启了战争的新篇章，而敌人必将无力承受由此产生的后果。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ],
+      "event": "1月2日，马斯克表示，Grok 5测试版正从1000名用户扩大至1万人，本周还将改进游戏画面及音效， 目前，SpaceX旗下AI团队已公开一款由Grok 5制作的3D曼哈顿演示...",
+      "event_en": "1month2day，马斯克表示，Grok 5测试版正从1000名用户expanded至1万人，本周还将改进游戏画面及音效， 目前，SpaceX旗下AI团队已公开一款由Grok 5制作的3D曼哈顿演示...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate"
+    },
+    {
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ],
+      "event": "特斯拉2026年交付量184万，超过此前的年度销量纪录，同比+12%，预估180万。",
+      "event_en": "Tesla2026year交付量184万，超过此前的year度销量纪录，同比+12%，estimate180万。",
+      "assets": "特斯拉",
+      "assets_en": "Tesla",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust"
+    },
+    {
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ],
+      "event": "国际原子能机构2日表示，扎波罗热核电站当天失去了外部供电。",
+      "event_en": "international原子能机构2day表示，扎波罗热核电站当天失去了外部供电。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
+    },
+    {
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ],
+      "event": "据英国《劳氏日报》2日报道，美以再次对伊朗发动大规模军事打击后，国际海事风险机构海事风险管理服务公司将海湾、霍尔木兹海峡和阿曼湾海域商船的安全威胁等级上调至“极危”...",
+      "event_en": "据英国《劳氏dayreported》2dayreported道，美以再次对伊朗发动大scale军事打击后，international海事risk机构海事risk管理服务公司将海湾、Strait of Hormuz和阿曼湾海域商船的安全威胁等级上调至“极危”...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall"
+    }
+  ],
+  "four_column_table": [
+    {
+      "event": "国际油价暗盘持续飙升，截至发稿，布伦特原油暗盘涨近10%，纽约原油暗盘涨超11%。",
+      "event_en": "international油价暗盘持续surge，截至发稿，布伦特crude oil暗盘涨近10%，纽约crude oil暗盘surge past11%。",
+      "assets": "原油",
+      "assets_en": "Crude Oil",
+      "dir": "up",
+      "logic": "原油供需变化 → 油价波动 → 能源股/通胀预期联动",
+      "logic_en": "Oil supply/demand shift → oil price volatility → energy stocks / inflation expectations correlate",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    },
+    {
+      "event": "1月2日，美国总统特朗普在佛罗里达州海湖庄园举行新闻发布会，介绍对伊朗军事打击的有关情况。",
+      "event_en": "1month2day，US President Trump在佛罗里达州海湖庄园held新闻发布会，介绍对伊朗军事打击的有关情况。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "event": "伊朗伊斯兰革命卫队海军2日发表声明说，8艘无视伊方警告的“违规”船只在波斯湾和阿曼湾遭到打击。",
+      "event_en": "伊朗伊斯兰革命卫队海军2day发表statement说，8艘无视伊方警告的“违规”船只在波斯湾和阿曼湾遭到打击。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    },
+    {
+      "event": "在阿贝尔（Greg Abel）接任CEO的首个完整年度（2026年），伯克希尔·哈撒韦A类股跑赢标普500指数（含股息）9.1个百分点，创四年来最大优势。",
+      "event_en": "在阿贝尔（Greg Abel）接任CEO的首个完整year度（2026year），伯克希尔·哈撒韦A类股跑赢S&P 500index（含股息）9.1个百分点，hit四year来最大优势。",
+      "assets": "标普500",
+      "assets_en": "S&P 500",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "伊拉克武装部队总司令办公室2日发表声明说，根据伊拉克卫生部最新统计数据，当天伊拉克全国多地发生的系列袭击事件已造成至少42人死亡、165人受伤。死伤者中包括安全人员和平民。（央视）",
+      "event_en": "伊拉克武装部队总司令办公室2day发表statement说，根据伊拉克卫生部最新统计数据，当天伊拉克全国多地发生的系列袭击事件已造成至少42人死亡、165人受伤。死伤者中包括安全人员peace民。（央视）",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "event": "伊朗伊斯兰革命卫队发表声明称，“敌人无力在军事上与伊朗武装部队抗衡，转而袭击伊朗石油设施、多家石化厂，由此开启了战争的新篇章，而敌人必将无力承受由此产生的后果。",
+      "event_en": "伊朗伊斯兰革命卫队发表statement称，“敌人无力在军事上与伊朗武装部队抗衡，转而袭击伊朗石油设施、多家石化厂，由此开启了战争的新篇章，而敌人必将无力承受由此产生的后果。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "neutral",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "event": "1月2日，马斯克表示，Grok 5测试版正从1000名用户扩大至1万人，本周还将改进游戏画面及音效， 目前，SpaceX旗下AI团队已公开一款由Grok 5制作的3D曼哈顿演示...",
+      "event_en": "1month2day，马斯克表示，Grok 5测试版正从1000名用户expanded至1万人，本周还将改进游戏画面及音效， 目前，SpaceX旗下AI团队已公开一款由Grok 5制作的3D曼哈顿演示...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "AI产业事件 → 算力/芯片需求预期变化 → 相关板块联动",
+      "logic_en": "AI industry event → compute/chip demand expectations shift → related sectors correlate",
+      "tags": [
+        {
+          "type": "ai",
+          "text": "AI",
+          "text_en": "AI"
+        }
+      ]
+    },
+    {
+      "event": "特斯拉2026年交付量184万，超过此前的年度销量纪录，同比+12%，预估180万。",
+      "event_en": "Tesla2026year交付量184万，超过此前的year度销量纪录，同比+12%，estimate180万。",
+      "assets": "特斯拉",
+      "assets_en": "Tesla",
+      "dir": "neutral",
+      "logic": "事件发生 → 市场消化信息 → 资产价格调整",
+      "logic_en": "Event occurs → market digests info → asset prices adjust",
+      "tags": [
+        {
+          "type": "macro",
+          "text": "宏观",
+          "text_en": "Macro"
+        }
+      ]
+    },
+    {
+      "event": "国际原子能机构2日表示，扎波罗热核电站当天失去了外部供电。",
+      "event_en": "international原子能机构2day表示，扎波罗热核电站当天失去了外部供电。",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "geopolitics",
+          "text": "地缘",
+          "text_en": "Geopolitics"
+        }
+      ]
+    },
+    {
+      "event": "据英国《劳氏日报》2日报道，美以再次对伊朗发动大规模军事打击后，国际海事风险机构海事风险管理服务公司将海湾、霍尔木兹海峡和阿曼湾海域商船的安全威胁等级上调至“极危”...",
+      "event_en": "据英国《劳氏dayreported》2dayreported道，美以再次对伊朗发动大scale军事打击后，international海事risk机构海事risk管理服务公司将海湾、Strait of Hormuz和阿曼湾海域商船的安全威胁等级上调至“极危”...",
+      "assets": "详见原文",
+      "assets_en": "See source",
+      "dir": "up",
+      "logic": "地缘风险事件 → 避险情绪升温 → 避险资产上涨 / 风险资产下跌",
+      "logic_en": "Geopolitical risk event → safe-haven sentiment rises → safe-haven assets rise / risk assets fall",
+      "tags": [
+        {
+          "type": "energy",
+          "text": "能源",
+          "text_en": "Energy"
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "title": "地缘链：伊拉克武装部队总司令办公室2日发表声明说 → 1月2日，美国总统特朗普在佛罗里达州海湖庄园举行新闻发布会，介绍对伊朗军事打击的有关情况",
+      "title_en": "Geopolitical Chain: 伊拉克武装部队总司令办公室2day发表statement说 → 1month2day，US President Trump在佛罗里达州海湖庄园held新闻发布会，介绍对伊朗军事打击的有关情况",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "伊拉克武装部队总司令办公室2日发表声明说，根据伊拉克卫生部最新统计数据",
+          "text_en": "伊拉克武装部队总司令办公室2day发表statement说，根据伊拉克卫生部最新统计数据",
+          "type": "cause"
+        },
+        {
+          "text": "国际原子能机构2日表示，扎波罗热核电站当天失去了外部供电",
+          "text_en": "international原子能机构2day表示，扎波罗热核电站当天失去了外部供电",
+          "type": "intermediate"
+        },
+        {
+          "text": "伊朗伊斯兰革命卫队发表声明称，“敌人无力在军事上与伊朗武装部队抗衡",
+          "text_en": "伊朗伊斯兰革命卫队发表statement称，“敌人无力在军事上与伊朗武装部队抗衡",
+          "type": "intermediate"
+        },
+        {
+          "text": "1月2日，美国总统特朗普在佛罗里达州海湖庄园举行新闻发布会，介绍对伊朗军事打击的有关情况",
+          "text_en": "1month2day，US President Trump在佛罗里达州海湖庄园held新闻发布会，介绍对伊朗军事打击的有关情况",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "地缘风险溢价",
+          "term_en": "Geopolitical Risk Premium",
+          "explain": "因为担心打仗，投资者要求额外回报才肯持有资产。一旦风险下降，这部分'恐惧折扣'被去掉，资产价格就跳涨。",
+          "explain_en": "Extra return investors demand for holding assets when they fear conflict. Once risk falls, this 'fear discount' is removed and prices jump."
+        },
+        {
+          "term": "避险资产",
+          "term_en": "Safe-Haven Assets",
+          "explain": "市场恐慌时资金流入的资产，如黄金、美债、日元。地缘紧张时涨，缓和时跌。",
+          "explain_en": "Assets that capital flows into during panic: gold, US Treasuries, JPY. Rise when geopolitics tense, fall when easing."
+        },
+        {
+          "term": "风险偏好",
+          "term_en": "Risk Appetite",
+          "explain": "投资者更愿意买股票（风险资产）还是买国债（避险资产）的倾向。",
+          "explain_en": "Whether investors prefer stocks (risk assets) or bonds (safe havens)."
+        }
+      ]
+    },
+    {
+      "title": "AI Capex链：1月2日，马斯克表示，Grok 5测试版正从... → 在阿贝尔（Greg Abel）接任CEO的首...",
+      "title_en": "AI Capex Chain: 1month2day，马斯克表示，Grok 5测试版正从... → 在阿贝尔（Greg Abel）接任CEO的首...",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "1月2日，马斯克表示，Grok 5测试版正从1000名用户扩大至1万人，本周还将改进游戏画面及音效",
+          "text_en": "1month2day，马斯克表示，Grok 5测试版正从1000名用户expanded至1万人，本周还将改进游戏画面及音效",
+          "type": "cause"
+        },
+        {
+          "text": "在阿贝尔（Greg Abel）接任CEO的首个完整年度（2026年）",
+          "text_en": "在阿贝尔（Greg Abel）接任CEO的首个完整year度（2026year）",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "AI Capex",
+          "term_en": "AI Capex (Capital Expenditure)",
+          "explain": "AI公司花在买芯片、建数据中心、租GPU上的钱。这笔钱最终变成半导体公司的订单。",
+          "explain_en": "Money AI companies spend on chips, data centers, and GPUs. Ultimately becomes semiconductor company orders."
+        },
+        {
+          "term": "光通信",
+          "term_en": "Optical Communications",
+          "explain": "数据中心里用光传输数据的技术。AI集群越大，需要的光模块越多。",
+          "explain_en": "Technology using light to transmit data in data centers. Bigger AI clusters need more optical modules."
+        },
+        {
+          "term": "暗盘交易",
+          "term_en": "Grey Market Trading",
+          "explain": "IPO正式挂牌前的场外交易。暗盘涨跌反映机构对IPO的预期。",
+          "explain_en": "Off-exchange trading before official IPO listing. Grey market moves reflect institutional expectations."
+        }
+      ]
+    },
+    {
+      "title": "能源链：国际油价暗盘持续飙升，截至发稿，布伦特原油暗盘涨近10%，纽约原油暗盘涨超11% → 伊朗伊斯兰革命卫队海军2日发表声明说，8艘无...",
+      "title_en": "Energy Chain: international油价暗盘持续surge，截至发稿，布伦特crude oil暗盘涨近10%，纽约crude oil暗盘surge past11% → 伊朗伊斯兰革命卫队海军2day发表statement说，8艘无...",
+      "status": "unverified",
+      "nodes": [
+        {
+          "text": "国际油价暗盘持续飙升，截至发稿，布伦特原油暗盘涨近10%，纽约原油暗盘涨超11%",
+          "text_en": "international油价暗盘持续surge，截至发稿，布伦特crude oil暗盘涨近10%，纽约crude oil暗盘surge past11%",
+          "type": "cause"
+        },
+        {
+          "text": "据英国《劳氏日报》2日报道，美以再次对伊朗发动大规模军事打击后",
+          "text_en": "据英国《劳氏dayreported》2dayreported道，美以再次对伊朗发动大scale军事打击后",
+          "type": "intermediate"
+        },
+        {
+          "text": "伊朗伊斯兰革命卫队海军2日发表声明说，8艘无视伊方警告的“违规”船只在波斯湾和阿曼湾遭到打击",
+          "text_en": "伊朗伊斯兰革命卫队海军2day发表statement说，8艘无视伊方警告的“违规”船只在波斯湾和阿曼湾遭到打击",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "霍尔木兹海峡",
+          "term_en": "Strait of Hormuz",
+          "explain": "全球约20%的石油运输必经之路。谁控制了这里，就掐住了全球能源的咽喉。",
+          "explain_en": "About 20% of global oil transport passes through here. Whoever controls it holds the world's energy throat."
+        },
+        {
+          "term": "超级油轮（VLCC）",
+          "term_en": "VLCC (Very Large Crude Carrier)",
+          "explain": "能装200万桶原油的巨型油轮。VLCC运费飙升=供应受阻的先行指标。",
+          "explain_en": "Giant tanker carrying 2M barrels. VLCC freight surge = leading indicator of supply disruption."
+        },
+        {
+          "term": "OPEC+",
+          "term_en": "OPEC+",
+          "explain": "石油输出国组织及其盟友，控制全球约40%原油产量。减产=涨价，增产=跌价。",
+          "explain_en": "Oil producers' alliance controlling ~40% of global supply. Cut = price up, increase = price down."
+        }
+      ]
+    },
+    {
+      "title": "宏观链：特斯拉2026年交付量184万，超过此前的年度销量纪录，同比+12%，预估180万 → 相关资产变动",
+      "title_en": "Macro Chain: Tesla2026year交付量184万，超过此前的year度销量纪录，同比+12%，estimate180万 → Asset price change",
+      "status": "consensus",
+      "nodes": [
+        {
+          "text": "特斯拉2026年交付量184万，超过此前的年度销量纪录，同比+12%，预估180万",
+          "text_en": "Tesla2026year交付量184万，超过此前的year度销量纪录，同比+12%，estimate180万",
+          "type": "cause"
+        },
+        {
+          "text": "市场消化信息",
+          "text_en": "Market digests info",
+          "type": "effect"
+        }
+      ],
+      "jargon": [
+        {
+          "term": "美元走强→商品下跌",
+          "term_en": "Strong USD → Commodity Down",
+          "explain": "国际大宗商品以美元计价。美元贵了，同样一桶油用美元买就贵了，需求减少，价格就跌。",
+          "explain_en": "Commodities priced in USD. Stronger dollar = more expensive commodities = lower demand."
+        },
+        {
+          "term": "避险情绪",
+          "term_en": "Risk-Off Sentiment",
+          "explain": "市场害怕风险时，资金从股票等高风险资产流向黄金/美债等安全资产。",
+          "explain_en": "When markets fear risk, capital flows from stocks to safe havens like gold/Treasuries."
+        },
+        {
+          "term": "PMI（采购经理人指数）",
+          "term_en": "PMI (Purchasing Managers' Index)",
+          "explain": "衡量制造业/服务业景气度的指标。50以上=扩张，50以下=收缩。",
+          "explain_en": "Index measuring manufacturing/services activity. Above 50 = expansion, below 50 = contraction."
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "title": "地缘链：伊拉克武装部队总司令办公室2日发表声明说 → 1月2日，美国总统特朗普在佛罗里达州海湖庄园举行新闻发布会，介绍对伊朗军事打击的有关情况能否持续？",
+      "title_en": "Can 'Geopolitical Chain: 伊拉克武装部队总司令办公室2day发表statement说 → 1month2day，US President Trump在佛罗里达州海湖庄园held新闻发布会，介绍对伊朗军事打击的有关情况' sustain?",
+      "layer1": "地缘缓和信号能否真正转化为风险溢价的持久压缩？宣言是政治表态，能否转化为可执行方案？",
+      "layer1_en": "Can geopolitical easing truly translate into lasting risk premium compression? Can a declaration become actionable?",
+      "vars": [
+        "VIX恐慌指数：持续低于15=市场已price in和平；反弹至18+=市场持保留态度",
+        "布伦特原油价格：跌破70美元=市场认可增产；反弹至78+=供应担忧未消",
+        "黄金走势：央行持续购金=央行层面仍在对冲地缘风险",
+        "后续军事动态：是否有和平宣言与战场现实的落差？"
+      ],
+      "vars_en": [
+        "VIX: sustained below 15 = peace priced in; rebound to 18+ = market skeptical",
+        "Brent crude: below $70 = market believes production; above $78 = supply fears persist",
+        "Gold trend: continued CB purchases = CBs still hedging geopolitical risk",
+        "Follow-up military actions: gap between declaration and battlefield reality?"
+      ]
+    },
+    {
+      "title": "AI Capex链：1月2日，马斯克表示，Grok 5测试版正从... → 在阿贝尔（Greg Abel）接任CEO的首...能否持续？",
+      "title_en": "Can 'AI Capex Chain: 1month2day，马斯克表示，Grok 5测试版正从... → 在阿贝尔（Greg Abel）接任CEO的首...' sustain?",
+      "layer1": "AI capex叙事能否从'融资验证'切换到'盈利验证'？巨量融资证明了吸金能力，但何时能证明赚钱能力？",
+      "layer1_en": "Can the AI capex narrative shift from 'funding validation' to 'profit validation'? Massive funding proves capital attraction, but when profitability?",
+      "vars": [
+        "AI公司上市后5日股价：暗盘涨幅是初始热情，挂牌后是否破发或涨幅收窄",
+        "云厂商Capex/收入比：若比率持续上升，AI投入回报周期将被质疑",
+        "SK海力士/美光股价持续性：盘前大涨是情绪驱动，需确认HBM订单是否真正追加",
+        "A股算力芯片分化：国产AI芯片是否出现信任危机？"
+      ],
+      "vars_en": [
+        "AI company 5-day post-IPO stock: grey market gains are initial enthusiasm, watch for narrowing or break issue price",
+        "Cloud vendor Capex/revenue ratio: if rising, AI ROI cycle questioned",
+        "SK Hynix/Micron sustainability: pre-market rally is sentiment-driven, confirm HBM order additions",
+        "A-share compute chip divergence: domestic AI chip trust crisis?"
+      ]
+    },
+    {
+      "title": "能源链：国际油价暗盘持续飙升，截至发稿，布伦特原油暗盘涨近10%，纽约原油暗盘涨超11% → 伊朗伊斯兰革命卫队海军2日发表声明说，8艘无...能否持续？",
+      "title_en": "Can 'Energy Chain: international油价暗盘持续surge，截至发稿，布伦特crude oil暗盘涨近10%，纽约crude oil暗盘surge past11% → 伊朗伊斯兰革命卫队海军2day发表statement说，8艘无...' sustain?",
+      "layer1": "能源供应冲击是否会升级为系统性中断？这是局部冲突还是系统性封锁的开始？",
+      "layer1_en": "Will energy supply shock escalate into systemic disruption? Is this localized or the start of systemic blockade?",
+      "vars": [
+        "布伦特原油日内波动：单日涨幅超3%=市场开始定价封锁风险",
+        "VLCC运费指数（BDTI）：超级油轮运费飙升=船东要求额外风险补偿",
+        "后续军事行动：若出现第二次袭击，局势将质变",
+        "战略石油储备动向：若启动储备释放，说明官方认为风险可控度下降"
+      ],
+      "vars_en": [
+        "Brent intraday volatility: single-day move >3% = market pricing blockade risk",
+        "BDTI (VLCC freight index): surging rates = owners demanding risk premium",
+        "Follow-up military actions: second incident = qualitative escalation",
+        "SPR movements: if reserve release activated, officials see risk declining"
+      ]
+    },
+    {
+      "title": "宏观链：特斯拉2026年交付量184万，超过此前的年度销量纪录，同比+12%，预估180万 → 相关资产变动能否持续？",
+      "title_en": "Can 'Macro Chain: Tesla2026year交付量184万，超过此前的year度销量纪录，同比+12%，estimate180万 → Asset price change' sustain?",
+      "layer1": "该宏观事件后续发展如何？市场当前定价是否充分？",
+      "layer1_en": "How will this macro event develop? Is current market pricing adequate?",
+      "vars": [
+        "相关资产价格次日开盘方向",
+        "成交量是否异常放大（恐慌or追涨）",
+        "官方/央行是否有后续声明或澄清",
+        "关联资产是否同步反应（验证逻辑链）"
+      ],
+      "vars_en": [
+        "Related asset price direction at next open",
+        "Volume anomaly (panic or chasing)",
+        "Official/central bank follow-up statement",
+        "Correlated assets confirmation"
+      ]
+    }
+  ],
+  "historical_analogies": [
+    {
+      "event": "两伊战争期间的油轮战（1984-1988年）",
+      "event_en": "Tanker War during Iran-Iraq War (1984-1988)",
+      "lesson": "霍尔木兹海峡油轮遭袭并非首次。1980年代两伊战争期间，双方互相袭击油轮，导致油价短期飙升后又被全球协调护航机制压制。今天的局势可能在复制有限升级到国际协调再到风险消退的剧本。",
+      "lesson_en": "Hormuz tanker attacks aren't unprecedented. During the 1980s Iran-Iraq War, both sides attacked tankers, causing oil to spike then subside through globally coordinated escorts. Today may replicate the limited escalation to coordination to risk subsiding script.",
+      "diff": "1980年代没有中俄美联合宣言这种三方协调机制。如果三方增产共识真正落地，即使海峡发生局部冲突，全球能源供应的兜底能力比当年强得多。但伊朗的无人机和水雷技术也远超当年。",
+      "diff_en": "The 1980s lacked a China-Russia-US coordination mechanism. If three-nation production consensus materializes, global energy resilience is far stronger. But Iran's drone and mine technology is also far superior."
+    },
+    {
+      "event": "2008年雷曼兄弟破产 + AIG救助（2008年9月）",
+      "event_en": "Lehman Brothers collapse + AIG bailout (Sep 2008)",
+      "lesson": "当市场为金融创新或科技突破狂欢时，不要忘记2008年雷曼破产前市场也在为金融创新永动机定价。巨量融资不等于盈利验证，系统脆弱性往往在最乐观时暴露。",
+      "lesson_en": "When markets celebrate financial innovation or tech breakthroughs, remember that before Lehman's collapse in 2008, markets were also pricing in a financial innovation perpetual motion machine. Massive funding does not equal profitability validation.",
+      "diff": "2008年的风险藏在衍生品不透明链条里；今天AI公司的资产负债表相对透明。且AI基础设施投入有明确的终端需求，不像CDO的底层资产是次贷。",
+      "diff_en": "2008's risk was hidden in opaque derivative chains; today's AI companies have relatively transparent balance sheets. AI infrastructure investment has clear end-user demand, unlike CDOs backed by subprime mortgages."
+    }
+  ]
+}
